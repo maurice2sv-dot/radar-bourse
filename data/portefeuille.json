@@ -558,7 +558,7 @@
  "refs": {
   "moyenne": 101.43337058157867,
   "S&P 500": 101.62131922970177,
-  "Stoxx 600": 101.83456614233302,
+  "Stoxx 600": 102.91277983757517,
   "moyenne_prudent": 100.63075475148102,
   "moyenne_équilibré": 101.05482422651721,
   "moyenne_dynamique": 102.61879599071148
@@ -1187,7 +1187,7 @@
    "radar_frein": 102.622,
    "moyenne": 101.4334,
    "S&P 500": 101.6213,
-   "Stoxx 600": 101.8346,
+   "Stoxx 600": 102.9128,
    "moyenne_prudent": 100.6308,
    "moyenne_équilibré": 101.0548,
    "moyenne_dynamique": 102.6188
