@@ -30,6 +30,22 @@ Mode `demo` (défaut) : données synthétiques, pour tester la mécanique. Pour 
 - Frein anti-krach du momentum (Daniel et Moskowitz, 2016) : actif si le S&P 500 a baissé sur 24 mois, ou si le VIX dépasse 30 avec un S&P 500 à plus de 10 % sous son plus haut d'un an. Il ne modifie pas le radar : la règle fictive « radar avec frein » le suit à part (sélection répartie entre les cinq tranches de tendance), et son effet passé est mesuré chaque semaine.
 - Bourses asiatiques (Nikkei 225, Hang Seng, Shanghai) : contexte et alertes seulement (±3 % sur une séance, -10 % sur 20 séances), hors modèle tant qu'un test n'a pas montré qu'elles améliorent la prévision.
 
+## Notation
+
+- Aucune note sur un cours reporté : une échéance se compte en séances réelles de la place de chaque valeur
+  (`radar/calendrier.py`, bibliothèque exchange_calendars). Place fermée le jour du signal : prévision non notée.
+- Un cours absent un jour de séance est signalé dans le brief, retenté (yfinance, Stooq, nasdaq.com) ; la note attend
+  (au plus 7 jours, ensuite les valeurs disponibles sont notées) et le portefeuille fictif est suspendu.
+- Une prévision faite sur un ancien cours n'entre pas au journal.
+- Chaque part de prévisions justes est comparée à la réponse unique (« fera moins bien », ou l'inverse selon le plus
+  fréquent) ; le suivi des valeurs signalées affiche sa marge d'incertitude.
+- Décembre 2026 : notes passées recalculées avec ces règles, anciennes notes conservées dans les tables
+  `predictions_avant_v2` et `watch_log_avant_v2`.
+- Sélection des variables : un groupe doit aussi améliorer l'IC dans 4 des 5 sous-périodes de développement.
+  Le modèle retenu est resté le même : la période fraîche garde sa date du 26/11. Le portefeuille fictif repart
+  de zéro (nouvelle règle de suivi sur cours complets).
+- Revues toutes les 5, 10 ou 20 séances : comparées chaque semaine sur le développement, sans changer la règle.
+
 ## Robustesse
 - La base `radar.db` n'est plus dans l'historique Git : elle vit dans la release GitHub « base » (copie du soir, plus une sauvegarde chaque vendredi). Le passage s'arrête s'il ne peut pas la récupérer, pour ne jamais repartir d'un journal vide.
 - Chaque source est isolée : une panne est notée dans `data/status.json` et dans le brief, sans bloquer.

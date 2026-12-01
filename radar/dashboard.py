@@ -388,7 +388,10 @@ def fiabilite(rep):
               f'IC sur la période fraîche, mesure de référence ({fr.get("dates", 0)} date{"s" if fr.get("dates", 0) > 1 else ""} sur {requis} depuis le {jour(fr.get("debut", ""))}{suite})'),
              (num(rs.get("ic"), 3, True), f'IC historique en test réservé (t = {num(rs.get("t"))}){recalcul}'),
              (pc(rs.get("net"), 2, True), f"20 % les mieux classées contre la moyenne, par {main} jours, après frais"),
-             (pc(su.get("beat"), 0) if su.get("n") else "en cours", f'Valeurs signalées battant le marché à {main} jours ({su.get("n", 0)} cas)'),
+             (pc(su.get("beat"), 0) if su.get("n") else "en cours", f'Valeurs signalées battant le marché à {main} jours ({su.get("n", 0)} cas). Hasard : 50 %'
+              + (f', marge à 90 % : {pc(su["beat_ic"][0], 0)} à {pc(su["beat_ic"][1], 0)}' if su.get("beat_ic") else "")),
+             *[(pc(j["hit"], 0), f'Prévisions justes en direct à {j["horizon"]} jour{"s" if j["horizon"] > 1 else ""} ({j["n"]} cas). Toujours la même réponse : {pc(j["naif"], 0)}')
+               for j in rep.get("journal", []) if j["kind"] == "live" and j.get("naif") is not None],
              (num(rep.get("shrink"), 2), f"Coefficient de confiance (0,1 à 1){attente}")]
     h.append('<div class="cols">' + "".join(f'<div class="panel"><div class="big">{v}</div><div class="small">{e(t)}</div></div>' for v, t in faits) + "</div>")
     rg = evl.get("regimes") or {}

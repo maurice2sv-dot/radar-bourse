@@ -26,6 +26,13 @@ def load_prices(con, wl, min_rows=120):
     return close[keep].ffill(limit=3), volume[keep].ffill(limit=3), dropped
 
 
+def load_raw_prices(con, columns):
+    """Cours tels que collectés, sans aucun report : sert à noter les prévisions et à repérer les trous."""
+    p = pd.read_sql("SELECT ticker,date,close FROM prices", con, parse_dates=["date"])
+    p = p[p["ticker"].isin(list(columns))]
+    return p.pivot(index="date", columns="ticker", values="close").sort_index().reindex(columns=list(columns))
+
+
 def load_scores(con):
     s = pd.read_sql("SELECT id,date,source,title,cats,polarity,tickers,techs,vol FROM scores", con,
                     parse_dates=["date"])

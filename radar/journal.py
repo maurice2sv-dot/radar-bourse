@@ -2,6 +2,7 @@
 import numpy as np
 import pandas as pd
 
+from . import calendrier, db
 from .events import SENSITIVE, SECTORS, rel_exposure
 
 ZMIN = {"source": 1.96, "catsec": 2.58}  # seuil plus strict pour les couples : 81 tests simultanés
@@ -14,30 +15,111 @@ def log_predictions(con, run_date, rows, kind):
     con.commit()
 
 
-def resolve(con, close, wl=None):
-    """Compare les prédictions échues au réel : rendement de la valeur moins celui de son secteur (ou du marché)."""
-    idx = close.index
-    upd, mkt = [], {}
+NOTATION = 2  # 2 : cours réels et séances propres à chaque place (décembre 2026)
+EXCLU = 2     # resolved = 2 : jamais notée (place fermée le jour du signal)
+DELAI = 7     # jours après la dernière échéance : au-delà, on note les valeurs disponibles sans attendre les trous
+
+
+class Echeances:
+    """Rendements à h séances de chaque place, calculés sur les seuls cours réellement observés.
+
+    close : cours bruts (sans report), NaN hors univers. attendu : tableau des séances attendues (voir
+    calendrier.seances) ; absent, chaque date de `close` est une séance. membre : appartenance à l'univers."""
+
+    def __init__(self, close, attendu=None, membre=None):
+        if attendu is None:
+            attendu = pd.DataFrame(True, index=close.index, columns=close.columns)
+        self.idx = attendu.index
+        self.cols = close.columns
+        self.px = close.reindex(index=self.idx)
+        self.att = attendu.reindex(columns=self.cols).fillna(False).astype(bool)
+        self.membre = None if membre is None else membre.reindex(index=close.index, columns=self.cols).fillna(False).astype(bool)
+        self.sess = {t: np.flatnonzero(self.att[t].values) for t in self.cols}
+        self.cache = {}
+
+    def calcul(self, run_date, h):
+        """(rendements, valeurs exclues, prêt). Prêt : toutes les places ont atteint leur échéance et les cours
+        sont là (au moins calendrier.SEUIL), ou le délai d'attente des cours manquants est dépassé."""
+        if (run_date, h) in self.cache:
+            return self.cache[(run_date, h)]
+        d = pd.Timestamp(run_date)
+        pos = self.idx.searchsorted(d, side="right") - 1
+        r, exclus, attente, manque, fin_max = {}, set(), 0, 0, -1
+        for j, t in enumerate(self.cols):
+            if pos < 0:
+                break
+            s = self.sess[t]
+            i = np.searchsorted(s, pos)
+            if i >= len(s) or s[i] != pos:
+                exclus.add(t)  # place fermée le jour du signal
+                continue
+            if self.membre is not None and not (d in self.membre.index and self.membre.at[d, t]):
+                continue
+            if i + h >= len(s):
+                attente += 1
+                continue
+            fin = s[i + h]
+            a, b = self.px.iat[pos, j], self.px.iat[fin, j]
+            fin_max = max(fin_max, fin)
+            if a == a and b == b:
+                r[t] = b / a - 1
+            else:
+                manque += 1
+        pret = bool(r) and not attente and (
+            manque / (len(r) + manque) <= 1 - calendrier.SEUIL
+            or (self.idx[-1] - self.idx[fin_max]).days > DELAI)
+        out = (pd.Series(r, dtype=float), exclus, pret)
+        self.cache[(run_date, h)] = out
+        return out
+
+
+def resolve(con, close, wl=None, attendu=None, membre=None):
+    """Compare les prédictions échues au réel : rendement de la valeur moins celui de son secteur (ou du marché).
+    Aucune note sur un cours reporté ; les valeurs dont la place était fermée le jour du signal sont exclues."""
+    ech = Echeances(close, attendu, membre)
+    secteur = pd.Series({t: (wl or {}).get(t, {}).get("sector") for t in close.columns}, dtype=object)
+    moyennes, upd, excl = {}, [], []
     for run_date, t, h, p in con.execute("SELECT run_date,ticker,horizon,p_up FROM predictions WHERE resolved=0").fetchall():
-        pos = idx.searchsorted(pd.Timestamp(run_date), side="right") - 1
-        if pos < 0 or pos + h >= len(idx) or t not in close:
+        if t not in close:
             continue
-        peers = [u for u in close.columns if wl and wl.get(u, {}).get("sector") == wl.get(t, {}).get("sector")] or list(close.columns)
-        key = (pos, h, wl.get(t, {}).get("sector") if wl else None)
-        if key not in mkt:
-            mkt[key] = float((close[peers].iloc[pos + h] / close[peers].iloc[pos] - 1).mean())
-        r = float(close[t].iloc[pos + h] / close[t].iloc[pos] - 1) - mkt[key]
-        if r != r:
+        r, exclus, pret = ech.calcul(run_date, h)
+        if t in exclus:
+            excl.append((EXCLU, run_date, t, h))
             continue
-        upd.append((r, int((p > 0.5) == (r > 0)), run_date, t, h))
+        if not pret or t not in r.index:
+            continue
+        if (run_date, h) not in moyennes:
+            moyennes[(run_date, h)] = (r.groupby(secteur.reindex(r.index)).mean() if wl else None, float(r.mean()))
+        par_secteur, tous = moyennes[(run_date, h)]
+        x = float(r[t] - (par_secteur[secteur[t]] if wl else tous))
+        if x == x:
+            upd.append((x, int((p > 0.5) == (x > 0)), run_date, t, h))
     con.executemany("UPDATE predictions SET resolved=1, realized=?, hit=? WHERE run_date=? AND ticker=? AND horizon=?", upd)
+    con.executemany("UPDATE predictions SET resolved=? WHERE run_date=? AND ticker=? AND horizon=?", excl)
     con.commit()
     return len(upd)
 
 
+def renoter(con):
+    """Changement de règle de notation : copie de sauvegarde des journaux, puis toutes les notes sont à recalculer.
+    Les prévisions elles-mêmes ne changent pas. Une seule fois."""
+    if db.meta_get(con, "notation") == NOTATION:
+        return 0
+    n = con.execute("SELECT COUNT(*) FROM predictions WHERE resolved=1").fetchone()[0]
+    for table in ("predictions", "watch_log"):
+        con.execute(f"CREATE TABLE IF NOT EXISTS {table}_avant_v{NOTATION} AS SELECT * FROM {table}")
+    con.execute("UPDATE predictions SET resolved=0, realized=NULL, hit=NULL")
+    con.execute("UPDATE watch_log SET resolved=0, excess=NULL, beat=NULL")
+    db.meta_set(con, "notation", NOTATION)
+    return n
+
+
 def live_stats(con):
+    """naif : part des cas où répondre toujours la même chose (« fera moins bien », ou l'inverse selon le plus
+    fréquent) aurait eu raison. C'est le point de comparaison de la part de prévisions justes."""
     q = """SELECT horizon, kind, COUNT(*) n, AVG(hit) hit,
-           AVG((p_up-(realized>0))*(p_up-(realized>0))) brier
+           AVG((p_up-(realized>0))*(p_up-(realized>0))) brier,
+           MAX(AVG(realized>0), 1-AVG(realized>0)) naif
            FROM predictions WHERE resolved=1 GROUP BY horizon, kind"""
     return pd.read_sql(q, con)
 
@@ -148,27 +230,46 @@ def log_watch(con, run_date, tickers, p5):
     con.commit()
 
 
-def resolve_watch(con, close, h=5):
+def resolve_watch(con, close, h=5, attendu=None, membre=None):
     """Après h séances : la valeur signalée a-t-elle battu la moyenne des valeurs suivies ?"""
-    idx, upd = close.index, []
+    ech, upd, excl = Echeances(close, attendu, membre), [], []
     for run_date, rank, t in con.execute("SELECT run_date,rank,ticker FROM watch_log WHERE resolved=0").fetchall():
-        pos = idx.searchsorted(pd.Timestamp(run_date), side="right") - 1
-        if pos < 0 or pos + h >= len(idx) or t not in close:
+        if t not in close:
             continue
-        r = close.iloc[pos + h] / close.iloc[pos] - 1
-        x = float(r[t] - r.mean())
-        if x == x:
+        r, exclus, pret = ech.calcul(run_date, h)
+        if t in exclus:
+            excl.append((EXCLU, run_date, rank))
+        elif pret and t in r.index:
+            x = float(r[t] - r.mean())
             upd.append((x, int(x > 0), run_date, rank))
     con.executemany("UPDATE watch_log SET resolved=1, excess=?, beat=? WHERE run_date=? AND rank=?", upd)
+    con.executemany("UPDATE watch_log SET resolved=? WHERE run_date=? AND rank=?", excl)
     con.commit()
     return len(upd)
+
+
+def intervalle_par_jour(lignes, tirages=4000):
+    """Intervalle à 90 % de la moyenne, par tirage répété des jours (les valeurs d'un même jour évoluent ensemble).
+    lignes : (jour, valeur). Moins de 3 jours : pas d'intervalle."""
+    jours = {}
+    for j, v in lignes:
+        jours.setdefault(j, []).append(v)
+    if len(jours) < 3:
+        return None
+    s = np.array([sum(v) for v in jours.values()], dtype=float)
+    n = np.array([len(v) for v in jours.values()], dtype=float)
+    i = np.random.default_rng(0).integers(0, len(s), (tirages, len(s)))
+    return [float(x) for x in np.percentile(s[i].sum(1) / n[i].sum(1), [5, 95])]
 
 
 def watch_stats(con):
     n, beat, ex = con.execute("SELECT COUNT(*), AVG(beat), AVG(excess) FROM watch_log WHERE resolved=1").fetchone()
     days = con.execute("SELECT COUNT(DISTINCT run_date) FROM watch_log WHERE resolved=1").fetchone()[0]
     pending = con.execute("SELECT COUNT(DISTINCT run_date) FROM watch_log WHERE resolved=0").fetchone()[0]
-    return {"n": int(n), "jours": int(days), "beat": beat, "excess": ex, "en_attente": int(pending)}
+    r = con.execute("SELECT run_date, beat, excess FROM watch_log WHERE resolved=1 ORDER BY run_date, rank").fetchall()
+    return {"n": int(n), "jours": int(days), "beat": beat, "excess": ex, "en_attente": int(pending),
+            "beat_ic": intervalle_par_jour([(d, b) for d, b, _ in r]),
+            "excess_ic": intervalle_par_jour([(d, x) for d, _, x in r])}
 
 
 DATES_MIN = 20  # dates résolues exigées avant l'appréciation de la période fraîche
@@ -184,7 +285,7 @@ def fresh_stats(con, debut, h=5):
     IC par date (corrélation de rang entre probabilité prévue et résultat réel), t sur dates sans chevauchement."""
     p = pd.read_sql("SELECT run_date, ticker, p_up, realized FROM predictions WHERE kind='live' AND resolved=1 "
                     "AND horizon=? AND run_date>=?", con, params=(h, str(debut)))
-    out = {"debut": str(debut), "dates": 0, "ic": None, "t": None, "justes": None, "n": int(len(p)),
+    out = {"debut": str(debut), "dates": 0, "ic": None, "t": None, "justes": None, "naif": None, "n": int(len(p)),
            "requis": DATES_MIN, "premier_attendu": _jour_ouvre(debut, h),
            "complet_attendu": _jour_ouvre(debut, DATES_MIN - 1 + h)}
     if p.empty:
@@ -195,5 +296,6 @@ def fresh_stats(con, debut, h=5):
         out["complet_attendu"] = _jour_ouvre(max(ic.index), h + DATES_MIN - len(ic)) if len(ic) < DATES_MIN else None
     out.update(dates=int(len(ic)), ic=float(ic.mean()) if len(ic) else None,
                t=float(icn.mean() / icn.std() * np.sqrt(len(icn))) if len(icn) > 2 and icn.std() > 0 else None,
-               justes=float(((p["p_up"] > 0.5) == (p["realized"] > 0)).mean()))
+               justes=float(((p["p_up"] > 0.5) == (p["realized"] > 0)).mean()),
+               naif=float(max((p["realized"] > 0).mean(), 1 - (p["realized"] > 0).mean())))
     return out

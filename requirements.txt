@@ -5,3 +5,4 @@ pyyaml
 requests
 yfinance
 lxml
+exchange_calendars

@@ -102,25 +102,78 @@ def evaluate(r, h, cost_bps=10):
             "debut": str(pd.Timestamp(r["date"].min()).date()), "fin": str(pd.Timestamp(r["date"].max()).date())}
 
 
+def ic_par_bloc(r, h, folds):
+    """IC moyen de chaque sous-période (bloc de dates) des prévisions r."""
+    if r is None or r.empty:
+        return []
+    ic = r.groupby("date").apply(lambda g: g["p"].rank().corr(g[f"x{h}"].rank())).dropna()
+    blocs = [ic[ic.index.isin(f)] for f in folds]
+    return [float(b.mean()) if len(b) else float("nan") for b in blocs]
+
+
 def select_groups(d, cfg, h):
-    """Sélection pas à pas : un groupe n'est gardé que s'il améliore l'IC de développement d'au moins gain_min_ic."""
+    """Sélection pas à pas, sur la période de développement : un groupe n'est gardé que s'il améliore l'IC d'au moins
+    gain_min_ic, ET s'il l'améliore dans au moins sous_periodes_min des 5 sous-périodes (un gain concentré sur une
+    seule période faisait entrer et sortir un groupe d'une semaine à l'autre)."""
     ev_cfg = cfg["evaluation"]
     dates, dev_folds, _ = split(d, cfg, h)
     cost, gain = ev_cfg.get("cout_bps", 10), ev_cfg.get("gain_min_ic", 0.003)
-    best_ev = evaluate(walk(d, PRICE_FEATS, h, dev_folds, dates), h, cost)
+    mini = ev_cfg.get("sous_periodes_min", 4)
+    r = walk(d, PRICE_FEATS, h, dev_folds, dates)
+    best_ev, best_blocs = evaluate(r, h, cost), ic_par_bloc(r, h, dev_folds)
     trace = [dict(best_ev, groupe="prix", garde=True)]
     chosen = []
     for g, feats in GROUPS.items():
         if not any(d[f].notna().any() for f in feats):
             trace.append({"groupe": g, "garde": False, "note": "aucune donnée"})
             continue
-        ev = evaluate(walk(d, feats_for(chosen + [g]), h, dev_folds, dates), h, cost)
-        keep = ev is not None and best_ev is not None and ev["ic"] >= best_ev["ic"] + gain
-        trace.append(dict(ev or {}, groupe=g, garde=bool(keep)))
+        r = walk(d, feats_for(chosen + [g]), h, dev_folds, dates)
+        ev, blocs = evaluate(r, h, cost), ic_par_bloc(r, h, dev_folds)
+        mieux = sum(1 for a, b in zip(blocs, best_blocs) if a > b)
+        keep = ev is not None and best_ev is not None and ev["ic"] >= best_ev["ic"] + gain and mieux >= mini
+        trace.append(dict(ev or {}, groupe=g, garde=bool(keep), blocs_mieux=int(mieux), blocs=len(blocs)))
         if keep:
             chosen.append(g)
-            best_ev = ev
+            best_ev, best_blocs = ev, blocs
     return chosen, trace, best_ev
+
+
+def test_frequence(r, h, cost_bps=10, intervalles=(5, 10, 20)):
+    """Essai de revues moins fréquentes (règle de maintien, mêmes prévisions à h jours). Résultats ramenés à une
+    période de h séances ; parts égales supposées entre deux revues. Mesure descriptive, à lire sur la période de
+    développement seulement : elle ne change aucune règle."""
+    if r is None or r.empty:
+        return []
+    m = f"m{h}"
+    parts = {d: g for d, g in r.groupby("date")}
+    ds = sorted(parts)[::h]
+    out = []
+    for n in intervalles:
+        k = max(1, n // h)
+        held, net, turn = set(), [], []
+        for i, d in enumerate(ds):
+            g, cout = parts[d], 0.0
+            if i % k == 0:
+                taille = max(1, len(g) // 5)
+                order = list(g.sort_values("p", ascending=False)["ticker"])
+                keep = held & set(order[:max(taille, int(round(len(order) * MAINTIEN)))])
+                new = keep | set([t for t in order if t not in keep][:taille - len(keep)])
+                to = 1.0 if not held else len(new - held) / taille
+                cout = to * 2 * cost_bps / 1e4
+                if held:
+                    turn.append(to)
+                held = new
+            ret = g[g["ticker"].isin(held)][m].mean()
+            if ret == ret:
+                net.append(float(ret) - cout)
+        ann = np.sqrt(252 / h)
+        out.append({"intervalle": int(n), "net": float(np.mean(net)),
+                    "ir_net": float(np.mean(net) / np.std(net) * ann) if len(net) > 2 and np.std(net) > 0 else float("nan"),
+                    "rotation": float(np.mean(turn)) if turn else float("nan"), "periodes": len(net)})
+    return out
+
+
+test_frequence.__test__ = False  # ce n'est pas un test automatique
 
 
 def evaluate_reserve(d, cfg, h, groups):

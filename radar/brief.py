@@ -113,7 +113,11 @@ def _bloc_valeurs(rep, main, hist):
     _, prev = _prev(hist, rep["as_of"])
     prev_ranks = _ranks(prev["p5"]) if prev and prev.get("p5") else {}
 
+    perimes = set(rep.get("cours_perimes") or [])
     lignes, forces = [], []
+    if perimes:
+        lignes.append(f"  ⚠ Cours du jour manquant pour {len(perimes)} valeurs : leur rang repose sur un ancien cours, "
+                      "il n'entre pas dans les notes.")
     for x in rep["watch"][:3]:
         p = x["p"][main]
         z = (p - mu) / sd if sd > 0 else 0.0
@@ -128,7 +132,8 @@ def _bloc_valeurs(rep, main, hist):
             ev = (f", hier {_ord(prev_ranks[x['ticker']])}" + (" (stable)" if d == 0 else f" ({'gagne' if d > 0 else 'perd'} {abs(d)} place{'s' if abs(d) > 1 else ''})"))
         lignes.append(f"  {x['name']} ({x['sector']}) : {rang}{ev} ; signal {force}, {sens} "
                       f"({_n(p * 100)} %, soit {_sn((p - 0.5) * 100)} pt par rapport à pile ou face) ; thème d'actualité dominant : {x['driver']}"
-                      + _risque_txt(rep, x["ticker"]))
+                      + _risque_txt(rep, x["ticker"])
+                      + (" ; ⚠ cours du jour manquant" if x["ticker"] in perimes else ""))
 
     ecart_max = max((abs(x["p5"] - 0.5) for x in allp), default=0) * 100
     clair = (f"  En clair : chaque jour, les {n} valeurs suivies sont classées selon leur chance de faire mieux que leur secteur "
@@ -260,6 +265,19 @@ def _ligne_regimes(evl):
     return out
 
 
+def main_int(main):
+    return int(main)
+
+
+def _suivi_marge(sv):
+    """Point de comparaison et marge d'incertitude du suivi des valeurs signalées."""
+    b, x = sv.get("beat_ic"), sv.get("excess_ic")
+    if not b or not x:
+        return " ; hasard : 50 %, trop peu de jours pour une marge d'incertitude"
+    return (f" ; hasard : 50 %. Marge d'incertitude à 90 % : {_p(b[0])} à {_p(b[1])} (écart moyen de {_sn(x[0] * 100, 2)} "
+            f"à {_sn(x[1] * 100, 2)} %), {'compatible avec le hasard' if b[0] <= 0.5 <= b[1] else 'distincte du hasard'}")
+
+
 def _bloc_fiabilite(rep, main, evl):
     rs = evl.get("reserve") or {}
     fr = rep.get("fraiche") or {}
@@ -272,6 +290,7 @@ def _bloc_fiabilite(rep, main, evl):
         l0 = (f"  Période fraîche depuis le {fr['debut']} (mesure de référence) : IC {_sn(fr['ic'], 3)}"
               + (f" (t = {_n(fr['t'])})" if fr.get("t") is not None else "") + f" sur {fr['dates']} date{'s' if fr['dates'] > 1 else ''}, "
               f"{_p(fr['justes'])} de prévisions justes"
+              + (f" (réponse unique : {_p(fr['naif'])})" if fr.get("naif") is not None else "")
               + (f" ; {fr['dates']} sur {requis}{complet}" if fr["dates"] < requis else ""))
     else:
         premier = fr.get("premier_attendu")
@@ -283,16 +302,18 @@ def _bloc_fiabilite(rep, main, evl):
     attente = (f" (fixe tant que moins de {rep['shrink_requis']} périodes indépendantes en direct : "
                f"{rep['shrink_periodes']} à ce jour)"
                if rep.get("shrink_requis") and rep.get("shrink_periodes", 0) < rep["shrink_requis"] else "")
+    naif = next((j.get("naif") for j in rep.get("journal", []) if j["horizon"] == main_int(main) and j["kind"] == "live"), None)
     lignes = [l0,
               f"  Historique, test réservé depuis le {evl['reserve_debut']} (ne sert plus aux réglages) : IC {_sn(ic, 3)} (t = {_n(t)}) ; "
               f"les 20 % les mieux classées font {_sn(net * 100, 2)} % par {main} jours de mieux que la moyenne, frais déduits{quand}",
               f"  Variables retenues : {grp} ; coefficient de confiance {_n(rep['shrink'], 2)}{attente} ; {rep['n_resolved']} prévisions résolues"
-              + (f", {_p(rep['live_hit'])} justes" if rep.get("live_hit") is not None else "")]
+              + (f", {_p(rep['live_hit'])} justes" if rep.get("live_hit") is not None else "")
+              + (f" (point de comparaison, toujours la même réponse : {_p(naif)})" if naif is not None else "")]
     lignes += _ligne_regimes(evl)
     sv = rep.get("suivi") or {}
     if sv.get("n"):
         lignes.append(f"  Valeurs signalées : {_p(sv['beat'])} ont battu le marché à {main} jours (écart moyen {_sn(sv['excess'] * 100, 2)} %, "
-                      f"{sv['n']} cas sur {sv['jours']} jour{'s' if sv['jours'] > 1 else ''})")
+                      f"{sv['n']} cas sur {sv['jours']} jour{'s' if sv['jours'] > 1 else ''})" + _suivi_marge(sv))
     else:
         lignes.append("  Suivi des valeurs signalées démarré, premier bilan après 5 séances")
     clair = ("  En clair : l'IC (coefficient d'information) mesure si le classement prévu ressemble au classement réellement observé. "
@@ -327,12 +348,16 @@ def _bloc_portefeuille(rep):
     pf = rep.get("portefeuille")
     titre = "6. Portefeuille fictif (sans argent réel)"
     if not pf or "strats" not in pf:
-        return [titre, "  Indisponible lors de ce passage.", "  Appréciation : aucune mesure possible aujourd'hui."]
+        pourquoi = ("  Cours incomplets : le suivi démarre au premier passage avec des cours complets." if rep.get("cours_perimes")
+                    else "  Indisponible lors de ce passage.")
+        return [titre, pourquoi, "  Appréciation : aucune mesure possible aujourd'hui."]
     R, M = pf["strats"]["radar"], pf["strats"]["momentum"]
     moy = pf["refs"].get("moyenne", 0.0)
     ecart = (R["perf"] - moy) * 100
     ecart_m = (R["perf"] - M["perf"]) * 100
-    lignes = [f"  Règle : {pf['regle']}",
+    attente = ([f"  ⚠ Cours incomplets au {pf['en_attente']} : suivi suspendu, chiffres arrêtés à la dernière date complète"]
+               if pf.get("en_attente") else [])
+    lignes = attente + [f"  Règle : {pf['regle']}",
               f"  Depuis le {pf['debut']} ({pf['seances']} séance{'s' if pf['seances'] > 1 else ''}) : {_perf_line(pf)}",
               f"  Radar : pire baisse {_n(R['pire_baisse'] * 100, 2)} %, frais payés {_n(R['frais'] * 100, 2)} % ; "
               f"{R['n_lignes']} lignes, dont {', '.join(R['lignes'])} ; prochaine revue dans {pf['prochaine_revue']} séance"
@@ -416,13 +441,15 @@ def _hebdo(rep, main, evl, hist, tag):
     # Journal
     jr = rep["journal"]
     L += ["C. Journal des prédictions",
-          "  Taux de réussite : " + ("; ".join(f"{j['horizon']} j ({'en direct' if j['kind'] == 'live' else 'rejeu'}) {_p(j['hit'])} sur {j['n']}" for j in jr) or "journal vide"),
+          "  Taux de réussite : " + ("; ".join(f"{j['horizon']} j ({'en direct' if j['kind'] == 'live' else 'rejeu'}) {_p(j['hit'])} sur {j['n']}"
+                                              + (f" contre {_p(j['naif'])} en répondant toujours pareil" if j.get("naif") is not None else "") for j in jr) or "journal vide"),
           "  En clair : part des prévisions dont le sens s'est révélé juste. « En direct » = prévisions faites avant les faits ; "
           "« rejeu » = prévisions recalculées sur le passé récent pour enrichir l'échantillon."]
-    best = max(jr, key=lambda j: j["hit"]) if jr else None
+    ecart = lambda j: j["hit"] - j.get("naif", 0.5)
+    best = max(jr, key=ecart) if jr else None
     L.append("  Appréciation : " + (f"meilleur résultat à {best['horizon']} j ({_p(best['hit'])}) ; "
-                                    + ("au-dessus de 50 %, le modèle reste un peu meilleur que le hasard sur cet horizon."
-                                       if best["hit"] > 0.52 else "aucun horizon ne se détache nettement du hasard cette semaine.")
+                                    + ("au-dessus de la réponse unique, écart à confirmer dans la durée."
+                                       if ecart(best) > 0.02 else "aucun horizon ne fait nettement mieux que la réponse unique.")
                                     if best else "pas encore de résultats."))
     L.append("")
 
@@ -452,6 +479,9 @@ def _hebdo(rep, main, evl, hist, tag):
           f"net de frais {_sn(rs.get('net', float('nan')) * 100, 2)} % par {main} j, ratio d'information net {_n(rs.get('ir_net', float('nan')), 2)}",
           f"  Règle de maintien (garder tant que dans les 50 % premières) : net de frais {_sn(rs.get('net_maintien', float('nan')) * 100, 2)} % par {main} j, "
           f"rotation {_p(rs.get('rotation_maintien', float('nan')))} contre {_p(rs.get('rotation', float('nan')))} sans maintien",
+          *(["  Essai de revues moins fréquentes (développement seul, aucune règle changée) : " + " ; ".join(
+              f"toutes les {x['intervalle']} séances {_sn(x['net'] * 100, 2)} % net par {main} j (ratio {_n(x['ir_net'], 2)})"
+              for x in evl["frequence"])] if evl.get("frequence") else []),
           f"  Liens événement × secteur validés : {rep['n_sig']} significatifs sur {rep['n_tests']} testés",
           "  En clair : une famille de variables n'est gardée que si elle améliore réellement la prévision. "
           "Le ratio d'information rapporte le gain à sa régularité : au-dessus de 0,5, le résultat est plutôt régulier."]

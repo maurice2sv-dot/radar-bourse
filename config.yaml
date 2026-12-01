@@ -9,6 +9,7 @@ evaluation:             # lots 2 à 4
   gain_min_ic: 0.003    # gain d'IC exigé (sur la période de développement) pour garder un groupe de variables
   reselection_jours: 7  # fréquence de la sélection des groupes de variables
   periode_fraiche_debut: 2026-11-26  # mesure honnête à partir d'ici (univers européen élargi) : aucun réglage ne s'appuie sur ces résultats
+  sous_periodes_min: 4  # un groupe de variables doit aussi améliorer l'IC dans 4 des 5 sous-périodes de développement
 univers:                # environ 500 valeurs : S&P 500 (Wikipedia, rafraîchi chaque semaine) + valeurs de la liste ci-dessous
   sp500: true           # appartenance historique appliquée (biais du survivant réduit, voir radar/univers.py)
   nouvelles_par_passage: 500   # valeurs nouvelles dont on télécharge les 10 ans d'historique à chaque passage

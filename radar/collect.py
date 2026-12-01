@@ -261,11 +261,61 @@ def collect_prices_live(cfg, con):
     for t in got:
         sans.pop(t, None)
     meta_set(con, "sans_cours", sans)
+    rattrapes = rattraper(con, [t for t in tickers if t in recents and not cfg["watchlist"][t].get("sorti")])
+    if rattrapes:
+        src.append(f"rattrapage ({rattrapes} cours)")
     # seules comptent comme anomalies les valeurs actives déjà suivies (une valeur sortie peut ne plus être cotée)
     suivies = [t for t in missing if t in recents and not cfg["watchlist"][t].get("sorti")]
     if suivies:
         errs.append(f"cours non mis à jour ({len(suivies)}) : " + ", ".join(suivies[:15]) + (" ..." if len(suivies) > 15 else ""))
     return {"sources": src, "manquants": len(missing)}, errs
+
+
+def _trous(con, tickers):
+    from . import calendrier, features
+    brut = features.load_raw_prices(con, tickers)
+    brut = brut.loc[brut.index >= brut.index.max() - pd.Timedelta(days=15)] if len(brut) else brut
+    if brut.empty:
+        return {}, brut
+    return calendrier.manquants(brut, calendrier.seances(brut), tickers), brut
+
+
+def rattraper(con, tickers):
+    """Séances récentes sans cours : nouvel essai par petits lots, puis secondes sources (Stooq, nasdaq.com).
+    Un cours d'une seconde source n'est repris que si la clôture précédente concorde à 1 % près (les ajustements
+    de dividendes diffèrent d'une source à l'autre). Renvoie le nombre de cours retrouvés. Ne lève jamais."""
+    trouves = 0
+    for source in ("yfinance", "stooq", "nasdaq"):
+        try:
+            trous, brut = _trous(con, tickers)
+            if not trous:
+                break
+            manq = sorted(trous)
+            if source == "yfinance":
+                rows = _prices_yfinance(manq, period="5d", lot=20)
+            elif source == "stooq":
+                rows = _prices_stooq(manq, years=1)
+            else:
+                rows = _closes_nasdaq([t for t in manq if "." not in t][:40])[0]
+            vus = {(r[0], r[1]): r for r in rows}
+            ok = []
+            for t, ds in trous.items():
+                for d in ds:
+                    r = vus.get((t, d.strftime("%Y-%m-%d")))
+                    if r is None:
+                        continue
+                    if source != "yfinance":
+                        avant = brut[t][brut.index < d].dropna()
+                        ref = vus.get((t, avant.index[-1].strftime("%Y-%m-%d"))) if len(avant) else None
+                        if ref is None or abs(ref[2] / avant.iloc[-1] - 1) > 0.01:
+                            continue
+                    ok.append(r)
+            con.executemany("INSERT OR REPLACE INTO prices VALUES (?,?,?,?)", ok)
+            con.commit()
+            trouves += len(ok)
+        except Exception:
+            continue
+    return trouves
 
 
 def cross_check(cfg, con, n=15):

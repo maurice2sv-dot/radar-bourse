@@ -6,7 +6,7 @@ import pathlib
 import numpy as np
 import pandas as pd
 
-from . import analysis, collect, db, europe, events, features, gdelt, gdelt_events, journal, model, portefeuille, regime, risque, univers
+from . import analysis, calendrier, collect, db, europe, events, features, gdelt, gdelt_events, journal, model, portefeuille, regime, risque, univers
 
 
 def score_new(con, cfg):
@@ -75,12 +75,15 @@ def evaluation(con, d, cfg, h, macro=None):
     # couverture de chaque groupe (valeurs ayant des données) : une source qui arrive relance la sélection
     cov = {g: int(d.loc[d[f].notna().any(axis=1), "ticker"].nunique()) for g, f in model.GROUPS.items()}
     grown = sel is not None and any(n > 1.2 * sel.get("couverture", {}).get(g, 0) + 1 for g, n in cov.items())
-    stale = (sel is None or sel.get("reserve_debut") != debut or sel.get("version") != 4 or grown
+    stale = (sel is None or sel.get("reserve_debut") != debut or sel.get("version") != 5 or grown
              or (today - dt.date.fromisoformat(sel["date"])).days >= cfg["evaluation"].get("reselection_jours", 7))
     if stale:
         groups, trace, dev = model.select_groups(d, cfg, h)
-        sel = {"version": 4, "date": today.isoformat(), "reserve_debut": debut, "groupes": groups, "trace": trace, "dev": dev,
+        sel = {"version": 5, "date": today.isoformat(), "reserve_debut": debut, "groupes": groups, "trace": trace, "dev": dev,
                "couverture": cov}
+        dates, dev_folds, _ = model.split(d, cfg, h)
+        sel["frequence"] = model.test_frequence(model.walk(d, model.feats_for(groups), h, dev_folds, dates), h,
+                                                cfg["evaluation"].get("cout_bps", 10))
         db.meta_set(con, "selection", sel)
     res = sel.get("reserve_cache") if not stale else None
     if res is None or sel.get("reserve_groupes") != sel["groupes"]:
@@ -169,6 +172,19 @@ def run(cfg, root=".", do_replay=True):
     wl = {t: wl_full[t] for t in close.columns}
     member = univers.mask(membership, close.index, close.columns)
     close_m = close.where(member)
+    # cours bruts et séances attendues : aucune note sur un cours reporté, trous signalés
+    brut = features.load_raw_prices(con, close.columns)
+    suivis = [t for t in close.columns if t in actives]
+    if live:
+        attendu = calendrier.seances(brut, close.index[-1])
+        trous = calendrier.manquants(brut, attendu, suivis)
+        if trous:
+            dates = sorted({d for ds in trous.values() for d in ds})
+            errs.insert(0, f"cours manquants ({len(trous)} valeurs sur {len(suivis)}, séances du "
+                        + ", ".join(d.strftime("%d/%m") for d in dates) + ") : " + ", ".join(sorted(trous)[:15])
+                        + (" ..." if len(trous) > 15 else ""))
+    else:
+        attendu = None
     sus = collect.suspicious_moves(close, member)
     if sus:
         errs.append("cours suspects (plus de 40 % en une séance, à vérifier) : " + ", ".join(sus[:8]))
@@ -190,8 +206,13 @@ def run(cfg, root=".", do_replay=True):
     # 2. Journal : rejeu point-in-time puis résolution
     if do_replay:
         log["rejeu"] = replay(con, df0, features.ALL_FEATS, cfg)
-    log["resolues"] = journal.resolve(con, close_m, wl)
-    log["signalees_resolues"] = journal.resolve_watch(con, close_m, h=main)
+    a_renoter = journal.renoter(con)
+    if a_renoter:
+        log["notes_recalculees"] = int(a_renoter)
+    notes = brut.where(univers.mask(membership, brut.index, brut.columns))
+    appartient = univers.mask(membership, brut.index, brut.columns)
+    log["resolues"] = journal.resolve(con, notes, wl, attendu=attendu, membre=appartient)
+    log["signalees_resolues"] = journal.resolve_watch(con, notes, h=main, attendu=attendu, membre=appartient)
 
     # 3. Apprentissage : poids des sources et des couples catégorie x secteur, avec test de signification
     n_tests, n_sig = journal.learn_weights(con, close_m, scores, wl, h=main)
@@ -206,9 +227,13 @@ def run(cfg, root=".", do_replay=True):
     preds["p_up"] = 0.5 + k * (preds["p_raw"] - 0.5)
     rep = analysis.analyze(df, scores, close, dict(cfg, watchlist=wl), preds, wcs, cal, macro)
     run_date = last.strftime("%Y-%m-%d")
-    journal.log_watch(con, run_date, [w["ticker"] for w in rep["watch"][:3]], [w["p"][str(main)] for w in rep["watch"][:3]])
+    # une prévision faite sur un ancien cours (trou à la date du signal) n'entre pas au journal
+    perimes = calendrier.sans_cours_le(brut, attendu, suivis, last) if live else set()
+    signalees = [w for w in rep["watch"][:3] if w["ticker"] not in perimes]
+    journal.log_watch(con, run_date, [w["ticker"] for w in signalees], [w["p"][str(main)] for w in signalees])
     journal.log_predictions(con, run_date, [(r.ticker, int(r.h), r.p_up, r.p_raw, rep["drivers"][r.ticker])
-                                            for r in preds.itertuples()], "live")
+                                            for r in preds.itertuples() if r.ticker not in perimes], "live")
+    rep["cours_perimes"] = sorted(perimes)
 
     def w(kind, where=""):
         return [{"key": a, "value": b, "n": c, "hits": d, "z": z} for a, b, c, d, z in
@@ -241,10 +266,16 @@ def run(cfg, root=".", do_replay=True):
         errs.append(f"suivi européen : {type(ex).__name__} {str(ex)[:80]}")
     try:  # portefeuille fictif : règle appliquée sans argent réel, état conservé dans data/
         nom = "portefeuille.json" if cfg["mode"] == "live" else "portefeuille_demo.json"
-        rep["portefeuille"] = portefeuille.update(close, rep["all_p5"], run_date, out / nom, rep["cout_bps"],
-                                                  member=member, macro=macro, refs=cfg.get("references"),
-                                                  profils={t: x["profil"] for t, x in rq.items()},
-                                                  frein=bool(rep.get("regime", {}).get("frein")))
+        if live and not calendrier.complet(brut, attendu, suivis, last):
+            # cours incomplets : le portefeuille attend, les séances seront reprises avec les cours réels
+            etat = portefeuille.apercu(out / nom)
+            if etat:
+                rep["portefeuille"] = dict(etat, en_attente=run_date)
+        else:
+            rep["portefeuille"] = portefeuille.update(close, rep["all_p5"], run_date, out / nom, rep["cout_bps"],
+                                                      member=member, macro=macro, refs=cfg.get("references"),
+                                                      profils={t: x["profil"] for t, x in rq.items()},
+                                                      frein=bool(rep.get("regime", {}).get("frein")))
     except Exception as ex:
         errs.append(f"portefeuille fictif : {type(ex).__name__} {str(ex)[:80]}")
     (out / "report.json").write_text(json.dumps(rep, ensure_ascii=False, default=float, indent=1))

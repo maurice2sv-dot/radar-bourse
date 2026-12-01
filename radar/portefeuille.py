@@ -26,7 +26,7 @@ from .model import MAINTIEN  # même règle que l'évaluation (choix fait sur la
 
 PART = 0.20
 DUREE = 5
-VERSION = 5  # 5 : univers européen élargi (compteur remis à zéro le 26/11/2026) ; 4 : maintien porté à 50 %
+VERSION = 6  # 6 : suivi suspendu si cours incomplets, nouvelle sélection des variables (décembre 2026) ; 5 : univers européen élargi (compteur remis à zéro le 26/11/2026) ; 4 : maintien porté à 50 %
 PROFILS = ("prudent", "équilibré", "dynamique")
 STRATS = ("radar", "momentum") + tuple(f"radar_{p}" for p in PROFILS) + ("radar_frein",)
 # règles par profil : le classement du radar appliqué à l'intérieur de chaque tiers de volatilité,
@@ -191,6 +191,12 @@ def update(close, all_p5, run_date, path, cout_bps=10, member=None, macro=None, 
     st["historique"] = st["historique"][-400:]
     path.write_text(json.dumps(st, ensure_ascii=False, indent=1), encoding="utf-8")
     return resume(st)
+
+
+def apercu(path):
+    """État actuel sans le faire avancer (None si le suivi n'a pas encore démarré)."""
+    st = _load(pathlib.Path(path))
+    return resume(st) if st else None
 
 
 def resume(st):
