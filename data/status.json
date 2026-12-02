@@ -1,9 +1,10 @@
 {
- "genere_utc": "2026-12-01 21:46",
+ "genere_utc": "2026-12-02 17:45",
  "mode": "live",
- "cours_au": "2026-11-30",
+ "cours_au": "2026-12-01",
  "jours_de_retard": 1,
  "anomalies": [
+  "flux france24 : HTTPError",
   "valeurs actives écartées faute d'historique (7) : ROG.SW, HONA, SNDK, VYLR, WBD, KVUE, PSKY"
  ],
  "journal": {
@@ -15,7 +16,7 @@
   },
   "cours": [
    "yfinance (698)",
-   "rattrapage (3 cours)"
+   "rattrapage (1 cours)"
   ],
   "controle_croise": "Nasdaq : 15 valeurs comparées, 0 écart(s)",
   "resultats": {
@@ -24,22 +25,24 @@
   },
   "marches": 16,
   "fondamentaux": {
-   "rafraichies": 53,
+   "rafraichies": 72,
    "sans_cik": 9
   },
-  "flux_ok": 5,
+  "flux_ok": 4,
   "gdelt_series": 3,
   "gdelt_evenements": {
-   "jours_acquis": 0,
-   "sources": {},
+   "jours_acquis": 1,
+   "sources": {
+    "v1": 1
+   },
    "historique": {
-    "jours": 1091,
+    "jours": 1092,
     "du": "2023-11-18",
-    "au": "2026-11-30"
+    "au": "2026-12-01"
    }
   },
-  "gdelt_signaux": 8450,
-  "nouveaux_articles": 95,
+  "gdelt_signaux": 8455,
+  "nouveaux_articles": 107,
   "univers_du_jour": 589,
   "couverture_indice": {
    "2016": 0.767,
@@ -55,8 +58,7 @@
    "2026": 0.984
   },
   "rejeu": 0,
-  "notes_recalculees": 8690,
-  "resolues": 7536,
-  "signalees_resolues": 15
+  "resolues": 1160,
+  "signalees_resolues": 3
  }
 }
