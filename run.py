@@ -16,7 +16,7 @@ cfg = yaml.safe_load((root / a.config).read_text())
 if a.mode:
     cfg["mode"] = a.mode
 rep = pipeline.run(cfg, root, do_replay=not a.no_replay)
-dashboard.render(rep, root / "dashboard.html")
 daily = brief.generate(rep, root / "data")
+dashboard.render(rep, root / "dashboard.html", daily)
 print("\n".join(daily))
 print("journal d'exécution :", rep["log"])

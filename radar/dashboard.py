@@ -56,6 +56,7 @@ td{padding:7px 8px 7px 0;border-bottom:1px solid var(--line);vertical-align:top}
 .list{margin:0;padding:0;list-style:none}.list li{padding:8px 0;border-bottom:1px solid var(--line);font-size:14px}
 details{margin-top:14px}summary{cursor:pointer;font-weight:600;padding:12px 16px;background:var(--surface);border:1px solid var(--line);border-radius:10px}
 details>div{padding-top:14px}
+.avis{margin:10px 0 14px;padding:10px 14px;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:8px;font-size:14.5px}
 footer{margin-top:34px;padding:18px 0 40px;border-top:1px solid var(--line);font-size:13px;color:var(--ink2)}
 @media (max-width:560px){.m{display:none}td{padding-right:5px}.big{font-size:25px}.bar{grid-template-columns:minmax(0,7.5em) 1fr 5.2em;gap:8px;font-size:13.5px}}
 """
@@ -128,6 +129,29 @@ def spark(v):
     color = "ink2"  # neutre : la couleur bleu/orange est réservée au signal du modèle
     return (f'<svg class="spark" viewBox="0 0 100 100" preserveAspectRatio="none" role="img" aria-label="Cours sur 60 jours : {pc(chg, 1, True)}">'
             f'{poly(pts, color)}{points(pts[-1:], color, 7)}</svg><div class="small">Cours sur 60 jours : <b>{pc(chg, 1, True)}</b></div>')
+
+
+# Bloc du brief -> titre du tableau de bord sous lequel reprendre son appréciation.
+REPERES = {"1": "<h2>Valeurs à surveiller</h2>", "2": "Les mieux classées par profil de risque</h3>",
+           "3": "<h3>Technologies à veiller</h3>", "4": "<h2>Marchés et actualité</h2>",
+           "5": "<h2>Peut-on s\'y fier ?</h2>", "6": "<h2>Portefeuille fictif</h2>"}
+
+
+def appreciations(lignes):
+    """Numéro de bloc du brief -> texte de sa ligne « Appréciation »."""
+    avis, bloc = {}, None
+    for ligne in lignes:
+        tete = ligne.split(". ", 1)[0]
+        if tete.isdigit():
+            bloc = tete
+        elif bloc and ligne.strip().startswith("Appréciation :"):
+            t = ligne.split(":", 1)[1].strip()
+            avis[bloc] = t[:1].upper() + t[1:]
+    return avis
+
+
+def encart(texte, titre="Appréciation"):
+    return f'<p class="avis"><b>{titre} :</b> {e(texte)}</p>'
 
 
 # ---------------------------------------------------------------- sections
@@ -452,7 +476,8 @@ def methode(rep):
     return "".join(h)
 
 
-def render(rep, path):
+def render(rep, path, brief=()):
+    avis = appreciations(brief)
     out = ['<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
            f'<title>Radar bourse</title><style>{CSS}</style></head><body>', entete(rep)]
     pf = portefeuille(rep)
@@ -468,7 +493,13 @@ def render(rep, path):
     if rep.get("errors") or stale:
         msg = ([f'Cours figés depuis {rep["stale_days"]} jours.'] if stale else []) + rep.get("errors", [])
         out.append('<div class="banner"><b>Anomalies de collecte :</b> ' + e(" ; ".join(msg)) + "</div>")
-    out += [valeurs(rep), classement(rep), eu, marches(rep), tendances(rep), pf, fiabilite(rep), methode(rep)]
+    corps = "".join([valeurs(rep), classement(rep), eu, marches(rep), tendances(rep), pf, fiabilite(rep), methode(rep)])
+    for bloc, repere in REPERES.items():
+        if bloc in avis:
+            corps = corps.replace(repere, repere + encart(avis[bloc]), 1)
+    out.append(corps)
+    if "7" in avis:
+        out.append(encart(avis["7"], "État de la collecte"))
     out.append(f'<footer>Veille informative, pas un conseil en investissement. Les probabilités sont volontairement rapprochées de 50 % tant que le journal n\'a pas prouvé leur fiabilité. '
                f'{len(rep["all_p5"])} valeurs suivies, {rep.get("n_articles", 0)} signaux analysés, généré le {e(rep.get("generated_utc", ""))} UTC.</footer></main></body></html>')
     open(path, "w", encoding="utf-8").write("".join(out))

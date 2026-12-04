@@ -4,7 +4,7 @@ import pathlib
 import numpy as np
 import pandas as pd
 
-from radar import brief, collect
+from radar import brief, collect, dashboard
 
 
 def test_cours_suspects():
@@ -86,3 +86,13 @@ def test_controle_croise_absent_signale(tmp_path, monkeypatch):
     log, errs = collect.cross_check({"watchlist": {"AAA": {}, "BBB": {}}}, con)
     assert errs and errs[0].startswith("contrôle croisé des cours indisponible (Stooq : RuntimeError HTTP 403")
     assert "Nasdaq" in errs[0]
+
+
+def test_appreciations_dans_le_tableau_de_bord(tmp_path):
+    rep = json.loads((pathlib.Path(__file__).resolve().parents[1] / "data" / "report.json").read_text())
+    daily = brief.generate(rep, tmp_path)
+    avis = dashboard.appreciations(daily)
+    assert set(avis) == set("1234567")
+    dashboard.render(rep, tmp_path / "d.html", daily)
+    page = (tmp_path / "d.html").read_text(encoding="utf-8")
+    assert page.count('class="avis"') == 7
