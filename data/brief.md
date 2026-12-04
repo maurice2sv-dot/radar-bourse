@@ -1,59 +1,64 @@
-Radar bourse, cours au 2026-12-02, généré le 2026-12-03 19:51 UTC
+Radar bourse, cours au 2026-12-03, généré le 2026-12-04 10:27 UTC
 
 1. Valeurs à surveiller
   ⚠ Cours du jour manquant pour 1 valeurs : leur rang repose sur un ancien cours, il n'entre pas dans les notes.
-  Thales (Défense) : 551e sur 589, hier 423e (perd 128 places) ; signal modéré, défavorable (49,4 %, soit -0,6 pt par rapport à pile ou face) ; thème d'actualité dominant : militaire ; profil équilibré (volatilité 30 % par an, bêta 0,6, pire baisse sur un an -21 %)
-  Dassault Aviation (Défense) : 463e sur 589, hier 218e (perd 245 places) ; signal faible, défavorable (49,6 %, soit -0,4 pt par rapport à pile ou face) ; thème d'actualité dominant : militaire ; profil équilibré (volatilité 29 % par an, bêta 0,6, pire baisse sur un an -21 %)
-  Axon Enterprise (Défense) : 514e sur 589, hier 536e (gagne 22 places) ; signal faible, défavorable (49,5 %, soit -0,5 pt par rapport à pile ou face) ; thème d'actualité dominant : militaire ; profil dynamique (volatilité 66 % par an, bêta 2,0, pire baisse sur un an -55 %)
-  En clair : chaque jour, les 589 valeurs suivies sont classées selon leur chance de faire mieux que leur secteur sur 5 séances. 50 % équivaut à pile ou face. Les écarts restent toujours petits (aujourd'hui 2,6 pt au plus), c'est donc le rang et la force du signal qui comptent, pas le pourcentage brut. Signal « net » : la valeur se détache nettement des autres (haut ou bas du classement) ; « faible » : elle reste dans le peloton. Ces trois valeurs sont retenues pour l'attention qu'elles suscitent (actualité, volumes, résultats proches), pas parce qu'elles sont en tête : un signal défavorable invite plutôt à la prudence.
-  Appréciation : signaux faibles à modérés, aucune valeur ne se détache vraiment : journée sans conviction particulière.
+  Thales (Défense) : 572e sur 590, hier 551e (perd 21 places) ; signal net, défavorable (48,9 %, soit -1,1 pt par rapport à pile ou face) ; thème d'actualité dominant : militaire ; profil équilibré (volatilité 30 % par an, bêta 0,6, pire baisse sur un an -21 %)
+  Honeywell Aerospace (Défense) : 536e sur 590 ; signal modéré, défavorable (49,4 %, soit -0,6 pt par rapport à pile ou face) ; thème d'actualité dominant : militaire ; profil dynamique (volatilité 78 % par an, bêta 2,1, pire baisse sur un an -45 %)
+  Axon Enterprise (Défense) : 544e sur 590, hier 514e (perd 30 places) ; signal modéré, défavorable (49,4 %, soit -0,6 pt par rapport à pile ou face) ; thème d'actualité dominant : militaire ; profil dynamique (volatilité 66 % par an, bêta 2,0, pire baisse sur un an -55 %)
+  Constat : 1 signal net (0 favorable, 1 défavorable). Écart maximal à 50 % dans l'ensemble du classement : 1,7 pt.
+  Appréciation : pistes de veille à recouper avec l'actualité, l'avantage statistique restant mince valeur par valeur. Des signaux tous défavorables invitent plutôt à la prudence. La fiabilité du modèle n'est pas encore démontrée en conditions réelles.
+  Fonctionnement : chaque jour, les 590 valeurs suivies sont classées selon leur chance de faire mieux que leur secteur sur 5 séances. 50 % équivaut à pile ou face. Les écarts à 50 % sont petits par construction : le rang et la force du signal sont plus parlants que le pourcentage brut. Signal « net » : la valeur se détache nettement des autres (haut ou bas du classement) ; « faible » : elle reste dans le peloton. Ces trois valeurs sont retenues pour l'attention qu'elles suscitent (actualité, volumes, résultats proches), pas parce qu'elles sont en tête.
 
 2. Par profil de risque
-  Prudent (peu agité), 197 valeurs, volatilité de 15 à 28 % par an : Assurant (5e, 50,5 %, bêta 0,6) ; Aflac (13e, 50,4 %, bêta 0,3) ; Munich Re (16e, 50,4 %, bêta 0,3)
-  Équilibré, 196 valeurs, volatilité de 28 à 36 % par an : Dollar General (10e, 50,5 %, bêta 1,3) ; West Pharmaceutical Services (11e, 50,4 %, bêta 1,0) ; Nucor (14e, 50,4 %, bêta 1,2)
-  Dynamique (très agité), 196 valeurs, volatilité de 37 à 194 % par an : Williams-Sonoma, Inc. (1re, 51,4 %, bêta 2,0) ; Corteva, Inc. (2e, 50,7 %, bêta 0,8) ; Skydance (3e, 50,6 %, bêta 1,3)
-  En clair : les valeurs sont réparties en trois tiers selon leur agitation sur un an (volatilité : ampleur habituelle des variations, en % par an). Le bêta mesure la sensibilité au marché : 1 = suit le marché, 1,5 = amplifie ses mouvements de moitié, 0,5 = les amortit, négatif = évolue souvent à contre-courant (cas récent du pétrole). Une valeur dynamique peut gagner ou perdre beaucoup plus qu'une valeur prudente, dans les deux sens. Le risque se mesure bien ; le potentiel, beaucoup moins : le classement reste celui du modèle.
-  Appréciation : les signaux les plus marqués se trouvent dans le profil dynamique ; c'est fréquent, les valeurs agitées produisant des écarts plus grands, sans que cela prouve un meilleur potentiel.
+  Prudent (peu agité), 197 valeurs, volatilité de 15 à 28 % par an : Deutsche Börse (3e, 50,7 %, bêta 0,1) ; Assurant (4e, 50,7 %, bêta 0,6) ; Travelers Companies (The) (6e, 50,6 %, bêta 0,4)
+  Équilibré, 196 valeurs, volatilité de 28 à 37 % par an : FedEx (10e, 50,5 %, bêta 1,3) ; eBay Inc. (13e, 50,5 %, bêta 0,8) ; Ulta Beauty (14e, 50,5 %, bêta 1,1)
+  Dynamique (très agité), 197 valeurs, volatilité de 37 à 194 % par an : Williams-Sonoma, Inc. (1re, 51,1 %, bêta 2,0) ; Stanley Black & Decker (2e, 50,8 %, bêta 2,1) ; Coinbase (5e, 50,7 %, bêta 2,5)
+  Constat : les signaux les plus marqués se trouvent dans le profil dynamique.
+  Appréciation : cela ne désigne pas un potentiel supérieur : les valeurs agitées produisent souvent des écarts plus grands. Le risque se mesure bien, le potentiel beaucoup moins. La fiabilité du modèle n'est pas encore démontrée en conditions réelles.
+  Fonctionnement : les valeurs sont réparties en trois tiers selon leur agitation sur un an (volatilité : ampleur habituelle des variations, en % par an). Le bêta mesure la sensibilité au marché : 1 = suit le marché, 1,5 = amplifie ses mouvements de moitié, 0,5 = les amortit, négatif = évolue souvent à contre-courant. Une valeur dynamique peut gagner ou perdre beaucoup plus qu'une valeur prudente, dans les deux sens.
 
 3. Technologie à veiller
-  En calibrage, encore 4 jours de bourse
-  En clair : le radar compte les mentions de chaque technologie (IA, semi-conducteurs, quantique...) dans la presse et compare les 7 derniers jours à l'habitude. Une hausse inhabituelle précède parfois un intérêt des investisseurs.
-  Appréciation : pas encore exploitable, l'historique est trop court pour distinguer une vraie montée d'un bruit passager.
+  Constat : calibrage en cours, encore 3 jours de bourse.
+  Appréciation : rubrique pas encore exploitable : l'historique est trop court pour distinguer une vraie montée d'un bruit passager. Premier avis possible à la fin du calibrage.
+  Fonctionnement : le radar compte les mentions de chaque technologie (IA, semi-conducteurs, quantique...) dans la presse et compare les 7 derniers jours à l'habitude.
 
 4. Alerte marchés et actualité
-  Asie (dernière séance close) : Nikkei 225 +0,5 % le 02/12 ; Hang Seng -0,6 % le 02/12 ; Shanghai +0,4 % le 02/12
-  Europe (dernière séance close) : CAC 40 +1,7 % le 02/12 ; DAX +0,9 % le 02/12 ; Euro Stoxx 50 +1,2 % le 02/12 ; FTSE 100 +1,3 % le 02/12 ; SMI +1,2 % le 02/12
-  Valeurs européennes les mieux classées : Munich Re (16e) ; ASML (25e) ; Deutsche Börse (29e) ; Sanofi (54e) ; Air Liquide (66e)
-  Valeurs européennes les plus fortes sur 20 séances : argenx +31,5 % ; Sanofi +19,9 % ; Engie +9,3 % ; Rolls-Royce +8,9 % ; Thales +8,9 %
+  Asie (dernière séance close) : Nikkei 225 +1,6 % le 03/12 ; Hang Seng -0,6 % le 03/12 ; Shanghai -0,1 % le 03/12
+  Europe (dernière séance close) : CAC 40 +0,1 % le 03/12 ; DAX +0,0 % le 03/12 ; Euro Stoxx 50 +0,2 % le 03/12 ; FTSE 100 +0,0 % le 03/12 ; SMI -0,2 % le 03/12
+  Valeurs européennes les mieux classées : Deutsche Börse (3e) ; Bayer (44e) ; TotalEnergies (51e) ; Shell (64e) ; AB InBev (67e)
+  Valeurs européennes les plus fortes sur 20 séances : argenx +34,2 % ; Sanofi +18,8 % ; Siemens Energy +17,2 % ; Thales +15,7 % ; Rolls-Royce +14,9 %
   Actualité : aucune pression inhabituelle (thème le plus actif : sécuritaire, ×1,0 la normale)
-  Événement marquant : Accord LFI-Les Écologistes : les concessions sur l’international seront-elles respectées ? (france24)
-  À venir : résultats Brown–Forman le 03/12 ; résultats Cooper Companies (The) le 03/12 ; résultats Kroger le 03/12 ; résultats Veeva Systems le 03/12
-  Régime de marché : calme (VIX 18,4 ; S&P 500 +2,8 % sur 5 séances ; 5 % sous son plus haut d'un an)
+  Événement marquant : "Pas de consensus" à l'Otan pour abattre des missiles russes au-dessus de l'Ukraine, selon Rutte (france24)
+  À venir : résultats AutoZone le 08/12 ; résultats Lululemon Athletica le 08/12 ; résultats Synopsys le 08/12 ; résultats Casey's le 08/12
+  Régime de marché : calme (VIX 18,5 ; S&P 500 +3,1 % sur 5 séances ; 5 % sous son plus haut d'un an)
   Frein anti-krach du momentum : inactif
-  En clair : le VIX mesure la nervosité attendue sur la bourse américaine (sous 15 : calme ; 15 à 20 : normal ; 20 à 30 : tension ; au-delà de 30 : stress). La pression d'actualité compare le volume d'articles par thème à sa moyenne : ×1 = habituel, ×2 ou plus = inhabituel. Les bourses asiatiques (Tokyo, Hong Kong, Shanghai) ferment avant l'ouverture de l'Europe : une forte variation y donne souvent le ton de la séance européenne ; alerte au-delà de 3 % sur une séance ou de 10 % de baisse sur 20 séances. Régime de marché : calme (VIX sous 20), tension (20 à 30), stress (30 ou plus, ou S&P 500 en baisse de 5 % en 5 séances), krach (40 ou plus, ou baisse de 10 % en 5 séances). Le frein anti-krach s'active après un marché baissier agité : c'est dans les rebonds qui suivent que les stratégies de tendance subissent leurs pires pertes.
-  Appréciation : climat de marché normal (VIX 18,4), actualité dans la norme, 14 rendez-vous de résultats proches. Historiquement, dans ce climat (1397 dates), le classement a un IC de +0,007 (t = 1,0) : léger avantage, non significatif.
+  Constat : climat de marché normal (VIX 18,5), actualité dans la norme, 11 rendez-vous de résultats proches.
+  Appréciation : pas d'alerte particulière à court terme. Les résultats attendus peuvent déplacer les titres concernés bien au-delà de ce que le classement anticipe. Historiquement, dans ce climat, le classement montre : léger avantage, non significatif.
+  Fonctionnement : le VIX mesure la nervosité attendue sur la bourse américaine (sous 15 : calme ; 15 à 20 : normal ; 20 à 30 : tension ; au-delà de 30 : stress). La pression d'actualité compare le volume d'articles par thème à sa moyenne : ×1 = habituel, ×2 ou plus = inhabituel. Les bourses asiatiques (Tokyo, Hong Kong, Shanghai) ferment avant l'ouverture de l'Europe : une forte variation y donne souvent le ton de la séance européenne ; alerte au-delà de 3 % sur une séance ou de 10 % de baisse sur 20 séances. Régime de marché : calme (VIX sous 20), tension (20 à 30), stress (30 ou plus, ou S&P 500 en baisse de 5 % en 5 séances), krach (40 ou plus, ou baisse de 10 % en 5 séances). Le frein anti-krach s'active après un marché baissier agité : les rebonds qui suivent sont historiquement défavorables aux stratégies de tendance.
 
 5. Fiabilité du modèle
-  Période fraîche depuis le 2026-11-26 (mesure de référence) : 0 date sur 20, premier résultat attendu après la séance du 2026-12-03, 20 dates vers le 2026-12-30
+  Période fraîche depuis le 2026-11-26 (mesure de référence) : IC +0,223 sur 1 date, 55 % de prévisions justes (réponse unique : 54 %) ; 1 sur 20, 20 dates vers le 2026-12-30
   Historique, test réservé depuis le 2025-11-17 (ne sert plus aux réglages) : IC +0,024 (t = 1,5) ; les 20 % les mieux classées font +0,10 % par 5 jours de mieux que la moyenne, frais déduits ; calculé le 2026-12-01, prochain recalcul à partir du 2026-12-08
-  Variables retenues : prix + calendrier ; coefficient de confiance 0,30 (fixe tant que moins de 20 périodes indépendantes en direct : 2 à ce jour) ; 3520 prévisions résolues, 49 % justes (point de comparaison, toujours la même réponse : 51 %)
+  Variables retenues : prix + calendrier ; coefficient de confiance 0,30 (fixe tant que moins de 20 périodes indépendantes en direct : 2 à ce jour) ; 4192 prévisions résolues, 51 % justes (point de comparaison, toujours la même réponse : 52 %)
   Selon le climat de marché (IC hors échantillon) : calme +0,007 (1397 dates) ; tension +0,019 (631 dates) ; stress +0,029 (116 dates) ; krach +0,031 (39 dates) ; épisodes de stress : fin 2018 +0,020 ; Covid 2020 +0,030 ; rebond 2020 +0,060 ; baisse 2022 +0,010
   Frein anti-krach, effet passé (28 périodes de 5 séances où il aurait été actif) : radar -0,10 % contre -0,17 % avec frein, par période, avant frais ; le frein fait mieux 15 fois sur 28
-  Valeurs signalées : 67 % ont battu le marché à 5 jours (écart moyen +2,42 %, 21 cas sur 7 jours) ; hasard : 50 %. Marge d'incertitude à 90 % : 57 % à 76 % (écart moyen de -0,41 à +5,83 %), distincte du hasard
-  En clair : l'IC (coefficient d'information) mesure si le classement prévu ressemble au classement réellement observé. 0 = hasard ; 0,02 à 0,05 = avantage modeste mais réel, niveau courant chez les professionnels. Le t indique si ce résultat peut être dû à la chance : au-dessus de 2, c'est peu probable. La « période fraîche » ne contient que des prévisions faites avant les faits, après le dernier réglage du modèle : c'est désormais la seule mesure qui compte. Le test réservé, consulté souvent, reste affiché pour mémoire.
-  Appréciation : période fraîche encore trop courte (0 date sur 20 au moins) ; l'historique montre un léger avantage net de frais, mais trop incertain pour écarter le hasard (t inférieur à 2).
+  Valeurs signalées : 71 % ont battu le marché à 5 jours (écart moyen +3,32 %, 24 cas sur 8 jours) ; hasard : 50 %. Marge d'incertitude à 90 % : 58 % à 83 % (écart moyen de +0,43 à +6,54 %), distincte du hasard
+  Constat : période fraîche : 1 date sur 20 ; test historique : IC +0,024 (t = 1,5).
+  Appréciation : modèle non éprouvé en conditions réelles. L'historique montre un léger avantage net de frais, mais trop incertain pour écarter le hasard. En direct à 5 jours, le modèle fait mieux que la réponse unique (52 % contre 52 %). Le suivi des valeurs signalées (8 jours) est trop court pour conclure. Prochaine échéance : 20 dates de période fraîche vers le 2026-12-30.
+  Fonctionnement : l'IC (coefficient d'information) mesure si le classement prévu ressemble au classement réellement observé. 0 = hasard ; 0,02 à 0,05 = niveau courant chez les professionnels quand il est confirmé. Le t indique si ce résultat peut être dû à la chance : au-dessus de 2, c'est peu probable. La « période fraîche » ne contient que des prévisions faites avant les faits, après le dernier réglage du modèle : c'est la mesure de référence. Le test réservé, consulté souvent, est affiché pour mémoire.
 
 6. Portefeuille fictif (sans argent réel)
   Règle : 20 % les mieux classées, parts égales, revues toutes les 5 séances, maintien tant qu'elles restent dans les 50 % premières, frais 10 pb par sens
-  Depuis le 2026-11-30 (2 séances) : radar +1,26 % ; momentum +1,86 % ; moyenne de l'univers +1,08 % ; S&P 500 +0,81 % ; Stoxx 600 +1,91 %
-  Radar : pire baisse 0,00 %, frais payés 0,10 % ; 118 lignes, dont Datadog, Vertiv, Comfort Systems USA, Supermicro, AMD ; prochaine revue dans 3 séances
-  Radar avec frein anti-krach (depuis le 2026-11-30) : +1,26 % ; frein inactif, identique au radar
-  Par profil, radar contre moyenne du profil : prudent +0,79 % contre +0,76 % ; équilibré +0,42 % contre +0,58 % ; dynamique +2,78 % contre +1,90 %
-  En clair : deux règles sont appliquées sans argent réel, avec les mêmes frais. « Radar » suit le classement du modèle ; « momentum » achète simplement ce qui a le plus monté sur 12 mois. Si le radar ne fait pas mieux que cette règle naïve, sa complexité ne sert à rien. Les indices réels (S&P 500, Stoxx 600) montrent ce qu'aurait rapporté un simple fonds indiciel. Par profil, la même règle est appliquée dans chaque tiers de risque et jugée contre la moyenne de ce tiers. « Radar avec frein » répartit ses lignes entre les cinq tranches de tendance quand le frein est actif, pour mesurer si ce garde-fou évite les pertes des rebonds. Il faut plusieurs mois pour conclure.
-  Appréciation : tendance provisoire : le radar est en avance de 0,18 pt sur la moyenne et en retard de 0,60 pt sur le momentum ; trop tôt pour conclure (2 séances sur au moins 60).
+  Depuis le 2026-11-30 (3 séances) : radar +1,37 % ; momentum +3,29 % ; moyenne de l'univers +1,29 % ; S&P 500 +0,85 % ; Stoxx 600 +1,98 %
+  Radar : pire baisse 0,00 %, frais payés 0,10 % ; 118 lignes, dont Biogen, AMD, Datadog, Marvell Technology, Lumentum ; prochaine revue dans 2 séances
+  Radar avec frein anti-krach (depuis le 2026-11-30) : +1,37 % ; frein inactif, identique au radar
+  Par profil, radar contre moyenne du profil : prudent +0,27 % contre +0,34 % ; équilibré +0,55 % contre +0,49 % ; dynamique +3,68 % contre +3,02 %
+  Constat : le radar est en avance de 0,08 pt sur la moyenne et en retard de 1,93 pt sur le momentum (3 séances).
+  Appréciation : trop tôt pour juger la performance : ces écarts peuvent relever du hasard. Premier avis possible dans 57 séances au moins.
+  Fonctionnement : deux règles sont appliquées sans argent réel, avec les mêmes frais. « Radar » suit le classement du modèle ; « momentum » achète simplement ce qui a le plus monté sur 12 mois. Elle sert de point de comparaison au radar. Les indices réels (S&P 500, Stoxx 600) montrent ce qu'aurait rapporté un simple fonds indiciel. Par profil, la même règle est appliquée dans chaque tiers de risque et jugée contre la moyenne de ce tiers. « Radar avec frein » répartit ses lignes entre les cinq tranches de tendance quand le frein est actif, pour mesurer l'effet de ce garde-fou.
 
 7. État de la collecte
-  ANOMALIES : cours manquants (1 valeurs sur 589, séances du 02/12) : AES ; cours non mis à jour (1) : AES ; valeurs actives écartées faute d'historique (7) : ROG.SW, HONA, SNDK, VYLR, WBD, KVUE, PSKY
-  Appréciation : données incomplètes, les blocs ci-dessus sont à lire avec réserve.
+  Constat : anomalies : cours manquants (2 valeurs sur 590, séances du 02/12, 03/12) : AES, TECH ; valeurs actives écartées faute d'historique (6) : ROG.SW, SNDK, VYLR, WBD, KVUE, PSKY.
+  Appréciation : données incomplètes, l'ensemble du brief est à lire avec réserve.
 
 Veille informative, pas un conseil en investissement.

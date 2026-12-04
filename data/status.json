@@ -1,16 +1,13 @@
 {
- "genere_utc": "2026-12-03 19:51",
+ "genere_utc": "2026-12-04 10:27",
  "mode": "live",
- "cours_au": "2026-12-02",
+ "cours_au": "2026-12-03",
  "jours_de_retard": 1,
  "anomalies": [
-  "cours manquants (1 valeurs sur 589, séances du 02/12) : AES",
-  "cours non mis à jour (1) : AES",
-  "valeurs actives écartées faute d'historique (7) : ROG.SW, HONA, SNDK, VYLR, WBD, KVUE, PSKY"
+  "cours manquants (2 valeurs sur 590, séances du 02/12, 03/12) : AES, TECH",
+  "valeurs actives écartées faute d'historique (6) : ROG.SW, SNDK, VYLR, WBD, KVUE, PSKY"
  ],
  "journal": {
-  "univers": "S&P 500 rafraîchi (503 membres, 0 changements)",
-  "historique": "composition historique fja05680/sp500 jusqu'au 2026-08-18 (745 valeurs)",
   "changements_de_symbole": 27,
   "valeurs": {
    "actives": 596,
@@ -18,11 +15,11 @@
    "secteur_manquant": 111
   },
   "cours": [
-   "yfinance (697)"
+   "yfinance (698)"
   ],
   "controle_croise": "Nasdaq : 15 valeurs comparées, 0 écart(s)",
   "resultats": {
-   "rafraichies": 120,
+   "rafraichies": 98,
    "sans_donnees": 0
   },
   "marches": 16,
@@ -38,14 +35,14 @@
     "v1": 1
    },
    "historique": {
-    "jours": 1093,
+    "jours": 1094,
     "du": "2023-11-18",
-    "au": "2026-12-02"
+    "au": "2026-12-03"
    }
   },
-  "gdelt_signaux": 8460,
-  "nouveaux_articles": 109,
-  "univers_du_jour": 589,
+  "gdelt_signaux": 8465,
+  "nouveaux_articles": 67,
+  "univers_du_jour": 590,
   "couverture_indice": {
    "2016": 0.767,
    "2017": 0.828,
@@ -57,10 +54,10 @@
    "2023": 0.95,
    "2024": 0.958,
    "2025": 0.97,
-   "2026": 0.984
+   "2026": 0.985
   },
   "rejeu": 0,
-  "resolues": 1158,
+  "resolues": 1259,
   "signalees_resolues": 3
  }
 }
