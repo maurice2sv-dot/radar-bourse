@@ -1,7 +1,8 @@
 """Briefs courts (quotidien et hebdomadaire) en texte, prêts à insérer dans un email.
 
-Chaque bloc suit le même schéma : les faits, « En clair » (explication pédagogique),
-puis « Appréciation » (lecture qualitative du bloc). Le bilan hebdomadaire
+Chaque bloc quotidien distingue trois choses, à ne pas mélanger : « Constat » (ce qui est
+observé, précédé du détail chiffré), « Appréciation » (jugement, perspective, regard sur la
+fiabilité et la performance du modèle) et « Fonctionnement » (comment lire, sans jugement). Le bilan hebdomadaire
 commenté (brief_weekly.md) est joint à l'envoi du lundi matin.
 """
 import json
@@ -70,6 +71,22 @@ def _prev(hist, as_of, days_back=1):
 
 # ---------- blocs ----------
 
+def _bloc(titre, faits, constat, avis, mode=None):
+    """Assemble un bloc : détail chiffré, constat, appréciation, fonctionnement."""
+    L = [titre] + faits + [f"  Constat : {constat}", f"  Appréciation : {avis}"]
+    return L + ([f"  Fonctionnement : {mode}"] if mode else [])
+
+
+def _confiance(rep):
+    """Jugement court sur le crédit à accorder au modèle à ce jour."""
+    fr = rep.get("fraiche") or {}
+    requis = fr.get("requis", 20)
+    if fr.get("dates", 0) < requis or fr.get("t") is None:
+        return "La fiabilité du modèle n'est pas encore démontrée en conditions réelles."
+    if fr["t"] >= 2 and fr["ic"] > 0:
+        return "La période fraîche montre un avantage du modèle, qui reste modeste valeur par valeur."
+    return "La période fraîche ne montre pas d'avantage du modèle."
+
 def _risque_txt(rep, t):
     r = (rep.get("risque") or {}).get(t)
     if not r:
@@ -91,16 +108,17 @@ def _bloc_profils(rep):
             continue
         L.append(f"  {noms[p]}, {g['n']} valeurs, volatilité de {_n(g['vol_min'] * 100, 0)} à {_n(g['vol_max'] * 100, 0)} % par an : "
                  + " ; ".join(f"{x['name']} ({_ord(x['rang'])}, {_n(x['p5'] * 100)} %, bêta {_n(x['beta'], 1)})" for x in g["top"]))
-    L.append("  En clair : les valeurs sont réparties en trois tiers selon leur agitation sur un an (volatilité : ampleur habituelle "
+    mode = ("les valeurs sont réparties en trois tiers selon leur agitation sur un an (volatilité : ampleur habituelle "
              "des variations, en % par an). Le bêta mesure la sensibilité au marché : 1 = suit le marché, 1,5 = amplifie ses "
-             "mouvements de moitié, 0,5 = les amortit, négatif = évolue souvent à contre-courant (cas récent du pétrole). Une valeur dynamique peut gagner ou perdre beaucoup plus qu'une valeur prudente, "
-             "dans les deux sens. Le risque se mesure bien ; le potentiel, beaucoup moins : le classement reste celui du modèle.")
+             "mouvements de moitié, 0,5 = les amortit, négatif = évolue souvent à contre-courant. Une valeur dynamique peut gagner ou perdre beaucoup plus qu'une valeur prudente, "
+             "dans les deux sens.")
     tops = {p: (pr.get(p) or {}).get("top") or [] for p in pr}
     meilleur = max(tops, key=lambda p: tops[p][0]["p5"] if tops[p] else 0)
-    L.append(f"  Appréciation : les signaux les plus marqués se trouvent dans le profil {meilleur} ; "
-             + ("c'est fréquent, les valeurs agitées produisant des écarts plus grands, sans que cela prouve un meilleur potentiel."
-                if meilleur == "dynamique" else "les écarts restent faibles, aucune catégorie de risque n'est nettement favorisée."))
-    return L
+    constat = f"les signaux les plus marqués se trouvent dans le profil {meilleur}."
+    avis = ("cela ne désigne pas un potentiel supérieur : les valeurs agitées produisent souvent des écarts plus grands. "
+            if meilleur == "dynamique" else "les écarts restent faibles, aucune catégorie de risque n'est à privilégier. ")
+    avis += "Le risque se mesure bien, le potentiel beaucoup moins. " + _confiance(rep)
+    return _bloc(titre, L[1:], constat, avis, mode)
 
 
 def _bloc_valeurs(rep, main, hist):
@@ -136,41 +154,47 @@ def _bloc_valeurs(rep, main, hist):
                       + (" ; ⚠ cours du jour manquant" if x["ticker"] in perimes else ""))
 
     ecart_max = max((abs(x["p5"] - 0.5) for x in allp), default=0) * 100
-    clair = (f"  En clair : chaque jour, les {n} valeurs suivies sont classées selon leur chance de faire mieux que leur secteur "
-             f"sur {main} séances. 50 % équivaut à pile ou face. Les écarts restent toujours petits (aujourd'hui {_n(ecart_max)} pt au plus), "
-             f"c'est donc le rang et la force du signal qui comptent, pas le pourcentage brut. Signal « net » : la valeur se détache "
+    mode = (f"chaque jour, les {n} valeurs suivies sont classées selon leur chance de faire mieux que leur secteur "
+             f"sur {main} séances. 50 % équivaut à pile ou face. Les écarts à 50 % sont petits par construction : "
+             f"le rang et la force du signal sont plus parlants que le pourcentage brut. Signal « net » : la valeur se détache "
              f"nettement des autres (haut ou bas du classement) ; « faible » : elle reste dans le peloton. "
              f"Ces trois valeurs sont retenues pour l'attention qu'elles suscitent (actualité, volumes, résultats proches), "
-             f"pas parce qu'elles sont en tête : un signal défavorable invite plutôt à la prudence.")
+             f"pas parce qu'elles sont en tête.")
     nets = [f for f in forces if f[0] == "net"]
     if not forces:
-        app = "aucune valeur signalée."
+        constat, avis = "aucune valeur signalée.", "rien à juger aujourd'hui."
     elif nets:
         fav = sum(1 for f in nets if f[1] == "favorable")
-        app = (f"{len(nets)} signa{'ux' if len(nets) > 1 else 'l'} net{'s' if len(nets) > 1 else ''} "
-               + (f"({fav} favorable{'s' if fav > 1 else ''}, {len(nets) - fav} défavorable{'s' if len(nets) - fav > 1 else ''}) ; "
-                  if 0 < fav < len(nets) else f"{'favorable' if fav else 'défavorable'}{'s' if len(nets) > 1 else ''} ; ")
-               + 
-               f"pistes de veille à recouper avec l'actualité, l'avantage statistique restant mince valeur par valeur.")
+        constat = (f"{len(nets)} signa{'ux' if len(nets) > 1 else 'l'} net{'s' if len(nets) > 1 else ''} "
+                   f"({fav} favorable{'s' if fav > 1 else ''}, {len(nets) - fav} défavorable{'s' if len(nets) - fav > 1 else ''}).")
+        avis = "pistes de veille à recouper avec l'actualité, l'avantage statistique restant mince valeur par valeur."
     else:
-        app = "signaux faibles à modérés, aucune valeur ne se détache vraiment : journée sans conviction particulière."
-    return ["1. Valeurs à surveiller"] + lignes + [clair, f"  Appréciation : {app}"]
+        constat = "signaux faibles à modérés, aucune valeur ne se détache vraiment."
+        avis = "journée sans conviction : le classement n'apporte pas d'argument fort sur ces valeurs."
+    if forces:
+        if all(f[1] == "défavorable" for f in forces):
+            avis += " Des signaux tous défavorables invitent plutôt à la prudence."
+        avis += " " + _confiance(rep)
+    constat += f" Écart maximal à 50 % dans l'ensemble du classement : {_n(ecart_max)} pt."
+    return _bloc("1. Valeurs à surveiller", lignes, constat, avis, mode)
 
 
 def _bloc_techno(rep):
     t = next((x for x in rep["techs"] if x["status"] in ("émergente", "en hausse")), None)
     if t:
-        fait = f"  {t['tech']} ({t['status']}, {t['m7']} mentions sur 7 jours)"
-        app = f"thème qui monte dans l'actualité ; valeurs liées : {', '.join(t.get('related', [])[:5]) or 'non précisées'}."
+        constat = f"{t['tech']} ({t['status']}, {t['m7']} mentions sur 7 jours)."
+        avis = (f"thème à suivre ; valeurs liées : {', '.join(t.get('related', [])[:5]) or 'non précisées'}. "
+                "Une hausse des mentions ne garantit aucun effet sur les cours.")
     elif rep.get("calib_days"):
-        fait = f"  En calibrage, encore {rep['calib_days']} jours de bourse"
-        app = "pas encore exploitable, l'historique est trop court pour distinguer une vraie montée d'un bruit passager."
+        constat = f"calibrage en cours, encore {rep['calib_days']} jours de bourse."
+        avis = ("rubrique pas encore exploitable : l'historique est trop court pour distinguer une vraie montée "
+                "d'un bruit passager. Premier avis possible à la fin du calibrage.")
     else:
-        fait = "  Aucune hausse notable"
-        app = "aucune technologie ne gagne anormalement en visibilité cette semaine."
-    clair = ("  En clair : le radar compte les mentions de chaque technologie (IA, semi-conducteurs, quantique...) dans la presse "
-             "et compare les 7 derniers jours à l'habitude. Une hausse inhabituelle précède parfois un intérêt des investisseurs.")
-    return ["3. Technologie à veiller", fait, clair, f"  Appréciation : {app}"]
+        constat = "aucune hausse notable."
+        avis = "pas de thème technologique à suivre en particulier cette semaine."
+    mode = ("le radar compte les mentions de chaque technologie (IA, semi-conducteurs, quantique...) dans la presse "
+            "et compare les 7 derniers jours à l'habitude.")
+    return _bloc("3. Technologie à veiller", [], constat, avis, mode)
 
 
 def _bloc_alerte(rep):
@@ -205,7 +229,7 @@ def _bloc_alerte(rep):
         lignes.append(f"  Régime de marché : {rg['niveau']} (" + " ; ".join(rg["raisons"]) + ")")
         lignes.append("  Frein anti-krach du momentum : " + (f"actif, {rg['frein_raison']}" if rg.get("frein") else "inactif"))
     vix = next((m for m in rep.get("marches", []) if m["label"] == "VIX"), None)
-    clair = ("  En clair : le VIX mesure la nervosité attendue sur la bourse américaine (sous 15 : calme ; 15 à 20 : normal ; "
+    mode = ("le VIX mesure la nervosité attendue sur la bourse américaine (sous 15 : calme ; 15 à 20 : normal ; "
              "20 à 30 : tension ; au-delà de 30 : stress). La pression d'actualité compare le volume d'articles par thème à sa moyenne : "
              "×1 = habituel, ×2 ou plus = inhabituel."
              + (" Les bourses asiatiques (Tokyo, Hong Kong, Shanghai) ferment avant l'ouverture de l'Europe : une forte variation"
@@ -213,7 +237,7 @@ def _bloc_alerte(rep):
                 if asie else "")
              + (" Régime de marché : calme (VIX sous 20), tension (20 à 30), stress (30 ou plus, ou S&P 500 en baisse de 5 % en 5 séances), "
                 "krach (40 ou plus, ou baisse de 10 % en 5 séances). Le frein anti-krach s'active après un marché baissier agité : "
-                "c'est dans les rebonds qui suivent que les stratégies de tendance subissent leurs pires pertes."
+                "les rebonds qui suivent sont historiquement défavorables aux stratégies de tendance."
                 if rg.get("niveau") else ""))
     tension = []
     if vix:
@@ -224,18 +248,20 @@ def _bloc_alerte(rep):
         tension.append("actualité " + ("chargée" if h["ratio"] >= 2 else "dans la norme"))
     if rep.get("agenda"):
         tension.append(f"{len(rep['agenda'])} rendez-vous de résultats proche{'s' if len(rep['agenda']) > 1 else ''}")
-    app = (", ".join(tension) + ".") if tension else "rien de notable."
-    consigne = {"tension": " Dans ce contexte, les mouvements de court terme sont plus amples et les signaux du modèle moins lisibles.",
-                "stress": " Climat de stress : mouvements amples et corrélés, les signaux de court terme sont à lire avec prudence.",
-                "krach": " Climat de krach : les classements de court terme perdent l'essentiel de leur sens, l'observation prime."}
+    constat = (", ".join(tension) + ".") if tension else "rien de notable."
     niv = rg.get("niveau") or ("tension" if vix and vix["niveau"] >= 20 else None)
-    app += consigne.get(niv, "")
+    avis = {"tension": "contexte plus agité : les mouvements de court terme sont plus amples et les signaux du modèle moins lisibles.",
+            "stress": "climat de stress : mouvements amples et corrélés, les signaux de court terme sont à lire avec prudence.",
+            "krach": "climat de krach : les classements de court terme perdent l'essentiel de leur sens, l'observation prime."
+            }.get(niv, "pas d'alerte particulière à court terme." if niv else "contexte non évalué.")
+    if rep.get("agenda"):
+        avis += " Les résultats attendus peuvent déplacer les titres concernés bien au-delà de ce que le classement anticipe."
     hist = _hist_regime(rep.get("eval") or {}, niv)
     if hist:
-        app += " " + hist
+        avis += " " + hist
     if rg.get("frein"):
-        app += " Frein actif : la règle « radar avec frein » du portefeuille fictif ne penche plus vers les valeurs en forte tendance."
-    return ["4. Alerte marchés et actualité"] + lignes + [clair, f"  Appréciation : {app}"]
+        avis += " Frein actif : la règle « radar avec frein » du portefeuille fictif ne penche plus vers les valeurs en forte tendance."
+    return _bloc("4. Alerte marchés et actualité", lignes, constat, avis, mode)
 
 
 def _hist_regime(evl, niv):
@@ -245,8 +271,7 @@ def _hist_regime(evl, niv):
         return ""
     ic, t = x["ic"], x["t"]
     qual = ("avantage net" if t == t and t >= 2 and ic > 0 else "léger avantage, non significatif" if ic > 0 else "aucun avantage")
-    return (f"Historiquement, dans ce climat ({x['dates']} dates), le classement a un IC de {_sn(ic, 3)}"
-            + (f" (t = {_n(t)})" if t == t else "") + f" : {qual}.")
+    return f"Historiquement, dans ce climat, le classement montre : {qual}."
 
 
 def _ligne_regimes(evl):
@@ -316,22 +341,35 @@ def _bloc_fiabilite(rep, main, evl):
                       f"{sv['n']} cas sur {sv['jours']} jour{'s' if sv['jours'] > 1 else ''})" + _suivi_marge(sv))
     else:
         lignes.append("  Suivi des valeurs signalées démarré, premier bilan après 5 séances")
-    clair = ("  En clair : l'IC (coefficient d'information) mesure si le classement prévu ressemble au classement réellement observé. "
-             "0 = hasard ; 0,02 à 0,05 = avantage modeste mais réel, niveau courant chez les professionnels. "
+    mode = ("l'IC (coefficient d'information) mesure si le classement prévu ressemble au classement réellement observé. "
+             "0 = hasard ; 0,02 à 0,05 = niveau courant chez les professionnels quand il est confirmé. "
              "Le t indique si ce résultat peut être dû à la chance : au-dessus de 2, c'est peu probable. "
              "La « période fraîche » ne contient que des prévisions faites avant les faits, après le dernier réglage du modèle : "
-             "c'est désormais la seule mesure qui compte. Le test réservé, consulté souvent, reste affiché pour mémoire.")
-    if fr.get("dates", 0) >= 20 and fr.get("t") is not None:
-        app = ("avantage confirmé sur la période fraîche." if fr["t"] >= 2 and fr["ic"] > 0 else
-               "pas d'avantage démontré sur la période fraîche : les signaux restent des pistes de veille.")
+             "c'est la mesure de référence. Le test réservé, consulté souvent, est affiché pour mémoire.")
+    nb = fr.get("dates", 0)
+    constat = f"période fraîche : {nb} date{'s' if nb > 1 else ''} sur {requis}"
+    constat += (f" ; test historique : IC {_sn(ic, 3)} (t = {_n(t)})." if not (math.isnan(t) or math.isnan(ic))
+                else " ; test historique indisponible.")
+    if nb >= requis and fr.get("t") is not None:
+        avis = ("avantage confirmé sur la période fraîche." if fr["t"] >= 2 and fr["ic"] > 0 else
+                "pas d'avantage démontré sur la période fraîche : les signaux restent des pistes de veille.")
     elif math.isnan(t) or math.isnan(ic):
-        app = "mesure indisponible, aucune conclusion possible."
+        avis = "aucune conclusion possible sur le modèle."
     else:
-        app = (f"période fraîche encore trop courte ({fr.get('dates', 0)} date{'s' if fr.get('dates', 0) > 1 else ''} sur 20 au moins) ; "
-               + ("l'historique montre un avantage faible mais significatif, à confirmer." if t >= 2 and net > 0 else
-                  "l'historique montre un léger avantage net de frais, mais trop incertain pour écarter le hasard (t inférieur à 2)."
-                  if net > 0 else "l'historique ne montre pas d'avantage net de frais."))
-    return ["5. Fiabilité du modèle"] + lignes + [clair, f"  Appréciation : {app}"]
+        avis = "modèle non éprouvé en conditions réelles. " + (
+            "L'historique montre un avantage faible mais significatif, à confirmer." if t >= 2 and net > 0 else
+            "L'historique montre un léger avantage net de frais, mais trop incertain pour écarter le hasard."
+            if net > 0 else "L'historique ne montre pas d'avantage net de frais.")
+    j = next((j for j in rep.get("journal", []) if j["horizon"] == main_int(main) and j["kind"] == "live"), None)
+    if j and j.get("hit") is not None and j.get("naif") is not None:
+        avis += (f" En direct à {main} jours, le modèle "
+                 + ("fait mieux" if j["hit"] > j["naif"] else "ne fait pas mieux")
+                 + f" que la réponse unique ({_p(j['hit'])} contre {_p(j['naif'])}).")
+    if sv.get("n") and sv.get("jours", 0) < 60:
+        avis += f" Le suivi des valeurs signalées ({sv['jours']} jour{'s' if sv['jours'] > 1 else ''}) est trop court pour conclure."
+    if nb < requis and attendu:
+        avis += f" Prochaine échéance : {requis} dates de période fraîche vers le {attendu}."
+    return _bloc("5. Fiabilité du modèle", lignes, constat, avis, mode)
 
 
 _REF = {"moyenne": "moyenne de l'univers"}
@@ -350,7 +388,7 @@ def _bloc_portefeuille(rep):
     if not pf or "strats" not in pf:
         pourquoi = ("  Cours incomplets : le suivi démarre au premier passage avec des cours complets." if rep.get("cours_perimes")
                     else "  Indisponible lors de ce passage.")
-        return [titre, pourquoi, "  Appréciation : aucune mesure possible aujourd'hui."]
+        return _bloc(titre, [], pourquoi.strip(), "aucun jugement possible aujourd'hui sur la performance.")
     R, M = pf["strats"]["radar"], pf["strats"]["momentum"]
     moy = pf["refs"].get("moyenne", 0.0)
     ecart = (R["perf"] - moy) * 100
@@ -370,37 +408,37 @@ def _bloc_portefeuille(rep):
     if all(x for _, x in pp):
         lignes.append("  Par profil, radar contre moyenne du profil : " + " ; ".join(
             f"{p} {_sn(x['perf'] * 100, 2)} % contre {_sn(x['ref'] * 100, 2)} %" for p, x in pp))
-    clair = ("  En clair : deux règles sont appliquées sans argent réel, avec les mêmes frais. « Radar » suit le classement du modèle ; "
-             "« momentum » achète simplement ce qui a le plus monté sur 12 mois. Si le radar ne fait pas mieux que cette règle "
-             "naïve, sa complexité ne sert à rien. Les indices réels (S&P 500, Stoxx 600) montrent ce qu'aurait rapporté un simple "
+    mode = ("deux règles sont appliquées sans argent réel, avec les mêmes frais. « Radar » suit le classement du modèle ; "
+             "« momentum » achète simplement ce qui a le plus monté sur 12 mois. Elle sert de point de comparaison au radar. Les indices réels (S&P 500, Stoxx 600) montrent ce qu'aurait rapporté un simple "
              "fonds indiciel. Par profil, la même règle est appliquée dans chaque tiers de risque et jugée contre la "
              "moyenne de ce tiers. « Radar avec frein » répartit ses lignes entre les cinq tranches de tendance quand le frein est actif, "
-             "pour mesurer si ce garde-fou évite les pertes des rebonds. Il faut plusieurs mois pour conclure.")
-    if pf["seances"] == 0:
-        app = "portefeuilles constitués lors de ce passage ; premiers résultats dès la prochaine séance."
-    elif pf["seances"] < 60:
-        app = (f"tendance provisoire : le radar est {'en avance' if ecart > 0 else 'en retard'} de {_n(abs(ecart), 2)} pt sur la moyenne "
-               f"et {'en avance' if ecart_m > 0 else 'en retard'} de {_n(abs(ecart_m), 2)} pt sur le momentum ; trop tôt pour conclure "
-               f"({pf['seances']} séance{'s' if pf['seances'] > 1 else ''} sur au moins 60).")
+             "pour mesurer l'effet de ce garde-fou.")
+    n = pf["seances"]
+    constat = (f"le radar est {'en avance' if ecart > 0 else 'en retard'} de {_n(abs(ecart), 2)} pt sur la moyenne "
+               f"et {'en avance' if ecart_m > 0 else 'en retard'} de {_n(abs(ecart_m), 2)} pt sur le momentum "
+               f"({n} séance{'s' if n > 1 else ''}).")
+    if n == 0:
+        constat, avis = "portefeuilles constitués lors de ce passage.", "aucun jugement possible avant les premières séances."
+    elif n < 60:
+        avis = (f"trop tôt pour juger la performance : ces écarts peuvent relever du hasard. Premier avis possible dans "
+                f"{60 - n} séances au moins.")
     elif ecart > 0 and ecart_m > 0:
-        app = (f"le radar devance la moyenne et le momentum ({R['gagnees']} périodes gagnées sur {R['periodes']}) ; "
-               "résultat encourageant, à confirmer dans la durée.")
+        avis = (f"résultat encourageant ({R['gagnees']} périodes gagnées sur {R['periodes']}), à confirmer dans la durée.")
     else:
-        app = ("le radar ne bat pas " + ("la moyenne" if ecart <= 0 else "la règle naïve du momentum")
-               + f" ({R['gagnees']} périodes gagnées sur {R['periodes']}) : pas d'intérêt démontré à suivre ses signaux.")
-    return [titre] + lignes + [clair, f"  Appréciation : {app}"]
+        avis = (f"pas d'intérêt démontré à suivre les signaux du radar ({R['gagnees']} périodes gagnées sur {R['periodes']}).")
+    return _bloc(titre, lignes, constat, avis, mode)
 
 
 def _bloc_etat(rep):
     anomalies = ([f"cours figés depuis {rep['stale_days']} jours"] if rep.get("stale_days", 0) > 4 else []) + rep.get("errors", [])
     plus = f" (+{len(anomalies) - 3} autres, voir data/status.json)" if len(anomalies) > 3 else ""
-    fait = ("  ANOMALIES : " + " ; ".join(anomalies[:3]) + plus) if anomalies else "  Toutes les sources ont répondu"
+    constat = ("anomalies : " + " ; ".join(anomalies[:3]) + plus + ".") if anomalies else "toutes les sources ont répondu."
     mineures = ("faute d'historique", "contrôle croisé", "secteurs des valeurs sorties")
     graves = [a for a in anomalies if not any(m in a for m in mineures)]
-    app = ("données incomplètes, les blocs ci-dessus sont à lire avec réserve." if graves
-           else "écarts mineurs (valeurs récentes ou contrôles annexes), sans effet notable sur le brief." if anomalies
-           else "collecte complète, le brief repose sur des données à jour.")
-    return ["7. État de la collecte", fait, f"  Appréciation : {app}"]
+    avis = ("données incomplètes, l'ensemble du brief est à lire avec réserve." if graves
+            else "écarts mineurs, sans effet notable sur la fiabilité du brief." if anomalies
+            else "rien dans la collecte n'affaiblit le brief.")
+    return _bloc("7. État de la collecte", [], constat, avis)
 
 
 # ---------- bilan hebdomadaire commenté ----------

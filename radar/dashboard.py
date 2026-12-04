@@ -56,7 +56,8 @@ td{padding:7px 8px 7px 0;border-bottom:1px solid var(--line);vertical-align:top}
 .list{margin:0;padding:0;list-style:none}.list li{padding:8px 0;border-bottom:1px solid var(--line);font-size:14px}
 details{margin-top:14px}summary{cursor:pointer;font-weight:600;padding:12px 16px;background:var(--surface);border:1px solid var(--line);border-radius:10px}
 details>div{padding-top:14px}
-.avis{margin:10px 0 14px;padding:10px 14px;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:8px;font-size:14.5px}
+.constat{margin:10px 0 0;font-size:14.5px}.how{font-size:13px;color:var(--ink2)}
+.avis{margin:6px 0 14px;padding:10px 14px;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:8px;font-size:14.5px}
 footer{margin-top:34px;padding:18px 0 40px;border-top:1px solid var(--line);font-size:13px;color:var(--ink2)}
 @media (max-width:560px){.m{display:none}td{padding-right:5px}.big{font-size:25px}.bar{grid-template-columns:minmax(0,7.5em) 1fr 5.2em;gap:8px;font-size:13.5px}}
 """
@@ -137,21 +138,24 @@ REPERES = {"1": "<h2>Valeurs à surveiller</h2>", "2": "Les mieux classées par 
            "5": "<h2>Peut-on s\'y fier ?</h2>", "6": "<h2>Portefeuille fictif</h2>"}
 
 
-def appreciations(lignes):
-    """Numéro de bloc du brief -> texte de sa ligne « Appréciation »."""
-    avis, bloc = {}, None
+def lectures(lignes):
+    """Numéro de bloc du brief -> textes « Constat » et « Appréciation »."""
+    res, bloc = {}, None
     for ligne in lignes:
         tete = ligne.split(". ", 1)[0]
         if tete.isdigit():
             bloc = tete
-        elif bloc and ligne.strip().startswith("Appréciation :"):
-            t = ligne.split(":", 1)[1].strip()
-            avis[bloc] = t[:1].upper() + t[1:]
-    return avis
+            continue
+        for cle in ("Constat", "Appréciation"):
+            if bloc and ligne.strip().startswith(cle + " :"):
+                v = ligne.split(":", 1)[1].strip()
+                res.setdefault(bloc, {})[cle] = v[:1].upper() + v[1:]
+    return res
 
 
-def encart(texte, titre="Appréciation"):
-    return f'<p class="avis"><b>{titre} :</b> {e(texte)}</p>'
+def encart(x):
+    h = f'<p class="constat"><b>Constat :</b> {e(x["Constat"])}</p>' if "Constat" in x else ""
+    return h + (f'<p class="avis"><b>Appréciation :</b> {e(x["Appréciation"])}</p>' if "Appréciation" in x else "")
 
 
 # ---------------------------------------------------------------- sections
@@ -204,7 +208,7 @@ def valeurs(rep):
         + (", résultats sous 5 j" if w.get("earn") else "") + '</div></td>'
         + "".join(f'<td class="n {sens(w["p"][str(h)] - .5)}">{"▲" if w["p"][str(h)] >= .5 else "▼"} {pc(w["p"][str(h)])}</td>' for h in hz)
         + f'<td class="n m">{num(w.get("mentions"))}×</td></tr>' for w in rep["watch"])
-    return ('<section id="valeurs"><h2>Valeurs à surveiller</h2><p class="sub">Retenues pour l\'attention qu\'elles suscitent (actualité, volumes, résultats proches), '
+    return ('<section id="valeurs"><h2>Valeurs à surveiller</h2><p class="how"><b>Fonctionnement :</b> valeurs retenues pour l\'attention qu\'elles suscitent (actualité, volumes, résultats proches), '
             'pas pour leur place en tête. Le pourcentage est la chance de faire mieux que le secteur : 50 % équivaut à pile ou face.</p>'
             '<div class="cols">' + "".join(cartes) + '</div><details><summary>Les ' + str(len(rep["watch"])) + ' valeurs suivies de près, à tous les horizons</summary>'
             '<div class="panel scroll"><table><thead><tr><th>Valeur</th>' + "".join(f'<th class="n">{h} j</th>' for h in hz)
@@ -233,8 +237,8 @@ def classement(rep):
         places.append(x)
         marques += f'<span style="left:{min(97.0, x + dec * 7) if x < 80 else x - dec * 7:.1f}%">{i}</span>'
         noms += f"<li><b>{i}.</b> {e(w['name'])}</li>"
-    h = (f'<section id="classement"><h2>Où se situent ces valeurs</h2><p class="sub">Répartition des {len(p)} valeurs selon leur chance de faire mieux que leur secteur. '
-         f'Les écarts restent faibles : au plus {num(ecart * 100)} point autour de 50 %.</p><div class="cols"><div class="panel"><h3>Ensemble du classement</h3>'
+    h = (f'<section id="classement"><h2>Où se situent ces valeurs</h2><p class="how"><b>Fonctionnement :</b> répartition des {len(p)} valeurs selon leur chance de faire mieux que leur secteur. '
+         f'L\'axe est centré sur 50 %, soit pile ou face.</p><div class="cols"><div class="panel"><h3>Ensemble du classement</h3>'
          f'<div class="hist" role="img" aria-label="Histogramme des probabilités">{barres}</div><div class="pins">{marques}</div>'
          f'<div class="xax"><span>{pc(.5 - ecart)}</span><span>50 %</span><span>{pc(.5 + ecart)}</span></div><ul class="legend">{noms}</ul></div>')
     rq = rep.get("risque") or {}
@@ -270,7 +274,7 @@ def europe(rep):
     val = rep.get("europe") or []
     if not idx and not val:
         return ""
-    h = ['<section id="europe"><h2>Europe</h2><p class="sub">Grands indices et valeurs européennes suivies. Cours de clôture, en devise locale.</p>']
+    h = ['<section id="europe"><h2>Europe</h2><p class="how"><b>Fonctionnement :</b> grands indices et valeurs européennes suivies. Cours de clôture, en devise locale.</p>']
     if idx:
         h.append('<div class="cols">' + "".join(
             f'<div class="panel"><h3>{e(m["label"])}</h3><div class="small">{num(m["niveau"], 0)} au {e(m["date"])}. '
@@ -381,8 +385,8 @@ def portefeuille(rep):
         if a is not None and b is not None:
             prof += f'<tr><td>{p}</td><td class="n">{pc(a, 2, True)}</td><td class="n">{pc(b, 2, True)}</td><td class="n {sens(a - b)}">{num((a - b) * 100, 2, True)} pt</td></tr>'
     r = pf["strats"].get("radar") or {}
-    return ('<section id="portefeuille"><h2>Portefeuille fictif</h2><p class="sub">Aucun argent réel. ' + e(pf["regle"][:1].upper() + pf["regle"][1:]) + '. '
-            f'{pf["seances"]} séances depuis le {jour(pf["debut"])}, prochaine revue dans {pf["prochaine_revue"]} séances. Plusieurs mois sont nécessaires pour conclure.</p>'
+    return ('<section id="portefeuille"><h2>Portefeuille fictif</h2><p class="how"><b>Fonctionnement :</b> aucun argent réel. ' + e(pf["regle"][:1].upper() + pf["regle"][1:]) + '. '
+            f'{pf["seances"]} séances depuis le {jour(pf["debut"])}, prochaine revue dans {pf["prochaine_revue"]} séances.</p>'
             f'<div class="cols"><div class="panel">{g}<ul class="legend">{legende}</ul></div><div class="panel"><h3>Par profil de risque</h3><div class="scroll"><table><thead><tr><th>Profil</th>'
             '<th class="n">Radar</th><th class="n">Moyenne</th><th class="n">Écart</th></tr></thead><tbody>' + prof + '</tbody></table></div>'
             f'<p class="small">Radar : {r.get("n_lignes", 0)} lignes, pire baisse {pc(r.get("pire_baisse"), 2)}, frais payés {pc(r.get("frais"), 2)}. '
@@ -395,8 +399,8 @@ def fiabilite(rep):
     rs = evl.get("reserve") or {}
     fr = rep.get("fraiche") or {}
     su = rep.get("suivi") or {}
-    h = ['<section id="fiabilite"><h2>Peut-on s\'y fier ?</h2><p class="sub">IC : ressemblance entre le classement prévu et le classement observé. '
-         '0 = hasard ; 0,02 à 0,05 = avantage modeste. Un t inférieur à 2 laisse le hasard comme explication possible.</p>']
+    h = ['<section id="fiabilite"><h2>Peut-on s\'y fier ?</h2><p class="how"><b>Fonctionnement :</b> IC, ressemblance entre le classement prévu et le classement observé. '
+         '0 = hasard ; 0,02 à 0,05 = avantage modeste s\'il est confirmé. Un t inférieur à 2 n\'écarte pas le hasard.</p>']
     requis = fr.get("requis", 20)
     suite = ""
     if fr.get("dates", 0) < requis:
@@ -477,7 +481,7 @@ def methode(rep):
 
 
 def render(rep, path, brief=()):
-    avis = appreciations(brief)
+    avis = lectures(brief)
     out = ['<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
            f'<title>Radar bourse</title><style>{CSS}</style></head><body>', entete(rep)]
     pf = portefeuille(rep)
@@ -499,7 +503,7 @@ def render(rep, path, brief=()):
             corps = corps.replace(repere, repere + encart(avis[bloc]), 1)
     out.append(corps)
     if "7" in avis:
-        out.append(encart(avis["7"], "État de la collecte"))
+        out.append("<h2>État de la collecte</h2>" + encart(avis["7"]))
     out.append(f'<footer>Veille informative, pas un conseil en investissement. Les probabilités sont volontairement rapprochées de 50 % tant que le journal n\'a pas prouvé leur fiabilité. '
                f'{len(rep["all_p5"])} valeurs suivies, {rep.get("n_articles", 0)} signaux analysés, généré le {e(rep.get("generated_utc", ""))} UTC.</footer></main></body></html>')
     open(path, "w", encoding="utf-8").write("".join(out))
