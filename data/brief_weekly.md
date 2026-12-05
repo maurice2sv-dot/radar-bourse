@@ -1,15 +1,15 @@
-BILAN DE LA SEMAINE au 2026-12-03
+BILAN DE LA SEMAINE au 2026-12-04
 
 A. Secteurs
-  Porteurs : Défense (militaire), Technologie (sécuritaire), Aéronautique (militaire)
-  Sous pression : Automobile (sécuritaire), Luxe (militaire)
+  Porteurs : Défense (sécuritaire), Technologie (sécuritaire), Aéronautique (militaire)
+  Sous pression : Automobile (sécuritaire), Luxe (sécuritaire)
   En clair : le score de chaque secteur combine sa performance sur 20 séances et la tonalité de l'actualité qui le concerne ; entre parenthèses, le thème d'actualité qui pèse le plus.
-  Appréciation : écart marqué entre Défense (en tête) et Luxe (en queue), le thème « militaire » structure la semaine.
+  Appréciation : écart marqué entre Défense (en tête) et Luxe (en queue), le thème « sécuritaire » structure la semaine.
 
 B. Mouvements du classement sur la semaine
-  Comparaison avec le 2026-11-26. Plus fortes progressions : Assurant (493e → 4e), Fidelity National Information Services (523e → 56e), Cardinal Health (497e → 32e)
-  Plus forts reculs : Lumentum (2e → 588e), Micron Technology (4e → 587e), Marvell Technology (5e → 583e)
-  Appréciation : 4 % des valeurs ont bougé de 10 places ou moins ; classement très mouvant, les signaux de court terme sont à prendre avec recul.
+  Comparaison avec le 2026-11-27. Plus fortes progressions : CF Industries (541e → 43e), Skydance (527e → 37e), Moderna (567e → 132e)
+  Plus forts reculs : Schneider Electric (22e → 568e), Hewlett Packard Enterprise (75e → 580e), Alphabet Inc. (Class C) (60e → 551e)
+  Appréciation : 6 % des valeurs ont bougé de 10 places ou moins ; classement très mouvant, les signaux de court terme sont à prendre avec recul.
 
 C. Journal des prédictions
   Taux de réussite : 1 j (en direct) 51 % sur 6173 contre 51 % en répondant toujours pareil; 1 j (rejeu) 44 % sur 374 contre 54 % en répondant toujours pareil; 5 j (en direct) 52 % sur 3818 contre 52 % en répondant toujours pareil; 5 j (rejeu) 45 % sur 374 contre 55 % en répondant toujours pareil; 20 j (rejeu) 50 % sur 374 contre 51 % en répondant toujours pareil
@@ -17,9 +17,9 @@ C. Journal des prédictions
   Appréciation : meilleur résultat à 1 j (51 %) ; aucun horizon ne fait nettement mieux que la réponse unique.
 
 D. Marchés sur 20 séances
-  VIX 18,46 (-34,5 %), Taux US 10 ans 5,08 (+0,18 pt), Pétrole WTI 84,36 (-6,8 %), Dollar 105,04 (+3,4 %), Or 3770,90 (-8,3 %), EUR/USD 1,08 (-3,5 %), CAC 40 8365,59 (+2,0 %), DAX 25812,68 (-1,9 %), Euro Stoxx 50 6221,01 (-0,2 %), FTSE 100 10926,50 (+1,3 %), SMI 15129,05 (+1,1 %), Nikkei 225 61609,90 (-0,9 %), Hang Seng 22536,62 (-9,1 %), Shanghai 3664,02 (-0,7 %)
+  VIX 21,67 (-15,5 %), Taux US 10 ans 5,02 (+0,19 pt), Pétrole WTI 83,07 (-8,5 %), Dollar 104,94 (+2,6 %), Or 3820,10 (-6,3 %), EUR/USD 1,08 (-3,7 %), CAC 40 8365,59 (+2,0 %), DAX 25812,68 (-1,9 %), Euro Stoxx 50 6221,01 (-0,2 %), FTSE 100 10926,50 (+1,3 %), SMI 15129,05 (+1,1 %), Nikkei 225 61609,90 (-0,9 %), Hang Seng 22536,62 (-9,1 %), Shanghai 3664,02 (-0,7 %)
   En clair : VIX = nervosité ; taux 10 ans = coût de l'argent à long terme ; pétrole, or, dollar = thermomètres de l'économie mondiale ; Nikkei, Hang Seng, Shanghai = santé des bourses asiatiques.
-  Appréciation : contexte serein, les mouvements de plus de 10 % sur 20 séances signalent les marchés à surveiller. Sur la semaine, le VIX baisse (-8,3 pt).
+  Appréciation : contexte tendu, les mouvements de plus de 10 % sur 20 séances signalent les marchés à surveiller. Sur la semaine, le VIX baisse (-2,1 pt).
 
 E. Fiabilité et construction du modèle
   Variables testées (IC en développement) : prix +0,009, actualités +0,010 (écartée), calendrier +0,012, marchés +0,009 (écartée), fondamentaux +0,012 (écartée)
