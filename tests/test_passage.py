@@ -20,6 +20,22 @@ def test_garde_un_passage_par_creneau(tmp_path):
     assert passage.fait(tmp_path) == "2026-11-23/soir"
 
 
+def test_cours_incomplets_nouvel_essai_limite(tmp_path):
+    (tmp_path / "data").mkdir()
+    statut = tmp_path / "data" / "status.json"
+    statut.write_text('{"cours_complets": false}')
+    for _ in range(passage.ESSAIS_MAX - 1):
+        passage.noter(tmp_path, "2026-12-04/soir")
+        assert passage.fait(tmp_path) is None
+    passage.noter(tmp_path, "2026-12-04/soir")  # dernier essai : on n'insiste plus
+    assert passage.fait(tmp_path) == "2026-12-04/soir"
+    passage.noter(tmp_path, "2026-12-07/jour")  # nouveau créneau : compteur remis à un
+    assert passage.fait(tmp_path) is None
+    statut.write_text('{"cours_complets": true}')
+    passage.noter(tmp_path, "2026-12-07/jour")
+    assert passage.fait(tmp_path) == "2026-12-07/jour"
+
+
 XML = b"""<rss><channel>
 <item><title>Percee en informatique quantique</title><description>&lt;p&gt;texte&lt;/p&gt;</description>
 <link>https://ex.org/a</link><pubDate>Sat, 21 Nov 2026 10:00:00 GMT</pubDate></item>

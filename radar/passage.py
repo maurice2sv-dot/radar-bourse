@@ -7,6 +7,8 @@ et ce module dit si le créneau en cours a déjà été traité :
 - créneau « jour » : après la clôture de l'Asie (7h UTC), du lundi au vendredi ;
 - la nuit et le week-end prolongent le dernier créneau du soir (vendredi soir jusqu'au lundi 7h).
 Un créneau traité est noté dans data/passage.json : les déclenchements suivants s'arrêtent en quelques secondes.
+Si les cours de la dernière séance sont incomplets (data/status.json), le créneau n'est pas noté comme traité :
+le déclenchement suivant recommence, dans la limite de ESSAIS_MAX passages.
 """
 import datetime as dt
 import json
@@ -15,6 +17,7 @@ import pathlib
 import sys
 
 SOIR_H, JOUR_H = 22, 7
+ESSAIS_MAX = 6
 
 
 def creneau(now=None):
@@ -39,10 +42,23 @@ def fait(root):
         return None
 
 
+def _lire(p):
+    try:
+        return json.loads(p.read_text())
+    except Exception:
+        return {}
+
+
 def noter(root, cle, now=None):
     now = now or dt.datetime.now(dt.timezone.utc).replace(tzinfo=None)
-    p = pathlib.Path(root) / "data" / "passage.json"
-    p.write_text(json.dumps({"creneau": cle, "fin_utc": now.strftime("%Y-%m-%d %H:%M")}, ensure_ascii=False, indent=1))
+    data = pathlib.Path(root) / "data"
+    p = data / "passage.json"
+    avant = _lire(p)
+    essais = avant.get("essais", 0) + 1 if avant.get("essai_de") == cle else 1
+    complet = _lire(data / "status.json").get("cours_complets", True)
+    etat = {"creneau": cle if complet or essais >= ESSAIS_MAX else None, "essai_de": cle, "essais": essais,
+            "fin_utc": now.strftime("%Y-%m-%d %H:%M")}
+    p.write_text(json.dumps(etat, ensure_ascii=False, indent=1))
 
 
 if __name__ == "__main__":

@@ -264,9 +264,10 @@ def run(cfg, root=".", do_replay=True):
         rep["europe"] = europe.resume(close, rep["all_p5"])
     except Exception as ex:
         errs.append(f"suivi européen : {type(ex).__name__} {str(ex)[:80]}")
+    complets = not live or calendrier.complet(brut, attendu, suivis, last)
     try:  # portefeuille fictif : règle appliquée sans argent réel, état conservé dans data/
         nom = "portefeuille.json" if cfg["mode"] == "live" else "portefeuille_demo.json"
-        if live and not calendrier.complet(brut, attendu, suivis, last):
+        if not complets:
             # cours incomplets : le portefeuille attend, les séances seront reprises avec les cours réels
             etat = portefeuille.apercu(out / nom)
             if etat:
@@ -280,7 +281,8 @@ def run(cfg, root=".", do_replay=True):
         errs.append(f"portefeuille fictif : {type(ex).__name__} {str(ex)[:80]}")
     (out / "report.json").write_text(json.dumps(rep, ensure_ascii=False, default=float, indent=1))
     (out / "status.json").write_text(json.dumps({"genere_utc": rep["generated_utc"], "mode": cfg["mode"], "cours_au": run_date,
-                                                 "jours_de_retard": rep["stale_days"], "anomalies": errs, "journal": log},
+                                                 "jours_de_retard": rep["stale_days"], "cours_complets": bool(complets),
+                                                 "anomalies": errs, "journal": log},
                                                 ensure_ascii=False, indent=1))
     con.close()
     return rep
