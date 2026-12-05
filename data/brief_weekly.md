@@ -1,15 +1,15 @@
 BILAN DE LA SEMAINE au 2026-12-04
 
 A. Secteurs
-  Porteurs : Défense (sécuritaire), Technologie (sécuritaire), Aéronautique (militaire)
-  Sous pression : Automobile (sécuritaire), Luxe (sécuritaire)
+  Porteurs : Défense (militaire), Aéronautique (militaire), Énergie (militaire)
+  Sous pression : Automobile (sécuritaire), Luxe (militaire)
   En clair : le score de chaque secteur combine sa performance sur 20 séances et la tonalité de l'actualité qui le concerne ; entre parenthèses, le thème d'actualité qui pèse le plus.
-  Appréciation : écart marqué entre Défense (en tête) et Luxe (en queue), le thème « sécuritaire » structure la semaine.
+  Appréciation : écart marqué entre Défense (en tête) et Luxe (en queue), le thème « militaire » structure la semaine.
 
 B. Mouvements du classement sur la semaine
-  Comparaison avec le 2026-11-27. Plus fortes progressions : CF Industries (541e → 43e), Skydance (527e → 37e), Moderna (567e → 132e)
-  Plus forts reculs : Schneider Electric (22e → 568e), Hewlett Packard Enterprise (75e → 580e), Alphabet Inc. (Class C) (60e → 551e)
-  Appréciation : 6 % des valeurs ont bougé de 10 places ou moins ; classement très mouvant, les signaux de court terme sont à prendre avec recul.
+  Comparaison avec le 2026-11-27. Plus fortes progressions : Nvidia (589e → 9e), Intel (574e → 1re), Assurant (521e → 26e)
+  Plus forts reculs : Schneider Electric (22e → 568e), Targa Resources (15e → 555e), Hormel Foods (47e → 567e)
+  Appréciation : 5 % des valeurs ont bougé de 10 places ou moins ; classement très mouvant, les signaux de court terme sont à prendre avec recul.
 
 C. Journal des prédictions
   Taux de réussite : 1 j (en direct) 51 % sur 6173 contre 51 % en répondant toujours pareil; 1 j (rejeu) 44 % sur 374 contre 54 % en répondant toujours pareil; 5 j (en direct) 52 % sur 3818 contre 52 % en répondant toujours pareil; 5 j (rejeu) 45 % sur 374 contre 55 % en répondant toujours pareil; 20 j (rejeu) 50 % sur 374 contre 51 % en répondant toujours pareil
@@ -17,7 +17,7 @@ C. Journal des prédictions
   Appréciation : meilleur résultat à 1 j (51 %) ; aucun horizon ne fait nettement mieux que la réponse unique.
 
 D. Marchés sur 20 séances
-  VIX 21,67 (-15,5 %), Taux US 10 ans 5,02 (+0,19 pt), Pétrole WTI 83,07 (-8,5 %), Dollar 104,94 (+2,6 %), Or 3820,10 (-6,3 %), EUR/USD 1,08 (-3,7 %), CAC 40 8365,59 (+2,0 %), DAX 25812,68 (-1,9 %), Euro Stoxx 50 6221,01 (-0,2 %), FTSE 100 10926,50 (+1,3 %), SMI 15129,05 (+1,1 %), Nikkei 225 61609,90 (-0,9 %), Hang Seng 22536,62 (-9,1 %), Shanghai 3664,02 (-0,7 %)
+  VIX 21,67 (-15,5 %), Taux US 10 ans 5,02 (+0,19 pt), Pétrole WTI 83,15 (-8,5 %), Dollar 104,90 (+2,5 %), Or 3783,30 (-7,2 %), EUR/USD 1,08 (-3,7 %), CAC 40 8347,40 (+2,6 %), DAX 25917,05 (+0,4 %), Euro Stoxx 50 6201,54 (+0,5 %), FTSE 100 10976,30 (+2,8 %), SMI 15175,42 (+2,6 %), Nikkei 225 59944,73 (-1,9 %), Hang Seng 22272,52 (-9,0 %), Shanghai 3618,69 (-0,8 %)
   En clair : VIX = nervosité ; taux 10 ans = coût de l'argent à long terme ; pétrole, or, dollar = thermomètres de l'économie mondiale ; Nikkei, Hang Seng, Shanghai = santé des bourses asiatiques.
   Appréciation : contexte tendu, les mouvements de plus de 10 % sur 20 séances signalent les marchés à surveiller. Sur la semaine, le VIX baisse (-2,1 pt).
 

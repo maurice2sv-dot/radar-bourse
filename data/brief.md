@@ -1,18 +1,18 @@
-Radar bourse, cours au 2026-12-04, généré le 2026-12-05 02:05 UTC
+Radar bourse, cours au 2026-12-04, généré le 2026-12-05 05:43 UTC
 
 1. Valeurs à surveiller
-  ⚠ Cours du jour manquant pour 550 valeurs : leur rang repose sur un ancien cours, il n'entre pas dans les notes.
-  Thales (Défense) : 561e sur 590, hier 572e (gagne 11 places) ; signal modéré, défavorable (49,3 %, soit -0,7 pt par rapport à pile ou face) ; thème d'actualité dominant : sécuritaire ; profil équilibré (volatilité 30 % par an, bêta 0,6, pire baisse sur un an -21 %) ; ⚠ cours du jour manquant
-  Northrop Grumman (Défense) : 512e sur 590, hier 483e (perd 29 places) ; signal faible, défavorable (49,5 %, soit -0,5 pt par rapport à pile ou face) ; thème d'actualité dominant : sécuritaire ; profil équilibré (volatilité 29 % par an, bêta 0,5, pire baisse sur un an -38 %) ; ⚠ cours du jour manquant
-  Biogen (Santé) : 24e sur 590, hier 54e (gagne 30 places) ; signal modéré, favorable (50,4 %, soit +0,4 pt par rapport à pile ou face) ; thème d'actualité dominant : sécuritaire ; profil dynamique (volatilité 39 % par an, bêta 0,9, pire baisse sur un an -14 %) ; ⚠ cours du jour manquant
-  Constat : signaux faibles à modérés, aucune valeur ne se détache vraiment. Écart maximal à 50 % dans l'ensemble du classement : 1,5 pt.
-  Appréciation : journée sans conviction : le classement n'apporte pas d'argument fort sur ces valeurs. La fiabilité du modèle n'est pas encore démontrée en conditions réelles.
+  ⚠ Cours du jour manquant pour 82 valeurs : leur rang repose sur un ancien cours, il n'entre pas dans les notes.
+  Thales (Défense) : 571e sur 590, hier 572e (gagne 1 place) ; signal modéré, défavorable (49,4 %, soit -0,6 pt par rapport à pile ou face) ; thème d'actualité dominant : militaire ; profil équilibré (volatilité 30 % par an, bêta 0,6, pire baisse sur un an -21 %) ; ⚠ cours du jour manquant
+  Northrop Grumman (Défense) : 552e sur 590, hier 483e (perd 69 places) ; signal modéré, défavorable (49,5 %, soit -0,5 pt par rapport à pile ou face) ; thème d'actualité dominant : militaire ; profil équilibré (volatilité 29 % par an, bêta 0,5, pire baisse sur un an -38 %)
+  Biogen (Santé) : 12e sur 590, hier 54e (gagne 42 places) ; signal net, favorable (50,5 %, soit +0,5 pt par rapport à pile ou face) ; thème d'actualité dominant : sécuritaire ; profil dynamique (volatilité 39 % par an, bêta 0,9, pire baisse sur un an -14 %)
+  Constat : 1 signal net (1 favorable, 0 défavorable). Écart maximal à 50 % dans l'ensemble du classement : 1,5 pt.
+  Appréciation : pistes de veille à recouper avec l'actualité, l'avantage statistique restant mince valeur par valeur. La fiabilité du modèle n'est pas encore démontrée en conditions réelles.
   Fonctionnement : chaque jour, les 590 valeurs suivies sont classées selon leur chance de faire mieux que leur secteur sur 5 séances. 50 % équivaut à pile ou face. Les écarts à 50 % sont petits par construction : le rang et la force du signal sont plus parlants que le pourcentage brut. Signal « net » : la valeur se détache nettement des autres (haut ou bas du classement) ; « faible » : elle reste dans le peloton. Ces trois valeurs sont retenues pour l'attention qu'elles suscitent (actualité, volumes, résultats proches), pas parce qu'elles sont en tête.
 
 2. Par profil de risque
-  Prudent (peu agité), 197 valeurs, volatilité de 15 à 28 % par an : Cardinal Health (2e, 50,7 %, bêta 0,3) ; Deutsche Börse (3e, 50,7 %, bêta 0,1) ; Travelers Companies (The) (4e, 50,7 %, bêta 0,4)
-  Équilibré, 196 valeurs, volatilité de 28 à 36 % par an : J.M. Smucker Company (The) (7e, 50,6 %, bêta 0,5) ; eBay Inc. (9e, 50,6 %, bêta 0,8) ; Corpay (16e, 50,5 %, bêta 1,0)
-  Dynamique (très agité), 197 valeurs, volatilité de 37 à 194 % par an : Williams-Sonoma, Inc. (1re, 50,8 %, bêta 2,0) ; Baxter International (8e, 50,6 %, bêta 1,8) ; Twilio (10e, 50,6 %, bêta 1,1)
+  Prudent (peu agité), 197 valeurs, volatilité de 15 à 28 % par an : Deutsche Börse (6e, 50,6 %, bêta 0,1) ; Munich Re (15e, 50,5 %, bêta 0,2) ; Nordson Corporation (17e, 50,4 %, bêta 1,3)
+  Équilibré, 196 valeurs, volatilité de 28 à 36 % par an : Franklin Resources (10e, 50,5 %, bêta 1,6) ; Corpay (13e, 50,5 %, bêta 1,0) ; Hasbro (14e, 50,5 %, bêta 1,1)
+  Dynamique (très agité), 197 valeurs, volatilité de 37 à 194 % par an : Intel (1re, 50,9 %, bêta 1,9) ; Oracle (2e, 50,7 %, bêta 1,7) ; Synopsys (3e, 50,6 %, bêta 1,3)
   Constat : les signaux les plus marqués se trouvent dans le profil dynamique.
   Appréciation : cela ne désigne pas un potentiel supérieur : les valeurs agitées produisent souvent des écarts plus grands. Le risque se mesure bien, le potentiel beaucoup moins. La fiabilité du modèle n'est pas encore démontrée en conditions réelles.
   Fonctionnement : les valeurs sont réparties en trois tiers selon leur agitation sur un an (volatilité : ampleur habituelle des variations, en % par an). Le bêta mesure la sensibilité au marché : 1 = suit le marché, 1,5 = amplifie ses mouvements de moitié, 0,5 = les amortit, négatif = évolue souvent à contre-courant. Une valeur dynamique peut gagner ou perdre beaucoup plus qu'une valeur prudente, dans les deux sens.
@@ -23,14 +23,14 @@ Radar bourse, cours au 2026-12-04, généré le 2026-12-05 02:05 UTC
   Fonctionnement : le radar compte les mentions de chaque technologie (IA, semi-conducteurs, quantique...) dans la presse et compare les 7 derniers jours à l'habitude.
 
 4. Alerte marchés et actualité
-  Asie (dernière séance close) : Nikkei 225 +1,6 % le 03/12 ; Hang Seng -0,6 % le 03/12 ; Shanghai -0,1 % le 03/12
-  Europe (dernière séance close) : CAC 40 +0,1 % le 03/12 ; DAX +0,0 % le 03/12 ; Euro Stoxx 50 +0,2 % le 03/12 ; FTSE 100 +0,0 % le 03/12 ; SMI -0,2 % le 03/12
-  Valeurs européennes les mieux classées : Deutsche Börse (3e) ; Munich Re (22e) ; Bayer (57e) ; Shell (67e) ; TotalEnergies (71e)
+  Asie (dernière séance close) : Nikkei 225 -2,7 % le 04/12 ; Hang Seng -1,2 % le 04/12 ; Shanghai -1,2 % le 04/12
+  Europe (dernière séance close) : CAC 40 -0,2 % le 04/12 ; DAX +0,4 % le 04/12 ; Euro Stoxx 50 -0,3 % le 04/12 ; FTSE 100 +0,5 % le 04/12 ; SMI +0,3 % le 04/12
+  Valeurs européennes les mieux classées : Deutsche Börse (6e) ; Munich Re (15e) ; ASML (29e) ; Bayer (37e) ; DHL Group (43e)
   Valeurs européennes les plus fortes sur 20 séances : argenx +34,2 % ; Sanofi +19,9 % ; Thales +17,2 % ; Leonardo +15,2 % ; Rolls-Royce +13,0 %
   Actualité : aucune pression inhabituelle (thème le plus actif : sécuritaire, ×1,0 la normale)
   Événement marquant : "Pas de consensus" à l'Otan pour abattre des missiles russes au-dessus de l'Ukraine, selon Rutte (france24)
   À venir : résultats AutoZone le 08/12 ; résultats Lululemon Athletica le 08/12 ; résultats Synopsys le 08/12 ; résultats Casey's le 08/12
-  Régime de marché : tension (VIX 21,7 ; S&P 500 +3,1 % sur 5 séances ; 5 % sous son plus haut d'un an)
+  Régime de marché : tension (VIX 21,7 ; S&P 500 -0,0 % sur 5 séances ; 7 % sous son plus haut d'un an)
   Frein anti-krach du momentum : inactif
   Constat : climat de marché tendu (VIX 21,7), actualité dans la norme, 11 rendez-vous de résultats proches.
   Appréciation : contexte plus agité : les mouvements de court terme sont plus amples et les signaux du modèle moins lisibles. Les résultats attendus peuvent déplacer les titres concernés bien au-delà de ce que le classement anticipe. Historiquement, dans ce climat, le classement montre : léger avantage, non significatif.
@@ -59,7 +59,7 @@ Radar bourse, cours au 2026-12-04, généré le 2026-12-05 02:05 UTC
   Fonctionnement : deux règles sont appliquées sans argent réel, avec les mêmes frais. « Radar » suit le classement du modèle ; « momentum » achète simplement ce qui a le plus monté sur 12 mois. Elle sert de point de comparaison au radar. Les indices réels (S&P 500, Stoxx 600) montrent ce qu'aurait rapporté un simple fonds indiciel. Par profil, la même règle est appliquée dans chaque tiers de risque et jugée contre la moyenne de ce tiers. « Radar avec frein » répartit ses lignes entre les cinq tranches de tendance quand le frein est actif, pour mesurer l'effet de ce garde-fou.
 
 7. État de la collecte
-  Constat : anomalies : cours manquants (551 valeurs sur 590, séances du 02/12, 03/12, 04/12) : ABBN.SW, ABI.BR, AC.PA, ACA.PA, AD.AS, ADS.DE, ADYEN.AS, AES, AI.PA, AIR.PA, ALV.DE, AM.PA, APTV, ARE, ARES ... ; contrôle croisé des cours : Nasdaq a répondu mais aucune date commune avec la base ; valeurs actives écartées faute d'historique (6) : ROG.SW, SNDK, VYLR, WBD, KVUE, PSKY.
+  Constat : anomalies : cours manquants (83 valeurs sur 590, séances du 02/12, 03/12, 04/12) : ABI.BR, AC.PA, ACA.PA, AD.AS, ADS.DE, ADYEN.AS, AES, AI.PA, AIR.PA, ALV.DE, AM.PA, ARGX.BR, AZN.L, BA.L, BAS.DE ... ; valeurs actives écartées faute d'historique (6) : ROG.SW, SNDK, VYLR, WBD, KVUE, PSKY.
   Appréciation : données incomplètes, l'ensemble du brief est à lire avec réserve.
 
 Veille informative, pas un conseil en investissement.
