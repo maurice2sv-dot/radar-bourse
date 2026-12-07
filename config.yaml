@@ -63,6 +63,7 @@ marches:                # indicateurs de marché (yfinance) : contexte des secte
   Shanghai: 000001.SS
 calendrier:
   max_par_passage: 120  # valeurs dont on rafraîchit les dates de résultats à chaque passage (cycle d'une semaine)
+  macro: []             # rendez-vous macro saisis à la main, ex. : {date: 2026-12-10, heure: "10h30", label: "Indice Sentix zone euro", impact: faible}
   banques_centrales:    # dates de décision. Sources : federalreserve.gov (2027 révisé le 12/11/2026), ecb.europa.eu
     Fed: [2023-11-01, 2023-12-13, 2024-01-31, 2024-03-20, 2024-05-01, 2024-06-12, 2024-07-31, 2024-09-18, 2024-11-07, 2024-12-18,
           2025-01-29, 2025-03-19, 2025-05-07, 2025-06-18, 2025-07-30, 2025-09-17, 2025-10-29, 2025-12-10,

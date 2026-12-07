@@ -12,6 +12,7 @@ import statistics
 
 HIST_FILE = "brief_hist.json"
 HIST_KEEP = 30
+DECISIONS_FILE = "decisions.csv"
 _GRP = {"actualites": "actualités", "marches": "marchés"}
 
 
@@ -197,6 +198,20 @@ def _bloc_techno(rep):
     return _bloc("3. Technologie à veiller", [], constat, avis, mode)
 
 
+def _invalidation(rg):
+    """Ce qui rendrait la lecture du jour caduque : prochain seuil de régime et état du frein."""
+    seuils = {"calme": "VIX au-dessus de 20 (passage en tension)",
+              "tension": "VIX au-dessus de 30 ou S&P 500 en baisse de 5 % sur 5 séances (passage en stress)",
+              "stress": "VIX au-dessus de 40 ou S&P 500 en baisse de 10 % sur 5 séances (passage en krach)",
+              "krach": "retour du VIX sous 30 (sortie du krach)"}
+    t = seuils.get(rg.get("niveau"))
+    if not t:
+        return ""
+    if not rg.get("frein"):
+        t += " ou d'activation du frein anti-krach"
+    return "la lecture du jour est à revoir en cas de " + t + "."
+
+
 def _bloc_alerte(rep):
     hs = [x for x in rep["heat"] if x["ratio"] is not None]
     h = max(hs, key=lambda x: x["ratio"]) if hs else None
@@ -224,9 +239,16 @@ def _bloc_alerte(rep):
         lignes.append(f"  Événement marquant : {ev['title']} ({ev['source']})")
     if rep.get("agenda"):
         lignes.append("  À venir : " + " ; ".join(f"{a['label']} le {a['date']}" for a in rep["agenda"][:4]))
+    if rep.get("macro_agenda"):
+        lignes.append("  Macro à venir (heure de Paris) : " + " ; ".join(
+            f"{a['label']} le {a['date']}" + (f" à {a['heure']}" if a.get("heure") else "") + f" (impact {a['impact']})"
+            for a in rep["macro_agenda"][:5]))
     rg = rep.get("regime") or {}
     if rg.get("niveau"):
         lignes.append(f"  Régime de marché : {rg['niveau']} (" + " ; ".join(rg["raisons"]) + ")")
+        inv = _invalidation(rg)
+        if inv:
+            lignes.append("  Invalidation : " + inv)
         lignes.append("  Frein anti-krach du momentum : " + (f"actif, {rg['frein_raison']}" if rg.get("frein") else "inactif"))
     vix = next((m for m in rep.get("marches", []) if m["label"] == "VIX"), None)
     mode = ("le VIX mesure la nervosité attendue sur la bourse américaine (sous 15 : calme ; 15 à 20 : normal ; "
@@ -557,6 +579,64 @@ def _hebdo(rep, main, evl, hist, tag):
     return L
 
 
+def _reperes(rep):
+    """Ligne de repères en tête de brief : régime, frein, écart maximal, premier rendez-vous macro."""
+    rg = rep.get("regime") or {}
+    parts = []
+    if rg.get("niveau"):
+        vix = rg.get("vix")
+        parts.append(f"régime {rg['niveau']}" + (f" (VIX {_n(vix)})" if vix is not None and vix == vix else ""))
+        parts.append("frein anti-krach " + ("actif" if rg.get("frein") else "inactif"))
+    p5 = [x["p5"] for x in rep.get("all_p5", [])]
+    if p5:
+        parts.append(f"écart maximal à 50 % : {_n(max(abs(x - 0.5) for x in p5) * 100)} pt")
+    if rep.get("macro_agenda"):
+        a = rep["macro_agenda"][0]
+        parts.append(f"prochain rendez-vous macro : {a['label']} le {a['date']}" + (f" à {a['heure']}" if a.get("heure") else ""))
+    return ("Repères : " + " ; ".join(parts) + ".") if parts else ""
+
+
+def _bloc_decisions(rep, hist, out):
+    """Rubrique 8 : décisions personnelles de data/decisions.csv (date;ticker;sens;resultat_pct;plan_respecte)
+    confrontées au classement du radar ce jour-là. Fichier saisi à la main ; absent ou vide : une ligne d'information."""
+    titre = "8. Mes décisions contre le radar"
+    try:
+        lignes = (out / DECISIONS_FILE).read_text(encoding="utf-8").strip().splitlines()
+    except Exception:
+        lignes = []
+    rows = []
+    for l in lignes[1:]:
+        c = [x.strip() for x in l.split(";")]
+        if len(c) >= 3 and c[0] and c[1]:
+            rows.append(c + [""] * (5 - len(c)))
+    if not rows:
+        return _bloc(titre, [], "aucune décision saisie.",
+                     f"rubrique en attente : à alimenter dans data/{DECISIONS_FILE} (colonnes date;ticker;sens;resultat_pct;plan_respecte).")
+    res = []
+    for c in rows:
+        try:
+            res.append(float(c[3].replace(",", ".").replace("%", "")))
+        except ValueError:
+            pass
+    ren = [c for c in rows if c[4]]
+    oui = sum(1 for c in ren if c[4].lower() in ("oui", "o", "1", "vrai"))
+    accord = []
+    for d, t, sens, *_ in rows:
+        snap = hist.get(d)
+        if not snap or t not in snap.get("p5", {}):
+            continue
+        achat = sens.lower().startswith(("a", "b"))
+        accord.append((_ranks(snap["p5"])[t] <= len(snap["p5"]) / 2) == achat)
+    faits = [f"  {len(rows)} décision{'s' if len(rows) > 1 else ''} saisie{'s' if len(rows) > 1 else ''}" + (f", résultat moyen {_sn(sum(res) / len(res), 2)} %" if res else "")
+             + (f", plan respecté {oui} sur {len(ren)}" if ren else "")]
+    if accord:
+        faits.append(f"  Décisions dans le sens du classement du radar (achat dans la moitié haute, vente dans la moitié basse) : {sum(accord)} sur {len(accord)}")
+    avis = ("échantillon trop court pour conclure." if len(rows) < 20 else
+            "à rapprocher des résultats : une discipline respectée compte autant que le sens du signal.")
+    return _bloc(titre, faits, f"{len(rows)} décision{'s' if len(rows) > 1 else ''} suivie{'s' if len(rows) > 1 else ''}.", avis,
+                 "chaque ligne du fichier est comparée au classement du radar à la date de la décision (30 séances d'historique conservées).")
+
+
 def generate(rep, out_dir):
     out = pathlib.Path(out_dir)
     demo = rep["mode"] == "demo"
@@ -566,8 +646,11 @@ def generate(rep, out_dir):
     hist = _save_hist(out, _load_hist(out), rep)
 
     daily = [f"Radar bourse, cours au {rep['as_of']}, généré le {rep.get('generated_utc', '')} UTC{tag}", ""]
+    rp = _reperes(rep)
+    if rp:
+        daily += [rp, ""]
     for bloc in (_bloc_valeurs(rep, main, hist), _bloc_profils(rep), _bloc_techno(rep), _bloc_alerte(rep),
-                 _bloc_fiabilite(rep, main, evl), _bloc_portefeuille(rep), _bloc_etat(rep)):
+                 _bloc_fiabilite(rep, main, evl), _bloc_portefeuille(rep), _bloc_etat(rep), _bloc_decisions(rep, hist, out)):
         daily += bloc + [""]
     weekly = _hebdo(rep, main, evl, hist, tag)
     daily.append("Veille informative, pas un conseil en investissement.")

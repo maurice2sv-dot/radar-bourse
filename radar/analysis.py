@@ -55,6 +55,31 @@ def marches_alertes(macro, last_date, cfg):
     return marches, alertes
 
 
+HEURE_CB = {"Fed": "20h00", "BCE": "14h15"}  # heure de Paris de l'annonce de décision
+
+
+def agenda_macro(cal, cfg, last_date):
+    """Rendez-vous macro des 7 prochains jours, avec heure (Paris) et impact : décisions de banques centrales
+    (impact élevé) et événements saisis à la main dans config.yaml (calendrier.macro : date, heure, label, impact)."""
+    out = []
+    try:
+        for name, ds in ((cal or {}).get("cb") or {}).items():
+            for d in ds:
+                d = pd.Timestamp(str(d))
+                if last_date < d <= last_date + pd.Timedelta(days=7):
+                    out.append({"d": d, "date": d.strftime("%d/%m"), "heure": HEURE_CB.get(name, ""),
+                                "label": f"décision {name}", "impact": "élevé"})
+        for m in (cfg.get("calendrier", {}).get("macro") or []):
+            d = pd.Timestamp(str(m["date"]))
+            if last_date < d <= last_date + pd.Timedelta(days=7):
+                out.append({"d": d, "date": d.strftime("%d/%m"), "heure": str(m.get("heure", "")),
+                            "label": str(m["label"]), "impact": str(m.get("impact", "moyen"))})
+    except Exception:
+        pass
+    out.sort(key=lambda a: (a["d"], a["heure"]))
+    return [{k: v for k, v in a.items() if k != "d"} for a in out]
+
+
 def analyze(df, scores, close, cfg, preds, wcs, cal=None, macro=None):
     wl, main = cfg["watchlist"], cfg["main_horizon"]
     last_date = df["date"].max()
@@ -157,7 +182,8 @@ def analyze(df, scores, close, cfg, preds, wcs, cal=None, macro=None):
         if nxt:
             agenda.append({"d": nxt[0], "date": nxt[0].strftime("%d/%m"), "label": f"décision {name}"})
     agenda = [{k: v for k, v in a.items() if k != "d"} for a in sorted(agenda, key=lambda a: a["d"])]
+    macro_ag = agenda_macro(cal, cfg, last_date)
     # Indicateurs de marché : niveau, variation sur 20 séances, alertes de risque
     marches, alertes = marches_alertes(macro, last_date, cfg)
-    return {"marches": marches, "alertes_marche": alertes, "regime": regime.etat(macro, last_date), "agenda": agenda, "calib_days": int(max(0, MIN_HIST - hist_rss)), "as_of": last_date.strftime("%Y-%m-%d"), "sectors": sectors, "techs": techs, "heat": heat,
+    return {"marches": marches, "alertes_marche": alertes, "regime": regime.etat(macro, last_date), "agenda": agenda, "macro_agenda": macro_ag, "calib_days": int(max(0, MIN_HIST - hist_rss)), "as_of": last_date.strftime("%Y-%m-%d"), "sectors": sectors, "techs": techs, "heat": heat,
             "watch": watch, "drivers": {t: driver(t)[0] for t in last.index}, "all_p5": sorted(allp, key=lambda x: -x["p5"]), "events": ev}
