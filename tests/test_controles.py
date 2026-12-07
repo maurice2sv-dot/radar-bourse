@@ -92,7 +92,7 @@ def test_appreciations_dans_le_tableau_de_bord(tmp_path):
     rep = json.loads((pathlib.Path(__file__).resolve().parents[1] / "data" / "report.json").read_text())
     daily = brief.generate(rep, tmp_path)
     avis = dashboard.lectures(daily)
-    assert set(avis) == set("12345678")
+    assert set(avis) == set("123456789")
     assert all(set(x) == {"Constat", "Appréciation"} for x in avis.values())
     assert sum(l.startswith("  Fonctionnement :") for l in daily) >= 5
     assert not any("—" in l for l in daily)

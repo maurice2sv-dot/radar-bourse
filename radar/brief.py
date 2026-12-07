@@ -579,6 +579,49 @@ def _hebdo(rep, main, evl, hist, tag):
     return L
 
 
+def _piste(rep, x, rang, n, agenda):
+    r = (rep.get("risque") or {}).get(x["ticker"]) or {}
+    txt = f"{x['name']} ({_ord(rang)} sur {n}, {_n(x['p5'] * 100)} %"
+    if r:
+        txt += f", profil {r['profil']}, volatilité {_n(r['vol'] * 100, 0)} % par an, pire baisse sur un an {_n(r['dd'] * 100, 0)} %"
+    txt += ")"
+    if any(x["name"] in a["label"] for a in agenda):
+        txt += " ; résultats proches, écart de cours possible dans les deux sens"
+    return txt
+
+
+def _bloc_pistes(rep):
+    """Rubrique 9 : options du jour à examiner (renforcer, alléger, attendre), avec arguments pour et contre.
+    Aucune recommandation : le modèle n'a pas d'avantage démontré, le choix et la taille de position restent personnels."""
+    titre = "9. Pistes du jour à examiner (options, pas des recommandations)"
+    p5 = rep.get("all_p5") or []
+    if len(p5) < 10:
+        return _bloc(titre, [], "classement indisponible.", "aucune piste proposée ce jour.")
+    n = len(p5)
+    ag = rep.get("agenda") or []
+    haut = [_piste(rep, x, i + 1, n, ag) for i, x in enumerate(p5[:3])]
+    bas = [_piste(rep, x, n - 2 + i, n, ag) for i, x in enumerate(p5[-3:])]
+    pr = rep.get("profils") or {}
+    prud = [f"{x['name']} ({_ord(x['rang'])}, bêta {_n(x['beta'], 1)})" for x in (pr.get("prudent") or {}).get("top", [])[:2]]
+    rg = rep.get("regime") or {}
+    ecart = max(abs(x["p5"] - 0.5) for x in p5) * 100
+    faible = ecart < 2 or rg.get("niveau") in ("stress", "krach")
+    faits = ["  Option A, renforcer ou entrer sur une valeur bien classée : " + " ; ".join(haut),
+             "  Option B, alléger ou ne pas acheter une valeur mal classée (si elle est déjà détenue) : " + " ; ".join(bas)]
+    if prud:
+        faits.append("  Option C, rester sur des valeurs peu agitées bien classées : " + " ; ".join(prud))
+    faits.append("  Option D, attendre, ne rien changer" + (" : option à considérer en priorité aujourd'hui" if faible else "")
+                 + " ; l'inaction a un coût nul en frais (10 pb par sens pour le radar).")
+    constat = f"écart maximal à 50 % de {_n(ecart)} pt sur {n} valeurs" + (f", régime {rg['niveau']}" if rg.get("niveau") else "") + "."
+    avis = ("arguments pour : classement du jour et profil de risque connus. Arguments contre : avantage statistique mince. "
+            + _confiance(rep).strip() + " Un rang élevé n'est pas un objectif de cours. "
+            + ("Signal faible aujourd'hui : l'option D est la plus cohérente avec les données. " if faible else "")
+            + "Avant toute décision : part de la ligne dans le portefeuille, perte maximale acceptée, horizon, fiscalité et frais réels.")
+    return _bloc(titre, faits, constat, avis,
+                 "les options A et B reprennent le haut et le bas du classement à 5 séances ; C reprend le tiers prudent ; D rappelle que ne rien faire est un choix. "
+                 "Ce contenu ne constitue pas un conseil en investissement.")
+
+
 def _reperes(rep):
     """Ligne de repères en tête de brief : régime, frein, écart maximal, premier rendez-vous macro."""
     rg = rep.get("regime") or {}
@@ -650,7 +693,7 @@ def generate(rep, out_dir):
     if rp:
         daily += [rp, ""]
     for bloc in (_bloc_valeurs(rep, main, hist), _bloc_profils(rep), _bloc_techno(rep), _bloc_alerte(rep),
-                 _bloc_fiabilite(rep, main, evl), _bloc_portefeuille(rep), _bloc_etat(rep), _bloc_decisions(rep, hist, out)):
+                 _bloc_fiabilite(rep, main, evl), _bloc_portefeuille(rep), _bloc_etat(rep), _bloc_decisions(rep, hist, out), _bloc_pistes(rep)):
         daily += bloc + [""]
     weekly = _hebdo(rep, main, evl, hist, tag)
     daily.append("Veille informative, pas un conseil en investissement.")
