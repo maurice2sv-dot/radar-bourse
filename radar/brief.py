@@ -640,7 +640,7 @@ def _reperes(rep):
 
 
 def _bloc_decisions(rep, hist, out):
-    """Rubrique 8 : décisions personnelles de data/decisions.csv (date;ticker;sens;resultat_pct;plan_respecte)
+    """Rubrique 8 : décisions personnelles de data/decisions.csv (date;ticker;sens;resultat_pct;plan_respecte;motifs)
     confrontées au classement du radar ce jour-là. Fichier saisi à la main ; absent ou vide : une ligne d'information."""
     titre = "8. Mes décisions contre le radar"
     try:
@@ -654,7 +654,7 @@ def _bloc_decisions(rep, hist, out):
             rows.append(c + [""] * (5 - len(c)))
     if not rows:
         return _bloc(titre, [], "aucune décision saisie.",
-                     f"rubrique en attente : à alimenter dans data/{DECISIONS_FILE} (colonnes date;ticker;sens;resultat_pct;plan_respecte).")
+                     f"rubrique en attente : à alimenter dans data/{DECISIONS_FILE} (colonnes date;ticker;sens;resultat_pct;plan_respecte;motifs).")
     res = []
     for c in rows:
         try:
@@ -668,8 +668,10 @@ def _bloc_decisions(rep, hist, out):
         snap = hist.get(d)
         if not snap or t not in snap.get("p5", {}):
             continue
-        achat = sens.lower().startswith(("a", "b"))
-        accord.append((_ranks(snap["p5"])[t] <= len(snap["p5"]) / 2) == achat)
+        sl = sens.lower()
+        if sl not in ("achat", "renfort", "vente", "allègement"):
+            continue  # attente ou sens inconnu : pas de comparaison avec le classement
+        accord.append((_ranks(snap["p5"])[t] <= len(snap["p5"]) / 2) == (sl in ("achat", "renfort")))
     faits = [f"  {len(rows)} décision{'s' if len(rows) > 1 else ''} saisie{'s' if len(rows) > 1 else ''}" + (f", résultat moyen {_sn(sum(res) / len(res), 2)} %" if res else "")
              + (f", plan respecté {oui} sur {len(ren)}" if ren else "")]
     if accord:

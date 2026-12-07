@@ -480,10 +480,59 @@ def methode(rep):
     return "".join(h)
 
 
+FORM_CSS = """
+#journal label{display:block;margin:6px 0}
+#journal fieldset{border:1px solid var(--line);border-radius:8px;margin:10px 0;padding:8px 14px}
+#journal input[type=text],#journal input[type=date],#journal select{font:inherit;padding:4px 6px;max-width:100%}
+#journal button{font:inherit;padding:6px 14px;margin:6px 8px 0 0;cursor:pointer}
+#journal pre{background:rgba(127,127,127,.12);padding:10px;overflow-x:auto;white-space:pre-wrap;word-break:break-all}
+"""
+MOTIFS = ("signal du radar", "actualité", "résultats proches", "niveau de risque", "diversification", "autre")
+
+
+def journal_form(rep):
+    """Formulaire de fin de page : cases à cocher qui produisent une ligne pour data/decisions.csv (aucune donnée n'est envoyée)."""
+    p5 = rep.get("all_p5") or []
+    opts, vus = [], set()
+    pr = rep.get("profils") or {}
+    groupes = [("A, bien classées", p5[:3]), ("B, mal classées", p5[-3:]),
+               ("C, profil prudent", [{"ticker": x["ticker"], "name": x["name"]} for x in (pr.get("prudent") or {}).get("top", [])[:2]])]
+    for titre, xs in groupes:
+        lis = "".join(f'<option value="{e(x["ticker"])}">{e(x["name"])} ({e(x["ticker"])})</option>' for x in xs if x["ticker"] not in vus)
+        vus.update(x["ticker"] for x in xs)
+        if lis:
+            opts.append(f'<optgroup label="{e(titre)}">{lis}</optgroup>')
+    sens_l = (("achat", "Achat"), ("renfort", "Renfort"), ("allègement", "Allègement"), ("vente", "Vente"), ("attente", "Attente (option D)"))
+    h = ['<h2 id="journal-titre">Journal de mes décisions</h2><section id="journal">',
+         "<p>Cocher la décision prise, puis copier la ligne produite à la fin du fichier <code>data/decisions.csv</code> du dépôt. "
+         "Rien n'est envoyé : tout se passe dans cette page.</p>",
+         f'<label>Date de la décision <input type="date" id="j-date" value="{e(rep["as_of"])}"></label>',
+         '<label>Valeur <select id="j-val">' + "".join(opts) + '<option value="">Autre (saisir ci-dessous)</option></select> '
+         '<input type="text" id="j-autre" placeholder="symbole, ex. AIR.PA" size="14"></label>',
+         "<fieldset><legend>Décision</legend>" + "".join(
+             f'<label><input type="radio" name="j-sens" value="{v}"{" checked" if v == "attente" else ""}> {t}</label>' for v, t in sens_l) + "</fieldset>",
+         "<fieldset><legend>Motifs</legend>" + "".join(f'<label><input type="checkbox" name="j-motif" value="{e(m)}"> {e(m)}</label>' for m in MOTIFS) + "</fieldset>",
+         '<label><input type="checkbox" id="j-plan"> Plan respecté (taille, stop, horizon fixés à l\'avance)</label>',
+         '<label>Résultat en % (à remplir à la clôture de la position) <input type="text" id="j-res" size="6" placeholder="ex. 1,2"></label>',
+         '<button type="button" id="j-copier">Copier la ligne</button><button type="button" id="j-dl">Télécharger le fichier</button>',
+         '<pre id="j-ligne" aria-live="polite"></pre>',
+         "<script>(function(){var $=function(i){return document.getElementById(i)};"
+         "function ligne(){var t=$('j-val').value||$('j-autre').value.trim();"
+         "var s=document.querySelector('input[name=j-sens]:checked').value;"
+         "var m=[].map.call(document.querySelectorAll('input[name=j-motif]:checked'),function(x){return x.value}).join('|');"
+         "var r=$('j-res').value.trim().replace('%','');"
+         "var l=[$('j-date').value,t,s,r,$('j-plan').checked?'oui':'non',m].join(';');$('j-ligne').textContent=l;return l}"
+         "document.getElementById('journal').addEventListener('input',ligne);ligne();"
+         "$('j-copier').onclick=function(){var l=ligne();if(navigator.clipboard){navigator.clipboard.writeText(l)}};"
+         "$('j-dl').onclick=function(){var b=new Blob(['date;ticker;sens;resultat_pct;plan_respecte;motifs\\n'+ligne()+'\\n'],{type:'text/csv'});"
+         "var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='decision.csv';a.click()};})();</script></section>"]
+    return "".join(h)
+
+
 def render(rep, path, brief=()):
     avis = lectures(brief)
     out = ['<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
-           f'<title>Radar bourse</title><style>{CSS}</style></head><body>', entete(rep)]
+           f'<title>Radar bourse</title><style>{CSS}{FORM_CSS}</style></head><body>', entete(rep)]
     pf = portefeuille(rep)
     eu = europe(rep)
     liens = [("valeurs", "Valeurs"), ("classement", "Classement")] + ([("europe", "Europe")] if eu else []) \
@@ -504,6 +553,7 @@ def render(rep, path, brief=()):
     out.append(corps)
     if "7" in avis:
         out.append("<h2>État de la collecte</h2>" + encart(avis["7"]))
+    out.append(journal_form(rep))
     out.append(f'<footer>Veille informative, pas un conseil en investissement. Les probabilités sont volontairement rapprochées de 50 % tant que le journal n\'a pas prouvé leur fiabilité. '
                f'{len(rep["all_p5"])} valeurs suivies, {rep.get("n_articles", 0)} signaux analysés, généré le {e(rep.get("generated_utc", ""))} UTC.</footer></main></body></html>')
     open(path, "w", encoding="utf-8").write("".join(out))
