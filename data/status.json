@@ -1,10 +1,10 @@
 {
- "genere_utc": "2026-12-07 11:53",
+ "genere_utc": "2026-12-08 02:31",
  "mode": "live",
- "cours_au": "2026-12-04",
- "jours_de_retard": 3,
+ "cours_au": "2026-12-07",
+ "jours_de_retard": 1,
  "anomalies": [
-  "cours manquants (2 valeurs sur 590, séances du 02/12, 03/12, 04/12) : AES, TECH",
+  "cours manquants (86 valeurs sur 590, séances du 02/12, 03/12, 04/12, 07/12) : ABBN.SW, ABI.BR, AC.PA, ACA.PA, AD.AS, ADS.DE, ADYEN.AS, AES, AI.PA, AIR.PA, ALV.DE, AM.PA, ARGX.BR, AZN.L, BA.L ...",
   "valeurs actives écartées faute d'historique (6) : ROG.SW, SNDK, VYLR, WBD, KVUE, PSKY"
  ],
  "journal": {
@@ -15,7 +15,8 @@
    "secteur_manquant": 111
   },
   "cours": [
-   "yfinance (698)"
+   "yfinance (698)",
+   "rattrapage (107 cours)"
   ],
   "controle_croise": "Nasdaq : 15 valeurs comparées, 0 écart(s)",
   "resultats": {
@@ -24,24 +25,24 @@
   },
   "marches": 16,
   "fondamentaux": {
-   "rafraichies": 0,
+   "rafraichies": 80,
    "sans_cik": 9
   },
   "flux_ok": 5,
   "gdelt_series": 3,
   "gdelt_evenements": {
-   "jours_acquis": 2,
+   "jours_acquis": 1,
    "sources": {
-    "v1": 2
+    "v2": 1
    },
    "historique": {
-    "jours": 1097,
+    "jours": 1098,
     "du": "2023-11-18",
-    "au": "2026-12-06"
+    "au": "2026-12-07"
    }
   },
-  "gdelt_signaux": 8480,
-  "nouveaux_articles": 307,
+  "gdelt_signaux": 8485,
+  "nouveaux_articles": 68,
   "univers_du_jour": 590,
   "couverture_indice": {
    "2016": 0.767,
@@ -57,7 +58,7 @@
    "2026": 0.985
   },
   "rejeu": 0,
-  "resolues": 1177,
-  "signalees_resolues": 3
+  "resolues": 0,
+  "signalees_resolues": 0
  }
 }

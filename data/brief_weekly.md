@@ -1,15 +1,15 @@
-BILAN DE LA SEMAINE au 2026-12-04
+BILAN DE LA SEMAINE au 2026-12-07
 
 A. Secteurs
-  Porteurs : Défense (militaire), Énergie (militaire), Aéronautique (militaire)
+  Porteurs : Défense (militaire), Énergie (militaire), Télécoms (sécuritaire)
   Sous pression : Automobile (sécuritaire), Luxe (militaire)
   En clair : le score de chaque secteur combine sa performance sur 20 séances et la tonalité de l'actualité qui le concerne ; entre parenthèses, le thème d'actualité qui pèse le plus.
   Appréciation : écart marqué entre Défense (en tête) et Luxe (en queue), le thème « militaire » structure la semaine.
 
 B. Mouvements du classement sur la semaine
-  Comparaison avec le 2026-11-27. Plus fortes progressions : Nvidia (589e → 2e), Intel (574e → 5e), Dell Technologies (582e → 55e)
-  Plus forts reculs : Targa Resources (15e → 581e), Hormel Foods (47e → 567e), Siemens Energy (93e → 579e)
-  Appréciation : 6 % des valeurs ont bougé de 10 places ou moins ; classement très mouvant, les signaux de court terme sont à prendre avec recul.
+  Comparaison avec le 2026-11-30. Plus fortes progressions : Seagate Technology (583e → 2e), Western Digital (567e → 7e), Bloom Energy (587e → 61e)
+  Plus forts reculs : Target Corporation (3e → 545e), Veeva Systems (20e → 562e), Regeneron Pharmaceuticals (46e → 580e)
+  Appréciation : 9 % des valeurs ont bougé de 10 places ou moins ; classement très mouvant, les signaux de court terme sont à prendre avec recul.
 
 C. Journal des prédictions
   Taux de réussite : 1 j (en direct) 52 % sur 6762 contre 50 % en répondant toujours pareil; 1 j (rejeu) 44 % sur 374 contre 54 % en répondant toujours pareil; 5 j (en direct) 52 % sur 4406 contre 51 % en répondant toujours pareil; 5 j (rejeu) 45 % sur 374 contre 55 % en répondant toujours pareil; 20 j (rejeu) 50 % sur 374 contre 51 % en répondant toujours pareil
@@ -17,18 +17,18 @@ C. Journal des prédictions
   Appréciation : meilleur résultat à 1 j (52 %) ; aucun horizon ne fait nettement mieux que la réponse unique.
 
 D. Marchés sur 20 séances
-  VIX 21,67 (-15,5 %), Taux US 10 ans 5,02 (+0,18 pt), Pétrole WTI 83,15 (-8,5 %), Dollar 104,90 (+2,5 %), Or 3783,30 (-7,2 %), EUR/USD 1,08 (-3,7 %), CAC 40 8347,40 (+2,6 %), DAX 25917,05 (+0,4 %), Euro Stoxx 50 6201,54 (+0,5 %), FTSE 100 10976,30 (+2,8 %), SMI 15175,42 (+2,6 %), Nikkei 225 59944,73 (-1,9 %), Hang Seng 22272,52 (-9,0 %), Shanghai 3618,69 (-0,8 %)
+  VIX 23,26 (+16,8 %), Taux US 10 ans 5,00 (+0,14 pt), Pétrole WTI 81,21 (-6,5 %), Dollar 104,73 (+3,0 %), Or 3810,60 (-7,4 %), EUR/USD 1,08 (-2,9 %), CAC 40 8346,75 (+1,4 %), DAX 25799,36 (-1,8 %), Euro Stoxx 50 6188,39 (-1,6 %), FTSE 100 10976,90 (+1,8 %), SMI 15144,25 (+1,3 %), Nikkei 225 59623,36 (+3,8 %), Hang Seng 22351,86 (-8,6 %), Shanghai 3600,62 (-1,6 %)
   En clair : VIX = nervosité ; taux 10 ans = coût de l'argent à long terme ; pétrole, or, dollar = thermomètres de l'économie mondiale ; Nikkei, Hang Seng, Shanghai = santé des bourses asiatiques.
-  Appréciation : contexte tendu, les mouvements de plus de 10 % sur 20 séances signalent les marchés à surveiller. Sur la semaine, le VIX baisse (-2,1 pt).
+  Appréciation : contexte tendu, les mouvements de plus de 10 % sur 20 séances signalent les marchés à surveiller. Sur la semaine, le VIX monte (+1,3 pt).
 
 E. Fiabilité et construction du modèle
-  Variables testées (IC en développement) : prix +0,009, actualités +0,010 (écartée), calendrier +0,012, marchés +0,009 (écartée), fondamentaux +0,012 (écartée)
-  Test réservé : IC +0,024, t = 1,5, net de frais +0,10 % par 5 j, ratio d'information net 0,39
-  Règle de maintien (garder tant que dans les 50 % premières) : net de frais +0,17 % par 5 j, rotation 23 % contre 54 % sans maintien
-  Essai de revues moins fréquentes (développement seul, aucune règle changée) : toutes les 5 séances -0,05 % net par 5 j (ratio -0,35) ; toutes les 10 séances -0,10 % net par 5 j (ratio -0,66) ; toutes les 20 séances -0,09 % net par 5 j (ratio -0,60)
+  Variables testées (IC en développement) : prix +0,009, actualités +0,010 (écartée), calendrier +0,012 (écartée), marchés +0,009 (écartée), fondamentaux +0,009 (écartée)
+  Test réservé : IC +0,030, t = 2,0, net de frais +0,21 % par 5 j, ratio d'information net 0,82
+  Règle de maintien (garder tant que dans les 50 % premières) : net de frais +0,24 % par 5 j, rotation 29 % contre 60 % sans maintien
+  Essai de revues moins fréquentes (développement seul, aucune règle changée) : toutes les 5 séances -0,05 % net par 5 j (ratio -0,36) ; toutes les 10 séances -0,08 % net par 5 j (ratio -0,50) ; toutes les 20 séances -0,07 % net par 5 j (ratio -0,48)
   Liens événement × secteur validés : 1 significatifs sur 53 testés
   En clair : une famille de variables n'est gardée que si elle améliore réellement la prévision. Le ratio d'information rapporte le gain à sa régularité : au-dessus de 0,5, le résultat est plutôt régulier.
-  Appréciation : résultat hors échantillon encore irrégulier ; 1 liens actualité × secteur confirmés.
+  Appréciation : modèle sobre (seuls les prix sont retenus), résultat régulier hors échantillon ; 1 liens actualité × secteur confirmés.
 
 F. Portefeuille fictif
   Depuis le 2026-11-30 : radar +1,03 % ; momentum +2,44 % ; moyenne de l'univers +1,14 % ; S&P 500 -0,66 % ; Stoxx 600 +2,02 %
