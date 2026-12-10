@@ -1,14 +1,14 @@
-BILAN DE LA SEMAINE au 2026-12-08
+BILAN DE LA SEMAINE au 2026-12-09
 
 A. Secteurs
-  Porteurs : Défense (militaire), Énergie (militaire), Télécoms (sécuritaire)
+  Porteurs : Défense (militaire), Télécoms (sécuritaire), Énergie (militaire)
   Sous pression : Automobile (sécuritaire), Luxe (militaire)
   En clair : le score de chaque secteur combine sa performance sur 20 séances et la tonalité de l'actualité qui le concerne ; entre parenthèses, le thème d'actualité qui pèse le plus.
   Appréciation : écart marqué entre Défense (en tête) et Luxe (en queue), le thème « militaire » structure la semaine.
 
 B. Mouvements du classement sur la semaine
-  Comparaison avec le 2026-12-01. Plus fortes progressions : Marvell Technology (584e → 5e), Micron Technology (580e → 4e), Western Digital (586e → 19e)
-  Plus forts reculs : Okta, Inc. (21e → 555e), Dollar Tree (7e → 530e), Copart (69e → 552e)
+  Comparaison avec le 2026-12-02. Plus fortes progressions : Ciena (583e → 4e), GE Vernova (575e → 10e), STMicroelectronics (559e → 12e)
+  Plus forts reculs : NetApp (4e → 548e), AutoZone (50e → 536e), Synopsys (95e → 580e)
   Appréciation : 7 % des valeurs ont bougé de 10 places ou moins ; classement très mouvant, les signaux de court terme sont à prendre avec recul.
 
 C. Journal des prédictions
@@ -17,9 +17,9 @@ C. Journal des prédictions
   Appréciation : meilleur résultat à 1 j (51 %) ; aucun horizon ne fait nettement mieux que la réponse unique.
 
 D. Marchés sur 20 séances
-  VIX 21,83 (+12,2 %), Taux US 10 ans 5,00 (+0,14 pt), Pétrole WTI 82,29 (-4,4 %), Dollar 104,74 (+2,5 %), Or 3797,10 (-5,8 %), EUR/USD 1,09 (-3,1 %), CAC 40 8310,46 (+0,4 %), DAX 25758,99 (-2,2 %), Euro Stoxx 50 6173,87 (-2,4 %), FTSE 100 10951,70 (+1,9 %), SMI 15129,49 (+0,6 %), Nikkei 225 60012,33 (+2,1 %), Hang Seng 22552,78 (-8,2 %), Shanghai 3639,59 (-0,7 %)
+  VIX 20,73 (+18,5 %), Taux US 10 ans 4,94 (-0,05 pt), Pétrole WTI 81,94 (-5,3 %), Dollar 104,69 (+1,7 %), Or 3811,50 (-4,7 %), EUR/USD 1,09 (-2,7 %), CAC 40 8375,78 (+0,5 %), DAX 25975,26 (-2,6 %), Euro Stoxx 50 6210,30 (-2,9 %), FTSE 100 10978,20 (+1,3 %), SMI 15129,19 (+0,5 %), Nikkei 225 59354,99 (-1,8 %), Hang Seng 22443,29 (-7,7 %), Shanghai 3635,07 (-1,2 %)
   En clair : VIX = nervosité ; taux 10 ans = coût de l'argent à long terme ; pétrole, or, dollar = thermomètres de l'économie mondiale ; Nikkei, Hang Seng, Shanghai = santé des bourses asiatiques.
-  Appréciation : contexte tendu, les mouvements de plus de 10 % sur 20 séances signalent les marchés à surveiller. Sur la semaine, le VIX monte (+2,6 pt).
+  Appréciation : contexte tendu, les mouvements de plus de 10 % sur 20 séances signalent les marchés à surveiller. Sur la semaine, le VIX monte (+2,3 pt).
 
 E. Fiabilité et construction du modèle
   Variables testées (IC en développement) : prix +0,009, actualités +0,010 (écartée), calendrier +0,012 (écartée), marchés +0,009 (écartée), fondamentaux +0,009 (écartée)
