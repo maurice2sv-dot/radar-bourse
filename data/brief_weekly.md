@@ -1,15 +1,15 @@
-BILAN DE LA SEMAINE au 2026-12-10
+BILAN DE LA SEMAINE au 2026-12-11
 
 A. Secteurs
-  Porteurs : Défense (militaire), Télécoms (sécuritaire), Aéronautique (militaire)
-  Sous pression : Automobile (sécuritaire), Luxe (militaire)
+  Porteurs : Défense (militaire), Aéronautique (militaire), Télécoms (sécuritaire)
+  Sous pression : Finance (militaire), Luxe (militaire)
   En clair : le score de chaque secteur combine sa performance sur 20 séances et la tonalité de l'actualité qui le concerne ; entre parenthèses, le thème d'actualité qui pèse le plus.
   Appréciation : écart marqué entre Défense (en tête) et Luxe (en queue), le thème « militaire » structure la semaine.
 
 B. Mouvements du classement sur la semaine
-  Comparaison avec le 2026-12-03. Plus fortes progressions : Micron Technology (587e → 3e), Lam Research (581e → 4e), Bloom Energy (579e → 2e)
-  Plus forts reculs : Skydance (28e → 590e), AutoZone (48e → 565e), Dexcom (26e → 536e)
-  Appréciation : 4 % des valeurs ont bougé de 10 places ou moins ; classement très mouvant, les signaux de court terme sont à prendre avec recul.
+  Comparaison avec le 2026-12-04. Plus fortes progressions : Targa Resources (581e → 13e), Bloom Energy (548e → 2e), Everpure (531e → 6e)
+  Plus forts reculs : Skydance (4e → 587e), Coinbase (1re → 567e), Synopsys (19e → 579e)
+  Appréciation : 7 % des valeurs ont bougé de 10 places ou moins ; classement très mouvant, les signaux de court terme sont à prendre avec recul.
 
 C. Journal des prédictions
   Taux de réussite : 1 j (en direct) 51 % sur 9116 contre 50 % en répondant toujours pareil; 1 j (rejeu) 44 % sur 374 contre 54 % en répondant toujours pareil; 5 j (en direct) 52 % sur 6755 contre 51 % en répondant toujours pareil; 5 j (rejeu) 45 % sur 374 contre 55 % en répondant toujours pareil; 20 j (rejeu) 50 % sur 374 contre 51 % en répondant toujours pareil
@@ -17,18 +17,18 @@ C. Journal des prédictions
   Appréciation : meilleur résultat à 5 j (52 %) ; aucun horizon ne fait nettement mieux que la réponse unique.
 
 D. Marchés sur 20 séances
-  VIX 26,23 (+40,3 %), Taux US 10 ans 4,93 (-0,07 pt), Pétrole WTI 81,91 (-7,7 %), Dollar 105,67 (+2,4 %), Or 3745,80 (-3,6 %), EUR/USD 1,09 (-1,8 %), CAC 40 8260,81 (-1,2 %), DAX 25605,05 (-4,4 %), Euro Stoxx 50 6120,96 (-4,3 %), FTSE 100 10877,30 (+0,1 %), SMI 14918,22 (-1,5 %), Nikkei 225 59814,04 (-2,3 %), Hang Seng 22424,43 (-6,6 %), Shanghai 3652,71 (-0,1 %)
+  VIX 23,25 (+20,5 %), Taux US 10 ans 4,88 (-0,22 pt), Pétrole WTI 76,95 (-13,1 %), Dollar 105,49 (+2,0 %), Or 3753,40 (-3,4 %), EUR/USD 1,08 (-2,6 %), CAC 40 8230,29 (-1,7 %), DAX 25315,60 (-5,4 %), Euro Stoxx 50 6075,43 (-4,9 %), FTSE 100 10790,90 (-1,0 %), SMI 14868,78 (-1,6 %), Nikkei 225 57564,61 (-5,4 %), Hang Seng 22227,41 (-6,0 %), Shanghai 3629,10 (-0,1 %)
   En clair : VIX = nervosité ; taux 10 ans = coût de l'argent à long terme ; pétrole, or, dollar = thermomètres de l'économie mondiale ; Nikkei, Hang Seng, Shanghai = santé des bourses asiatiques.
-  Appréciation : contexte tendu, les mouvements de plus de 10 % sur 20 séances signalent les marchés à surveiller. Sur la semaine, le VIX monte (+7,8 pt).
+  Appréciation : contexte tendu, les mouvements de plus de 10 % sur 20 séances signalent les marchés à surveiller. Sur la semaine, le VIX monte (+1,6 pt).
 
 E. Fiabilité et construction du modèle
   Variables testées (IC en développement) : prix +0,009, actualités +0,010 (écartée), calendrier +0,012 (écartée), marchés +0,009 (écartée), fondamentaux +0,009 (écartée)
   Test réservé : IC +0,030, t = 2,0, net de frais +0,21 % par 5 j, ratio d'information net 0,82
   Règle de maintien (garder tant que dans les 50 % premières) : net de frais +0,24 % par 5 j, rotation 29 % contre 60 % sans maintien
   Essai de revues moins fréquentes (développement seul, aucune règle changée) : toutes les 5 séances -0,05 % net par 5 j (ratio -0,36) ; toutes les 10 séances -0,08 % net par 5 j (ratio -0,50) ; toutes les 20 séances -0,07 % net par 5 j (ratio -0,48)
-  Liens événement × secteur validés : 1 significatifs sur 53 testés
+  Liens événement × secteur validés : 0 significatifs sur 53 testés
   En clair : une famille de variables n'est gardée que si elle améliore réellement la prévision. Le ratio d'information rapporte le gain à sa régularité : au-dessus de 0,5, le résultat est plutôt régulier.
-  Appréciation : modèle sobre (seuls les prix sont retenus), résultat régulier hors échantillon ; 1 liens actualité × secteur confirmés.
+  Appréciation : modèle sobre (seuls les prix sont retenus), résultat régulier hors échantillon ; aucun lien actualité × secteur n'est encore prouvé.
 
 F. Portefeuille fictif
   Radar sur 5 séances : -4,05 %, moyenne de l'univers -3,28 %
