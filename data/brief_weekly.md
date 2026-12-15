@@ -1,41 +1,41 @@
-BILAN DE LA SEMAINE au 2026-12-11
+BILAN DE LA SEMAINE au 2026-12-14
 
 A. Secteurs
-  Porteurs : Défense (militaire), Aéronautique (militaire), Télécoms (sécuritaire)
+  Porteurs : Défense (militaire), Télécoms (sécuritaire), Aéronautique (militaire)
   Sous pression : Finance (militaire), Luxe (militaire)
   En clair : le score de chaque secteur combine sa performance sur 20 séances et la tonalité de l'actualité qui le concerne ; entre parenthèses, le thème d'actualité qui pèse le plus.
   Appréciation : écart marqué entre Défense (en tête) et Luxe (en queue), le thème « militaire » structure la semaine.
 
 B. Mouvements du classement sur la semaine
-  Comparaison avec le 2026-12-04. Plus fortes progressions : Targa Resources (581e → 15e), Bloom Energy (548e → 1re), Everpure (531e → 5e)
-  Plus forts reculs : Skydance (4e → 588e), Coinbase (1re → 582e), Synopsys (19e → 566e)
+  Comparaison avec le 2026-12-07. Plus fortes progressions : Cboe Global Markets (576e → 43e), Target Corporation (539e → 36e), Moderna (550e → 51e)
+  Plus forts reculs : Western Digital (4e → 589e), Seagate Technology (2e → 571e), Flex Ltd. (19e → 581e)
   Appréciation : 7 % des valeurs ont bougé de 10 places ou moins ; classement très mouvant, les signaux de court terme sont à prendre avec recul.
 
 C. Journal des prédictions
-  Taux de réussite : 1 j (en direct) 51 % sur 9706 contre 50 % en répondant toujours pareil; 1 j (rejeu) 44 % sur 374 contre 54 % en répondant toujours pareil; 5 j (en direct) 52 % sur 7343 contre 51 % en répondant toujours pareil; 5 j (rejeu) 45 % sur 374 contre 55 % en répondant toujours pareil; 20 j (rejeu) 50 % sur 374 contre 51 % en répondant toujours pareil
+  Taux de réussite : 1 j (en direct) 51 % sur 10296 contre 51 % en répondant toujours pareil; 1 j (rejeu) 44 % sur 374 contre 54 % en répondant toujours pareil; 5 j (en direct) 51 % sur 7931 contre 51 % en répondant toujours pareil; 5 j (rejeu) 45 % sur 374 contre 55 % en répondant toujours pareil; 20 j (en direct) 55 % sur 20 contre 65 % en répondant toujours pareil; 20 j (rejeu) 50 % sur 374 contre 51 % en répondant toujours pareil
   En clair : part des prévisions dont le sens s'est révélé juste. « En direct » = prévisions faites avant les faits ; « rejeu » = prévisions recalculées sur le passé récent pour enrichir l'échantillon.
   Appréciation : meilleur résultat à 1 j (51 %) ; aucun horizon ne fait nettement mieux que la réponse unique.
 
 D. Marchés sur 20 séances
-  VIX 23,25 (+20,5 %), Taux US 10 ans 4,88 (-0,22 pt), Pétrole WTI 77,20 (-12,8 %), Dollar 105,51 (+2,0 %), Or 3743,70 (-3,7 %), EUR/USD 1,08 (-2,6 %), CAC 40 8230,29 (-1,7 %), DAX 25315,60 (-5,4 %), Euro Stoxx 50 6075,43 (-4,9 %), FTSE 100 10790,90 (-1,0 %), SMI 14868,78 (-1,6 %), Nikkei 225 57564,61 (-5,4 %), Hang Seng 22227,41 (-6,0 %), Shanghai 3629,10 (-0,1 %)
+  VIX 24,61 (+7,4 %), Taux US 10 ans 4,86 (-0,29 pt), Pétrole WTI 77,52 (-9,6 %), Dollar 105,92 (+2,3 %), Or 3689,60 (-4,2 %), EUR/USD 1,08 (-2,2 %), CAC 40 8216,08 (-1,6 %), DAX 25358,32 (-4,7 %), Euro Stoxx 50 6075,15 (-4,3 %), FTSE 100 10757,70 (-1,1 %), SMI 14834,26 (-2,4 %), Nikkei 225 58683,56 (-4,0 %), Hang Seng 22332,37 (-6,0 %), Shanghai 3632,58 (+0,8 %)
   En clair : VIX = nervosité ; taux 10 ans = coût de l'argent à long terme ; pétrole, or, dollar = thermomètres de l'économie mondiale ; Nikkei, Hang Seng, Shanghai = santé des bourses asiatiques.
-  Appréciation : contexte tendu, les mouvements de plus de 10 % sur 20 séances signalent les marchés à surveiller. Sur la semaine, le VIX monte (+1,6 pt).
+  Appréciation : contexte tendu, les mouvements de plus de 10 % sur 20 séances signalent les marchés à surveiller. Sur la semaine, le VIX monte (+1,4 pt).
 
 E. Fiabilité et construction du modèle
   Variables testées (IC en développement) : prix +0,009, actualités +0,010 (écartée), calendrier +0,012 (écartée), marchés +0,009 (écartée), fondamentaux +0,009 (écartée)
-  Test réservé : IC +0,030, t = 2,0, net de frais +0,21 % par 5 j, ratio d'information net 0,82
-  Règle de maintien (garder tant que dans les 50 % premières) : net de frais +0,24 % par 5 j, rotation 29 % contre 60 % sans maintien
+  Test réservé : IC +0,032, t = 2,2, net de frais +0,23 % par 5 j, ratio d'information net 0,87
+  Règle de maintien (garder tant que dans les 50 % premières) : net de frais +0,25 % par 5 j, rotation 29 % contre 61 % sans maintien
   Essai de revues moins fréquentes (développement seul, aucune règle changée) : toutes les 5 séances -0,05 % net par 5 j (ratio -0,36) ; toutes les 10 séances -0,08 % net par 5 j (ratio -0,50) ; toutes les 20 séances -0,07 % net par 5 j (ratio -0,48)
   Liens événement × secteur validés : 1 significatifs sur 53 testés
   En clair : une famille de variables n'est gardée que si elle améliore réellement la prévision. Le ratio d'information rapporte le gain à sa régularité : au-dessus de 0,5, le résultat est plutôt régulier.
   Appréciation : modèle sobre (seuls les prix sont retenus), résultat régulier hors échantillon ; 1 liens actualité × secteur confirmés.
 
 F. Portefeuille fictif
-  Radar sur 5 séances : -4,32 %, moyenne de l'univers -3,32 %
-  Momentum sur 5 séances : -5,32 %, moyenne de l'univers -3,32 %
-  Depuis le 2026-11-30 : radar -3,33 % ; momentum -3,01 % ; moyenne de l'univers -2,22 % ; S&P 500 -3,77 % ; Stoxx 600 -0,05 %
-  Par profil (radar contre moyenne du profil, périodes gagnées) : prudent -2,96 % contre -2,95 %, 1 sur 1 ; équilibré -2,47 % contre -1,72 %, 1 sur 1 ; dynamique -4,57 % contre -2,03 %, 0 sur 1
-  Périodes de 5 séances gagnées contre la moyenne : radar 0 sur 1, momentum 1 sur 1 ; frais payés : radar 0,14 %, momentum 0,10 %
+  Radar sur 5 séances : -3,75 %, moyenne de l'univers -3,10 %
+  Momentum sur 5 séances : -4,31 %, moyenne de l'univers -3,10 %
+  Depuis le 2026-11-30 : radar -3,83 % ; momentum -3,75 % ; moyenne de l'univers -2,89 % ; S&P 500 -4,84 % ; Stoxx 600 -0,39 %
+  Par profil (radar contre moyenne du profil, périodes gagnées) : prudent -3,68 % contre -3,28 %, 1 sur 2 ; équilibré -3,40 % contre -2,45 %, 1 sur 2 ; dynamique -5,12 % contre -3,02 %, 0 sur 2
+  Périodes de 5 séances gagnées contre la moyenne : radar 0 sur 2, momentum 1 sur 2 ; frais payés : radar 0,19 %, momentum 0,11 %
   En clair : une période est « gagnée » quand la règle fait mieux que la moyenne entre deux revues. Une règle sans valeur en gagne environ une sur deux.
   Appréciation : historique encore trop court, aucune conclusion possible.
 
