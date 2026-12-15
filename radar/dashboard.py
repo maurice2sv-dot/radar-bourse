@@ -1,5 +1,6 @@
 """Tableau de bord HTML autonome (aucune dépendance ni script, thème clair/sombre, graphes en HTML et SVG).
 Ordre de lecture : climat du jour, valeurs à surveiller, ensemble du classement, contexte, preuves."""
+import re
 from html import escape as e
 
 CSS = """
@@ -58,6 +59,16 @@ details{margin-top:14px}summary{cursor:pointer;font-weight:600;padding:12px 16px
 details>div{padding-top:14px}
 .constat{margin:10px 0 0;font-size:14.5px}.how{font-size:13px;color:var(--ink2)}
 .avis{margin:6px 0 14px;padding:10px 14px;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:8px;font-size:14.5px}
+.how{margin:0 0 12px}details.how>summary{display:inline-block;font-weight:500;font-size:13px;color:var(--ink2);padding:4px 12px;border-radius:16px}
+details.how[open]>summary{margin-bottom:6px}details.how>p{margin:0;font-size:13px;color:var(--ink2);max-width:80ch}
+.pill{display:inline-block;margin-top:10px;padding:4px 12px;border-radius:14px;font-size:13px;font-weight:600;background:var(--calm);color:var(--ink)}
+.pill.warn{background:var(--tense)}.pill a{color:inherit}
+.ech{position:relative;height:10px;background:var(--track);border-radius:5px;margin:14px 0 4px}
+.ech i{position:absolute;top:-4px;width:18px;height:18px;margin-left:-9px;border-radius:50%;border:3px solid var(--surface)}
+.ech b{position:absolute;top:-4px;width:2px;height:18px;margin-left:-1px;background:var(--ink2)}
+.ech em{position:absolute;top:0;bottom:0;border-radius:5px;background:var(--calm)}
+.ends{display:flex;justify-content:space-between;font-size:12px;color:var(--ink2)}
+.prog{height:12px;background:var(--track);border-radius:6px;overflow:hidden}.prog i{display:block;height:100%;background:var(--teal)}
 footer{margin-top:34px;padding:18px 0 40px;border-top:1px solid var(--line);font-size:13px;color:var(--ink2)}
 @media (max-width:560px){.m{display:none}td{padding-right:5px}.big{font-size:25px}.bar{grid-template-columns:minmax(0,7.5em) 1fr 5.2em;gap:8px;font-size:13.5px}}
 """
@@ -160,6 +171,47 @@ def encart(x):
 
 # ---------------------------------------------------------------- sections
 
+ZONES = {"calme": "marché serein, les signaux sont les plus lisibles", "tension": "mouvements plus amples, signaux moins lisibles",
+         "stress": "fortes secousses, prudence sur les signaux de court terme", "krach": "marché en chute, le classement perd en fiabilité"}
+
+
+def anomalies(rep):
+    """Raisons pour lesquelles les données du jour sont incomplètes (liste vide : tout est complet)."""
+    res = []
+    if rep.get("stale_days", 0) > 4:
+        res.append(f'cours figés depuis {rep["stale_days"]} jours')
+    if rep.get("cours_perimes"):
+        res.append(f'{len(rep["cours_perimes"])} cours du jour manquants')
+    res += [x for x in rep.get("errors", []) if x]
+    return res
+
+
+def pastille(rep):
+    a = anomalies(rep)
+    if not a:
+        return '<div class="pill">✓ Données complètes</div>'
+    return f'<div class="pill warn">⚠ Données incomplètes : {len(a)} point{"s" if len(a) > 1 else ""} à lire avec réserve. <a href="#collecte">Détail</a></div>'
+
+
+def fonct(m):
+    """Bloc « Fonctionnement » replié par défaut."""
+    return f'<details class="how"><summary>Comment lire cette section</summary><p>{m.group(1)}</p></details>'
+
+
+def echelle_rang(r, n, veille):
+    """Échelle du 1er au dernier rang, point sur la place du jour et repère sur celle de la veille."""
+    pos = lambda x: (x - 1) / max(n - 1, 1) * 100
+    h = (f'<div class="ech" role="img" aria-label="Rang {r} sur {n}"><i style="left:{pos(r):.1f}%;background:var(--ink)"></i>'
+         + (f'<b style="left:{pos(veille):.1f}%" title="Hier : {rang(veille)}"></b>' if veille else "") + "</div>"
+         f'<div class="ends"><span>1re, mieux classée</span><span>{n}e</span></div>')
+    if veille and veille != r:
+        d = veille - r
+        h += f'<div class="small">Hier {rang(veille)} : <b class="{"up" if d > 0 else "down"}">{"▲ gagne" if d > 0 else "▼ perd"} {abs(d)} place{"s" if abs(d) > 1 else ""}</b> (repère vertical).</div>'
+    elif veille:
+        h += f'<div class="small">Hier {rang(veille)} : stable.</div>'
+    return h
+
+
 def entete(rep):
     rg = rep.get("regime") or {}
     h = [f'<header><div class="wrap"><h1>Radar bourse, cours au {jour(rep["as_of"])}</h1>']
@@ -173,9 +225,11 @@ def entete(rep):
                      + "".join(f'<i style="width:{w * 2}%;background:var(--{c})"></i>' for _, c, w in zones)
                      + f'<span class="needle" style="left:{max(0, min(vix, 50)) * 2:.1f}%"></span></div><div class="zones">'
                      + "".join(f'<span style="width:{w * 2}%">{n}</span>' for n, _, w in zones)
-                     + f'</div><p>VIX {num(vix)} : bornes à 20, 30 et 40.</p></div>')
+                     + f'</div><p>VIX {num(vix)} : bornes à 20, 30 et 40.'
+                     + (f' Zone « {e(rg["niveau"])} » : {ZONES[rg["niveau"]]}.' if rg.get("niveau") in ZONES else "") + '</p></div>')
     else:
         h.append('<div class="big">Situation du jour</div>')
+    h.append(pastille(rep))
     if rep.get("alertes_marche"):
         h.append('<ul class="alerts">' + "".join(f"<li>{e(a[:1].upper() + a[1:])}</li>" for a in rep["alertes_marche"]) + "</ul>")
     h.append("</div></header>")
@@ -199,6 +253,7 @@ def valeurs(rep):
             f'<article class="panel val"><div class="top"><div><h3>{i}. {e(w["name"])}</h3><div class="small">{e(w["ticker"])}, {e(w["sector"])}</div></div>'
             + (f'<div class="rank"><b>{rang(r)}</b><div class="small">sur {n}</div></div>' if r else "") + "</div>"
             f'<div class="signal {sens(p - .5)}">{"▲ Favorable" if p >= .5 else "▼ Défavorable"} : {pc(p)} à {main} jours</div>'
+            + (echelle_rang(r, n, (rep.get("rangs_veille") or {}).get(w["ticker"])) if r else "")
             + spark(w.get("spark") or [])
             + '<div class="facts">' + "".join(f"<div><b>{v}</b><span>{t}</span></div>" for v, t in faits) + "</div>"
             f'<div class="small">Thème d\'actualité dominant : {e(w["driver"])}' + (". Résultats sous 5 jours." if w.get("earn") else "") + "</div></article>")
@@ -385,12 +440,33 @@ def portefeuille(rep):
         if a is not None and b is not None:
             prof += f'<tr><td>{p}</td><td class="n">{pc(a, 2, True)}</td><td class="n">{pc(b, 2, True)}</td><td class="n {sens(a - b)}">{num((a - b) * 100, 2, True)} pt</td></tr>'
     r = pf["strats"].get("radar") or {}
+    ra, mo = r.get("perf"), pf["refs"].get("moyenne")
+    lecture = (f'<p class="small">Lecture : à {pc(ra, 1, True)}, le radar est {"devant" if ra >= mo else "derrière"} la moyenne des valeurs ({pc(mo, 1, True)}) '
+               f'de {num(abs(ra - mo) * 100, 2)} pt. Une courbe au-dessus de 0 % a gagné depuis le début ; tant que l\'écart est faible, il peut venir du hasard.</p>'
+               if ra is not None and mo is not None else "")
     return ('<section id="portefeuille"><h2>Portefeuille fictif</h2><p class="how"><b>Fonctionnement :</b> aucun argent réel. ' + e(pf["regle"][:1].upper() + pf["regle"][1:]) + '. '
             f'{pf["seances"]} séances depuis le {jour(pf["debut"])}, prochaine revue dans {pf["prochaine_revue"]} séances.</p>'
-            f'<div class="cols"><div class="panel">{g}<ul class="legend">{legende}</ul></div><div class="panel"><h3>Par profil de risque</h3><div class="scroll"><table><thead><tr><th>Profil</th>'
+            f'<div class="cols"><div class="panel">{g}<ul class="legend">{legende}</ul>{lecture}</div><div class="panel"><h3>Par profil de risque</h3><div class="scroll"><table><thead><tr><th>Profil</th>'
             '<th class="n">Radar</th><th class="n">Moyenne</th><th class="n">Écart</th></tr></thead><tbody>' + prof + '</tbody></table></div>'
             f'<p class="small">Radar : {r.get("n_lignes", 0)} lignes, pire baisse {pc(r.get("pire_baisse"), 2)}, frais payés {pc(r.get("frais"), 2)}. '
             f'Principales lignes : {e(", ".join(r.get("lignes", [])))}.</p></div></div></section>')
+
+
+def regle_ic(fr, rs, requis):
+    """Règle de lecture de l'IC (0 = hasard, 0,02 à 0,05 = niveau courant) et progression de la période fraîche."""
+    lo, hi = -0.05, 0.10
+    pos = lambda v: max(0.0, min(100.0, (v - lo) / (hi - lo) * 100))
+    pts = [(fr.get("ic"), "teal", "période fraîche"), (rs.get("ic"), "alt", "test historique")]
+    marques = "".join(f'<i style="left:{pos(v):.1f}%;background:var(--{c})" title="{t} : {num(v, 3, True)}"></i>' for v, c, t in pts if v is not None)
+    leg = "".join(f'<li><i style="background:var(--{c})"></i>{t} <b>{num(v, 3, True)}</b></li>' for v, c, t in pts if v is not None)
+    d = fr.get("dates", 0)
+    return ('<div class="panel" style="margin-bottom:14px"><h3>Où se situe le modèle</h3>'
+            f'<div class="ech" role="img" aria-label="IC sur une règle de -0,05 à 0,10"><em style="left:{pos(0.02):.1f}%;width:{pos(0.05) - pos(0.02):.1f}%"></em>'
+            f'<b style="left:{pos(0):.1f}%"></b>{marques}</div>'
+            f'<div class="ends"><span>{num(lo, 2)} (à contresens)</span><span>0 = hasard</span><span>bande verte : niveau courant des professionnels</span><span>{num(hi, 2)}</span></div>'
+            f'<ul class="legend">{leg}</ul>'
+            f'<p class="small" style="margin-top:12px">Période fraîche : {d} date{"s" if d > 1 else ""} sur {requis} nécessaires avant de conclure.</p>'
+            f'<div class="prog" role="img" aria-label="{d} sur {requis}"><i style="width:{min(100, d / requis * 100):.0f}%"></i></div></div>')
 
 
 def fiabilite(rep):
@@ -421,6 +497,7 @@ def fiabilite(rep):
              *[(pc(j["hit"], 0), f'Prévisions justes en direct à {j["horizon"]} jour{"s" if j["horizon"] > 1 else ""} ({j["n"]} cas). Toujours la même réponse : {pc(j["naif"], 0)}')
                for j in rep.get("journal", []) if j["kind"] == "live" and j.get("naif") is not None],
              (num(rep.get("shrink"), 2), f"Coefficient de confiance (0,1 à 1){attente}")]
+    h.append(regle_ic(fr, rs, requis))
     h.append('<div class="cols">' + "".join(f'<div class="panel"><div class="big">{v}</div><div class="small">{e(t)}</div></div>' for v, t in faits) + "</div>")
     rg = evl.get("regimes") or {}
     groupes = [("Selon le climat de marché", rg.get("regimes") or {}), ("Pendant les épisodes de stress", rg.get("episodes") or {})]
@@ -501,9 +578,9 @@ def render(rep, path, brief=()):
     for bloc, repere in REPERES.items():
         if bloc in avis:
             corps = corps.replace(repere, repere + encart(avis[bloc]), 1)
-    out.append(corps)
+    out.append(re.sub(r'<p class="how"><b>Fonctionnement :</b> (.*?)</p>', fonct, corps))
     if "7" in avis:
-        out.append("<h2>État de la collecte</h2>" + encart(avis["7"]))
+        out.append('<section id="collecte"><h2>État de la collecte</h2>' + encart(avis["7"]) + "</section>")
     out.append(f'<footer>Veille informative, pas un conseil en investissement. Les probabilités sont volontairement rapprochées de 50 % tant que le journal n\'a pas prouvé leur fiabilité. '
                f'{len(rep["all_p5"])} valeurs suivies, {rep.get("n_articles", 0)} signaux analysés, généré le {e(rep.get("generated_utc", ""))} UTC.</footer></main></body></html>')
     open(path, "w", encoding="utf-8").write("".join(out))
