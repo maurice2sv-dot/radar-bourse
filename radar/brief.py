@@ -564,6 +564,8 @@ def generate(rep, out_dir):
     evl = rep["eval"]
     tag = " (DÉMO, données synthétiques)" if demo else ""
     hist = _save_hist(out, _load_hist(out), rep)
+    _, veille = _prev(hist, rep["as_of"])
+    rep["rangs_veille"] = _ranks(veille["p5"]) if veille and veille.get("p5") else {}
 
     daily = [f"Radar bourse, cours au {rep['as_of']}, généré le {rep.get('generated_utc', '')} UTC{tag}", ""]
     for bloc in (_bloc_valeurs(rep, main, hist), _bloc_profils(rep), _bloc_techno(rep), _bloc_alerte(rep),
