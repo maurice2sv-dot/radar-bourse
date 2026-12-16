@@ -67,6 +67,9 @@ details.how[open]>summary{margin-bottom:6px}details.how>p{margin:0;font-size:13p
 .ech i{position:absolute;top:-4px;width:18px;height:18px;margin-left:-9px;border-radius:50%;border:3px solid var(--surface)}
 .ech b{position:absolute;top:-4px;width:2px;height:18px;margin-left:-1px;background:var(--ink2)}
 .ech em{position:absolute;top:0;bottom:0;border-radius:5px;background:var(--calm)}
+.zones{display:flex;gap:2px;font-size:11.5px;color:var(--ink2);text-align:center}
+.zones span{border-top:3px solid var(--track);padding-top:3px}
+.zones span:nth-child(3){border-color:var(--calm)}
 .ends{display:flex;justify-content:space-between;font-size:12px;color:var(--ink2)}
 .prog{height:12px;background:var(--track);border-radius:6px;overflow:hidden}.prog i{display:block;height:100%;background:var(--teal)}
 footer{margin-top:34px;padding:18px 0 40px;border-top:1px solid var(--line);font-size:13px;color:var(--ink2)}
@@ -452,21 +455,35 @@ def portefeuille(rep):
             f'Principales lignes : {e(", ".join(r.get("lignes", [])))}.</p></div></div></section>')
 
 
+def niveau_ic(v):
+    """Traduit un IC en mots."""
+    if v is None:
+        return "en cours"
+    if v <= 0:
+        return "pas mieux que le hasard"
+    if v < 0.02:
+        return "très faible"
+    return "correct" if v <= 0.05 else "élevé"
+
+
 def regle_ic(fr, rs, requis):
-    """Règle de lecture de l'IC (0 = hasard, 0,02 à 0,05 = niveau courant) et progression de la période fraîche."""
-    lo, hi = -0.05, 0.10
+    """Verdict en mots, règle à quatre zones nommées et progression de la période fraîche."""
+    lo, hi = -0.02, 0.08
     pos = lambda v: max(0.0, min(100.0, (v - lo) / (hi - lo) * 100))
-    pts = [(fr.get("ic"), "teal", "période fraîche"), (rs.get("ic"), "alt", "test historique")]
-    marques = "".join(f'<i style="left:{pos(v):.1f}%;background:var(--{c})" title="{t} : {num(v, 3, True)}"></i>' for v, c, t in pts if v is not None)
-    leg = "".join(f'<li><i style="background:var(--{c})"></i>{t} <b>{num(v, 3, True)}</b></li>' for v, c, t in pts if v is not None)
     d = fr.get("dates", 0)
-    return ('<div class="panel" style="margin-bottom:14px"><h3>Où se situe le modèle</h3>'
-            f'<div class="ech" role="img" aria-label="IC sur une règle de -0,05 à 0,10"><em style="left:{pos(0.02):.1f}%;width:{pos(0.05) - pos(0.02):.1f}%"></em>'
-            f'<b style="left:{pos(0):.1f}%"></b>{marques}</div>'
-            f'<div class="ends"><span>{num(lo, 2)} (à contresens)</span><span>0 = hasard</span><span>bande verte : niveau courant des professionnels</span><span>{num(hi, 2)}</span></div>'
-            f'<ul class="legend">{leg}</ul>'
-            f'<p class="small" style="margin-top:12px">Période fraîche : {d} date{"s" if d > 1 else ""} sur {requis} nécessaires avant de conclure.</p>'
-            f'<div class="prog" role="img" aria-label="{d} sur {requis}"><i style="width:{min(100, d / requis * 100):.0f}%"></i></div></div>')
+    pts = [(rs.get("ic"), "Sur le passé (test historique)", ""),
+           (fr.get("ic"), "Depuis le " + jour(fr.get("debut", "")) + " (en conditions réelles)", ", provisoire" if d < requis else "")]
+    zones = [("Nul", 20), ("Très faible", 20), ("Correct", 30), ("Élevé", 30)]
+    bandes = "".join(f'<span style="width:{w}%">{t}</span>' for t, w in zones)
+    lignes = "".join(
+        f'<p style="margin:16px 0 4px">{t} : <b>{niveau_ic(v)}</b>{note} <span class="small">(IC {num(v, 3, True)})</span></p>'
+        f'<div class="ech" role="img" aria-label="{t} : {niveau_ic(v)}"><i style="left:{pos(v):.1f}%;background:var(--teal)"></i></div>'
+        f'<div class="zones">{bandes}</div>' for v, t, note in pts if v is not None)
+    reserve = f" Trop tôt pour conclure : {d} date{'s' if d > 1 else ''} sur {requis}." if d < requis else ""
+    return ('<div class="panel" style="margin-bottom:14px"><h3>Le classement est-il juste ?</h3>'
+            f'<p class="small">L\'IC note la justesse du classement : 0 = hasard. En finance, 0,02 à 0,05 est déjà un bon niveau.{reserve}</p>'
+            f'{lignes}'
+            f'<div class="prog" role="img" aria-label="{d} sur {requis}" style="margin-top:14px"><i style="width:{min(100, d / requis * 100):.0f}%"></i></div></div>')
 
 
 def fiabilite(rep):
