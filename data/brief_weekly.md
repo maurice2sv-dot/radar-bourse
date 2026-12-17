@@ -1,4 +1,4 @@
-BILAN DE LA SEMAINE au 2026-12-15
+BILAN DE LA SEMAINE au 2026-12-16
 
 A. Secteurs
   Porteurs : Défense (militaire), Télécoms (sécuritaire), Aéronautique (militaire)
@@ -7,19 +7,19 @@ A. Secteurs
   Appréciation : écart marqué entre Défense (en tête) et Luxe (en queue), le thème « militaire » structure la semaine.
 
 B. Mouvements du classement sur la semaine
-  Comparaison avec le 2026-12-08. Plus fortes progressions : Targa Resources (506e → 30e), CrowdStrike (581e → 167e), UnitedHealth (490e → 81e)
-  Plus forts reculs : Micron Technology (4e → 589e), Marvell Technology (5e → 575e), Flex Ltd. (28e → 588e)
-  Appréciation : 5 % des valeurs ont bougé de 10 places ou moins ; classement très mouvant, les signaux de court terme sont à prendre avec recul.
+  Comparaison avec le 2026-12-09. Plus fortes progressions : Coinbase (573e → 2e), Clorox (550e → 71e), Lululemon Athletica (576e → 114e)
+  Plus forts reculs : Bloom Energy (5e → 574e), Ciena (71e → 585e), GE Vernova (45e → 559e)
+  Appréciation : 6 % des valeurs ont bougé de 10 places ou moins ; classement très mouvant, les signaux de court terme sont à prendre avec recul.
 
 C. Journal des prédictions
-  Taux de réussite : 1 j (en direct) 51 % sur 10886 contre 51 % en répondant toujours pareil; 1 j (rejeu) 44 % sur 374 contre 54 % en répondant toujours pareil; 5 j (en direct) 51 % sur 8519 contre 51 % en répondant toujours pareil; 5 j (rejeu) 45 % sur 374 contre 55 % en répondant toujours pareil; 20 j (en direct) 50 % sur 158 contre 51 % en répondant toujours pareil; 20 j (rejeu) 50 % sur 374 contre 51 % en répondant toujours pareil
+  Taux de réussite : 1 j (en direct) 51 % sur 10886 contre 51 % en répondant toujours pareil; 1 j (rejeu) 44 % sur 374 contre 54 % en répondant toujours pareil; 5 j (en direct) 51 % sur 8519 contre 51 % en répondant toujours pareil; 5 j (rejeu) 45 % sur 374 contre 55 % en répondant toujours pareil; 20 j (en direct) 49 % sur 296 contre 51 % en répondant toujours pareil; 20 j (rejeu) 50 % sur 374 contre 51 % en répondant toujours pareil
   En clair : part des prévisions dont le sens s'est révélé juste. « En direct » = prévisions faites avant les faits ; « rejeu » = prévisions recalculées sur le passé récent pour enrichir l'échantillon.
   Appréciation : meilleur résultat à 1 j (51 %) ; aucun horizon ne fait nettement mieux que la réponse unique.
 
 D. Marchés sur 20 séances
-  VIX 25,40 (-0,2 %), Taux US 10 ans 4,84 (-0,28 pt), Pétrole WTI 76,08 (-11,5 %), Dollar 105,72 (+2,2 %), Or 3738,10 (-3,3 %), EUR/USD 1,07 (-2,3 %), CAC 40 8124,02 (-1,1 %), DAX 25141,77 (-3,5 %), Euro Stoxx 50 6008,30 (-3,3 %), FTSE 100 10604,90 (-0,8 %), SMI 14753,22 (-1,5 %), Nikkei 225 58198,21 (-2,5 %), Hang Seng 22126,36 (-5,9 %), Shanghai 3627,56 (+1,2 %)
+  VIX 23,77 (-3,2 %), Taux US 10 ans 4,89 (-0,21 pt), Pétrole WTI 78,75 (-5,4 %), Dollar 106,59 (+2,6 %), Or 3680,80 (-1,6 %), EUR/USD 1,08 (-2,1 %), CAC 40 8124,02 (-1,1 %), DAX 25141,77 (-3,5 %), Euro Stoxx 50 6008,30 (-3,3 %), FTSE 100 10604,90 (-0,8 %), SMI 14753,22 (-1,5 %), Nikkei 225 58198,21 (-2,5 %), Hang Seng 22126,36 (-5,9 %), Shanghai 3627,56 (+1,2 %)
   En clair : VIX = nervosité ; taux 10 ans = coût de l'argent à long terme ; pétrole, or, dollar = thermomètres de l'économie mondiale ; Nikkei, Hang Seng, Shanghai = santé des bourses asiatiques.
-  Appréciation : contexte tendu, les mouvements de plus de 10 % sur 20 séances signalent les marchés à surveiller. Sur la semaine, le VIX monte (+3,6 pt).
+  Appréciation : contexte tendu, les mouvements de plus de 10 % sur 20 séances signalent les marchés à surveiller. Sur la semaine, le VIX monte (+3,0 pt).
 
 E. Fiabilité et construction du modèle
   Variables testées (IC en développement) : prix +0,009, actualités +0,010 (écartée), calendrier +0,012 (écartée), marchés +0,009 (écartée), fondamentaux +0,009 (écartée)
