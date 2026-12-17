@@ -7,17 +7,17 @@ A. Secteurs
   Appréciation : écart marqué entre Défense (en tête) et Luxe (en queue), le thème « militaire » structure la semaine.
 
 B. Mouvements du classement sur la semaine
-  Comparaison avec le 2026-12-09. Plus fortes progressions : Coinbase (573e → 2e), Clorox (550e → 71e), Lululemon Athletica (576e → 114e)
-  Plus forts reculs : Bloom Energy (5e → 574e), Ciena (71e → 585e), GE Vernova (45e → 559e)
-  Appréciation : 6 % des valeurs ont bougé de 10 places ou moins ; classement très mouvant, les signaux de court terme sont à prendre avec recul.
+  Comparaison avec le 2026-12-09. Plus fortes progressions : Coinbase (573e → 9e), Lululemon Athletica (576e → 113e), Clorox (550e → 87e)
+  Plus forts reculs : Bloom Energy (5e → 572e), Ciena (71e → 583e), GE Vernova (45e → 547e)
+  Appréciation : 8 % des valeurs ont bougé de 10 places ou moins ; classement très mouvant, les signaux de court terme sont à prendre avec recul.
 
 C. Journal des prédictions
-  Taux de réussite : 1 j (en direct) 51 % sur 10886 contre 51 % en répondant toujours pareil; 1 j (rejeu) 44 % sur 374 contre 54 % en répondant toujours pareil; 5 j (en direct) 51 % sur 8519 contre 51 % en répondant toujours pareil; 5 j (rejeu) 45 % sur 374 contre 55 % en répondant toujours pareil; 20 j (en direct) 49 % sur 296 contre 51 % en répondant toujours pareil; 20 j (rejeu) 50 % sur 374 contre 51 % en répondant toujours pareil
+  Taux de réussite : 1 j (en direct) 51 % sur 11476 contre 51 % en répondant toujours pareil; 1 j (rejeu) 44 % sur 374 contre 54 % en répondant toujours pareil; 5 j (en direct) 51 % sur 9109 contre 51 % en répondant toujours pareil; 5 j (rejeu) 45 % sur 374 contre 55 % en répondant toujours pareil; 20 j (en direct) 49 % sur 296 contre 51 % en répondant toujours pareil; 20 j (rejeu) 50 % sur 374 contre 51 % en répondant toujours pareil
   En clair : part des prévisions dont le sens s'est révélé juste. « En direct » = prévisions faites avant les faits ; « rejeu » = prévisions recalculées sur le passé récent pour enrichir l'échantillon.
   Appréciation : meilleur résultat à 1 j (51 %) ; aucun horizon ne fait nettement mieux que la réponse unique.
 
 D. Marchés sur 20 séances
-  VIX 23,77 (-3,2 %), Taux US 10 ans 4,89 (-0,21 pt), Pétrole WTI 78,75 (-5,4 %), Dollar 106,59 (+2,6 %), Or 3680,80 (-1,6 %), EUR/USD 1,08 (-2,1 %), CAC 40 8124,02 (-1,1 %), DAX 25141,77 (-3,5 %), Euro Stoxx 50 6008,30 (-3,3 %), FTSE 100 10604,90 (-0,8 %), SMI 14753,22 (-1,5 %), Nikkei 225 58198,21 (-2,5 %), Hang Seng 22126,36 (-5,9 %), Shanghai 3627,56 (+1,2 %)
+  VIX 23,77 (-3,2 %), Taux US 10 ans 4,89 (-0,21 pt), Pétrole WTI 78,34 (-5,9 %), Dollar 106,62 (+2,7 %), Or 3638,80 (-2,8 %), EUR/USD 1,08 (-2,1 %), CAC 40 8012,95 (-1,6 %), DAX 24823,37 (-3,5 %), Euro Stoxx 50 5948,72 (-3,3 %), FTSE 100 10496,60 (-0,5 %), SMI 14643,61 (-1,6 %), Nikkei 225 58033,11 (-1,4 %), Hang Seng 21956,81 (-5,7 %), Shanghai 3622,14 (+1,0 %)
   En clair : VIX = nervosité ; taux 10 ans = coût de l'argent à long terme ; pétrole, or, dollar = thermomètres de l'économie mondiale ; Nikkei, Hang Seng, Shanghai = santé des bourses asiatiques.
   Appréciation : contexte tendu, les mouvements de plus de 10 % sur 20 séances signalent les marchés à surveiller. Sur la semaine, le VIX monte (+3,0 pt).
 
@@ -31,10 +31,10 @@ E. Fiabilité et construction du modèle
   Appréciation : modèle sobre (seuls les prix sont retenus), résultat régulier hors échantillon ; 1 liens actualité × secteur confirmés.
 
 F. Portefeuille fictif
-  Radar sur 5 séances : -4,89 %, moyenne de l'univers -4,33 %
-  Momentum sur 5 séances : -5,35 %, moyenne de l'univers -4,33 %
-  Depuis le 2026-11-30 : radar -4,98 % ; momentum -4,59 % ; moyenne de l'univers -4,11 % ; S&P 500 -6,05 % ; Stoxx 600 -1,50 %
-  Par profil (radar contre moyenne du profil, périodes gagnées) : prudent -5,18 % contre -4,56 %, 1 sur 2 ; équilibré -5,05 % contre -4,03 %, 1 sur 2 ; dynamique -6,02 % contre -3,81 %, 0 sur 2
+  Radar sur 5 séances : -3,92 %, moyenne de l'univers -4,14 %
+  Momentum sur 5 séances : -3,78 %, moyenne de l'univers -4,14 %
+  Depuis le 2026-11-30 : radar -3,50 % ; momentum -2,53 % ; moyenne de l'univers -3,57 % ; S&P 500 -5,02 % ; Stoxx 600 -2,27 %
+  Par profil (radar contre moyenne du profil, périodes gagnées) : prudent -4,92 % contre -4,69 %, 1 sur 2 ; équilibré -4,49 % contre -4,03 %, 1 sur 2 ; dynamique -2,79 % contre -2,05 %, 0 sur 2
   Périodes de 5 séances gagnées contre la moyenne : radar 0 sur 2, momentum 1 sur 2 ; frais payés : radar 0,19 %, momentum 0,11 %
   En clair : une période est « gagnée » quand la règle fait mieux que la moyenne entre deux revues. Une règle sans valeur en gagne environ une sur deux.
   Appréciation : historique encore trop court, aucune conclusion possible.
