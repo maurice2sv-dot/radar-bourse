@@ -1,16 +1,14 @@
 {
- "genere_utc": "2026-12-17 23:01",
+ "genere_utc": "2026-12-18 10:01",
  "mode": "live",
  "cours_au": "2026-12-17",
- "jours_de_retard": 0,
+ "jours_de_retard": 1,
  "anomalies": [
-  "cours manquants (4 valeurs sur 592, séances du 11/12, 14/12, 15/12, 16/12, 17/12) : AES, NDA-FI.HE, NOKIA.HE, TECH",
-  "contrôle croisé des cours indisponible (Stooq : réponse sans cours : <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name= ; Nasdaq : ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=44)",
+  "cours manquants (2 valeurs sur 592, séances du 11/12, 14/12, 15/12, 16/12, 17/12) : AES, TECH",
+  "contrôle croisé des cours indisponible (Stooq : ConnectTimeout HTTPSConnectionPool(host='stooq.com', port=443): M ; Nasdaq : ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=44)",
   "valeurs actives écartées faute d'historique (6) : ROG.SW, SNDK, VYLR, WBD, KVUE, PSKY"
  ],
  "journal": {
-  "univers": "S&P 500 rafraîchi (503 membres, 0 changements)",
-  "historique": "composition historique fja05680/sp500 jusqu'au 2026-08-18 (745 valeurs)",
   "changements_de_symbole": 27,
   "valeurs": {
    "actives": 598,
@@ -20,28 +18,30 @@
   "cours": [
    "yfinance (700)"
   ],
-  "controle_croise": "contrôle croisé des cours indisponible (Stooq : réponse sans cours : <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name= ; Nasdaq : ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=44)",
+  "controle_croise": "contrôle croisé des cours indisponible (Stooq : ConnectTimeout HTTPSConnectionPool(host='stooq.com', port=443): M ; Nasdaq : ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=44)",
   "resultats": {
    "rafraichies": 0
   },
   "marches": 16,
   "fondamentaux": {
-   "rafraichies": 80,
+   "rafraichies": 0,
    "sans_cik": 9
   },
   "flux_ok": 5,
   "gdelt_series": 3,
   "gdelt_evenements": {
-   "jours_acquis": 0,
-   "sources": {},
+   "jours_acquis": 1,
+   "sources": {
+    "v1": 1
+   },
    "historique": {
-    "jours": 1107,
+    "jours": 1108,
     "du": "2023-11-18",
-    "au": "2026-12-16"
+    "au": "2026-12-17"
    }
   },
-  "gdelt_signaux": 8530,
-  "nouveaux_articles": 83,
+  "gdelt_signaux": 8535,
+  "nouveaux_articles": 64,
   "univers_du_jour": 592,
   "couverture_indice": {
    "2016": 0.767,
@@ -57,7 +57,7 @@
    "2026": 0.985
   },
   "rejeu": 0,
-  "resolues": 1741,
-  "signalees_resolues": 3
+  "resolues": 4,
+  "signalees_resolues": 0
  }
 }
