@@ -1,10 +1,10 @@
 {
- "genere_utc": "2026-12-22 09:19",
+ "genere_utc": "2026-12-22 22:20",
  "mode": "live",
- "cours_au": "2026-12-21",
- "jours_de_retard": 1,
+ "cours_au": "2026-12-22",
+ "jours_de_retard": 0,
  "anomalies": [
-  "cours manquants (2 valeurs sur 592, séances du 15/12, 16/12, 17/12, 18/12, 21/12) : AES, TECH",
+  "cours manquants (4 valeurs sur 592, séances du 16/12, 17/12, 18/12, 21/12, 22/12) : AES, NDA-FI.HE, NOKIA.HE, TECH",
   "contrôle croisé des cours indisponible (Stooq : réponse sans cours : <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name= ; Nasdaq : ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=44)",
   "valeurs actives écartées faute d'historique (6) : ROG.SW, SNDK, VYLR, WBD, KVUE, PSKY"
  ],
@@ -25,7 +25,7 @@
   },
   "marches": 16,
   "fondamentaux": {
-   "rafraichies": 0,
+   "rafraichies": 80,
    "sans_cik": 9
   },
   "flux_ok": 5,
@@ -40,7 +40,7 @@
    }
   },
   "gdelt_signaux": 8555,
-  "nouveaux_articles": 35,
+  "nouveaux_articles": 110,
   "univers_du_jour": 592,
   "couverture_indice": {
    "2016": 0.767,
@@ -56,7 +56,7 @@
    "2026": 0.985
   },
   "rejeu": 0,
-  "resolues": 1749,
+  "resolues": 1745,
   "signalees_resolues": 3
  }
 }
