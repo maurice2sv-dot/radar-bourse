@@ -23,8 +23,8 @@ D. Marchés sur 20 séances
 
 E. Fiabilité et construction du modèle
   Variables testées (IC en développement) : prix +0,009, actualités +0,010 (écartée), calendrier +0,012 (écartée), marchés +0,009 (écartée), fondamentaux +0,009 (écartée)
-  Test réservé : IC +0,032, t = 2,2, net de frais +0,23 % par 5 j, ratio d'information net 0,87
-  Règle de maintien (garder tant que dans les 50 % premières) : net de frais +0,25 % par 5 j, rotation 29 % contre 61 % sans maintien
+  Test réservé : IC +0,029, t = 2,1, net de frais +0,32 % par 5 j, ratio d'information net 1,13
+  Règle de maintien (garder tant que dans les 50 % premières) : net de frais +0,26 % par 5 j, rotation 28 % contre 60 % sans maintien
   Essai de revues moins fréquentes (développement seul, aucune règle changée) : toutes les 5 séances -0,05 % net par 5 j (ratio -0,36) ; toutes les 10 séances -0,08 % net par 5 j (ratio -0,50) ; toutes les 20 séances -0,07 % net par 5 j (ratio -0,48)
   Liens événement × secteur validés : 1 significatifs sur 53 testés
   En clair : une famille de variables n'est gardée que si elle améliore réellement la prévision. Le ratio d'information rapporte le gain à sa régularité : au-dessus de 0,5, le résultat est plutôt régulier.

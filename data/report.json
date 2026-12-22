@@ -455,7 +455,7 @@
   "vix": 17.389999389648438,
   "spy5": 0.03469715319234323,
   "spy_dd": -0.06331555206934147,
-  "spy24": 0.23566721142554492
+  "spy24": 0.23566708330590003
  },
  "agenda": [
   {
@@ -464,11 +464,11 @@
   },
   {
    "date": "23/12",
-   "label": "résultats General Mills"
+   "label": "résultats Micron Technology"
   },
   {
    "date": "23/12",
-   "label": "résultats Micron Technology"
+   "label": "résultats General Mills"
   }
  ],
  "calib_days": 0,
@@ -477,120 +477,120 @@
   {
    "sector": "Défense",
    "ret20": 0.14015624342569605,
-   "news": 126.0063391991049,
-   "score": 4.648769363954491,
+   "news": 145.9283938132391,
+   "score": 4.658086451845565,
    "label": "haussière",
    "driver": "militaire"
   },
   {
    "sector": "Technologie",
    "ret20": 0.16950627380510408,
-   "news": -1.8733131632017161,
-   "score": 1.7725025685316245,
+   "news": -1.8550016281185895,
+   "score": 1.779692575815811,
    "label": "haussière",
    "driver": "militaire"
   },
   {
    "sector": "Télécoms",
    "ret20": 0.1358397006904561,
-   "news": 1.4833040159360977,
-   "score": 1.3438491777470178,
+   "news": 2.0596302695828457,
+   "score": 1.3518962228175413,
    "label": "haussière",
    "driver": "sécuritaire"
   },
   {
    "sector": "Aéronautique",
    "ret20": 0.06794702469608968,
-   "news": 26.46873758593184,
-   "score": 0.9532159107320806,
+   "news": 30.142385162709974,
+   "score": 0.9438529050684532,
    "label": "haussière",
    "driver": "militaire"
   },
   {
    "sector": "Énergie",
    "ret20": 0.003253409366558322,
-   "news": 40.93877992354372,
-   "score": 0.33811102067366283,
+   "news": 46.82344916509969,
+   "score": 0.32806178224248084,
    "label": "neutre",
    "driver": "militaire"
   },
   {
    "sector": "Industrie",
    "ret20": 0.04088219869478338,
-   "news": 1.9274211950739102,
-   "score": -0.0998704075030512,
+   "news": 2.1450955006176144,
+   "score": -0.10144983137914312,
    "label": "neutre",
    "driver": "militaire"
   },
   {
    "sector": "Matériaux",
    "ret20": 0.005454403402358086,
-   "news": 14.708230994496338,
-   "score": -0.3103979876763714,
+   "news": 16.723462447974264,
+   "score": -0.31608213428516985,
    "label": "neutre",
    "driver": "militaire"
   },
   {
    "sector": "Immobilier",
    "ret20": 0.03220544972938929,
-   "news": -4.003388604348515,
-   "score": -0.38710257729564773,
+   "news": -4.799938113405701,
+   "score": -0.3908328997478926,
    "label": "neutre",
    "driver": "sécuritaire"
   },
   {
    "sector": "Santé",
    "ret20": 0.03032045053457876,
-   "news": -4.140888604348516,
-   "score": -0.41956741438621803,
+   "news": -4.720771446739033,
+   "score": -0.41793855174372724,
    "label": "neutre",
    "driver": "sécuritaire"
   },
   {
    "sector": "Automobile",
    "ret20": 0.03393116958176577,
-   "news": -6.345055271015182,
-   "score": -0.4215603647636124,
+   "news": -7.383271446739033,
+   "score": -0.4225640744303207,
    "label": "neutre",
    "driver": "sécuritaire"
   },
   {
    "sector": "Services publics",
    "ret20": 0.012903742319291955,
-   "news": -0.33174789129980087,
-   "score": -0.587413712028955,
+   "news": -0.7845064963942497,
+   "score": -0.5962104752074382,
    "label": "baissière",
    "driver": "météo"
   },
   {
    "sector": "Consommation",
    "ret20": 0.012856079993469802,
-   "news": -18.04431349704453,
-   "score": -1.0488370229089288,
+   "news": -20.485776599601863,
+   "score": -1.0406289346179243,
    "label": "baissière",
    "driver": "militaire"
   },
   {
    "sector": "Finance",
    "ret20": -0.010754785395154875,
-   "news": -12.559198403770944,
-   "score": -1.2680207945905035,
+   "news": -14.86997172742902,
+   "score": -1.276004835258648,
    "label": "baissière",
    "driver": "militaire"
   },
   {
    "sector": "Grande consommation",
    "ret20": -0.0160931600749683,
-   "news": -14.438365070437609,
-   "score": -1.3987099945681845,
+   "news": -16.36580506076235,
+   "score": -1.3915054105181124,
    "label": "baissière",
    "driver": "militaire"
   },
   {
    "sector": "Luxe",
    "ret20": -0.07368421305343106,
-   "news": -46.490121328789655,
-   "score": -3.114967765917406,
+   "news": -53.40963136627475,
+   "score": -3.108372790601477,
    "label": "baissière",
    "driver": "militaire"
   }
@@ -598,8 +598,8 @@
  "techs": [
   {
    "tech": "cyber",
-   "z": 6.51656586552709,
-   "m7": 28,
+   "z": 7.91998995716968,
+   "m7": 33,
    "related": [
     "CSCO",
     "HO.PA",
@@ -639,8 +639,8 @@
   },
   {
    "tech": "nucleaire",
-   "z": 3.719401496945266,
-   "m7": 16,
+   "z": 4.014202143995089,
+   "m7": 17,
    "related": [
     "RR.L"
    ],
@@ -648,8 +648,8 @@
   },
   {
    "tech": "ia",
-   "z": 3.125507069078141,
-   "m7": 69,
+   "z": 3.7414829148088686,
+   "m7": 78,
    "related": [
     "AAPL",
     "ADBE",
@@ -670,8 +670,8 @@
   },
   {
    "tech": "semi-conducteurs",
-   "z": 2.602435634525501,
-   "m7": 29,
+   "z": 3.6673709325410506,
+   "m7": 37,
    "related": [
     "AAPL",
     "AMD",
@@ -687,6 +687,21 @@
    "status": "émergente"
   },
   {
+   "tech": "spatial",
+   "z": 2.189363564522328,
+   "m7": 10,
+   "related": [
+    "AIR.PA",
+    "BA",
+    "HO.PA",
+    "LDO.MI",
+    "LMT",
+    "NOC",
+    "SAF.PA"
+   ],
+   "status": "en hausse"
+  },
+  {
    "tech": "cloud",
    "z": 2.122556101939219,
    "m7": 6,
@@ -696,21 +711,6 @@
     "MSFT",
     "ORCL",
     "SAP.DE"
-   ],
-   "status": "en hausse"
-  },
-  {
-   "tech": "spatial",
-   "z": 1.5275912024500875,
-   "m7": 8,
-   "related": [
-    "AIR.PA",
-    "BA",
-    "HO.PA",
-    "LDO.MI",
-    "LMT",
-    "NOC",
-    "SAF.PA"
    ],
    "status": "en hausse"
   },
@@ -777,20 +777,20 @@
  "heat": [
   {
    "cat": "militaire",
-   "s7": 5.790121981397078,
-   "ratio": 1.1204123592206743,
+   "s7": 6.265693460739299,
+   "ratio": 1.2124373916569195,
    "hist": 60
   },
   {
    "cat": "sécuritaire",
-   "s7": 6.214616580107487,
-   "ratio": 1.132666828132793,
+   "s7": 6.77670754048016,
+   "ratio": 1.2351126953879568,
    "hist": 60
   },
   {
    "cat": "politique",
-   "s7": 6.039769082490281,
-   "ratio": 1.1068254911941837,
+   "s7": 6.538618176330235,
+   "ratio": 1.1982427102600368,
    "hist": 60
   },
   {
@@ -807,26 +807,26 @@
   },
   {
    "cat": "économique",
-   "s7": 53.5,
-   "ratio": 3.876811594202899,
+   "s7": 56.5,
+   "ratio": 4.094202898550725,
    "hist": 37
   },
   {
    "cat": "scientifique",
-   "s7": 23.5,
-   "ratio": 2.9715489989462593,
+   "s7": 25.0,
+   "ratio": 3.161222339304531,
    "hist": 37
   },
   {
    "cat": "religieux",
-   "s7": 7.551942376732708,
-   "ratio": 1.277698139929789,
+   "s7": 8.192173499058612,
+   "ratio": 1.386017572641732,
    "hist": 60
   },
   {
    "cat": "médiatique",
-   "s7": 6.686220872297628,
-   "ratio": 1.0908714935470623,
+   "s7": 7.163783841035176,
+   "ratio": 1.1687869317175152,
    "hist": 60
   }
  ],
@@ -844,7 +844,7 @@
    "mentions": 0.0,
    "ret5": 0.11858001567851462,
    "volratio": 0.8626546168750705,
-   "attention": 8.11969681009301,
+   "attention": 8.131485685857102,
    "earn": false,
    "spark": [
     1.0,
@@ -922,7 +922,7 @@
    "mentions": 0.0,
    "ret5": -0.04225352112676062,
    "volratio": 1.1661599031977938,
-   "attention": 6.152847212736144,
+   "attention": 6.16463608083093,
    "earn": false,
    "spark": [
     1.0,
@@ -1000,7 +1000,7 @@
    "mentions": 0.0,
    "ret5": -0.012948573321221568,
    "volratio": 1.3163814174273931,
-   "attention": 6.055853237311512,
+   "attention": 6.067642101610337,
    "earn": false,
    "spark": [
     1.0,
@@ -1078,7 +1078,7 @@
    "mentions": 0.0,
    "ret5": -0.01375575200716328,
    "volratio": 1.2794487648094692,
-   "attention": 5.88638283674651,
+   "attention": 5.8981717019785895,
    "earn": false,
    "spark": [
     1.0,
@@ -1156,7 +1156,7 @@
    "mentions": 0.0,
    "ret5": -0.04266334844135322,
    "volratio": 0.983471799333537,
-   "attention": 5.857330164866247,
+   "attention": 5.869119037577398,
    "earn": false,
    "spark": [
     1.0,
@@ -1234,7 +1234,7 @@
    "mentions": 0.0,
    "ret5": -0.02106385400558408,
    "volratio": 1.271075391645608,
-   "attention": 5.659504139448473,
+   "attention": 5.671293004892141,
    "earn": false,
    "spark": [
     1.0,
@@ -1312,7 +1312,7 @@
    "mentions": 0.0,
    "ret5": 0.0014069295726117925,
    "volratio": 1.0442510640776885,
-   "attention": 5.537971754755323,
+   "attention": 5.549760625930636,
    "earn": false,
    "spark": [
     1.0,
@@ -1390,7 +1390,7 @@
    "mentions": 0.0,
    "ret5": -0.015040884272712773,
    "volratio": 1.171167221609205,
-   "attention": 5.316718651055417,
+   "attention": 5.328507519023674,
    "earn": false,
    "spark": [
     1.0,
@@ -4430,30 +4430,37 @@
    "pol": -0.8
   },
   {
-   "date": "19/12",
-   "source": "lemonde_inter",
-   "title": "Cuba met en garde contre une intervention américaine, promettant « l’enfer sur terre pour tout envahisseur »",
+   "date": "21/12",
+   "source": "france24",
+   "title": "Gabon : bras de fer entre les syndicats et le gouvernement autour du droit de grève",
    "cats": [
-    "militaire",
-    "sécuritaire",
-    "politique"
+    "politique",
+    "médiatique"
    ],
-   "pol": -0.75
+   "pol": -0.8
   },
   {
-   "date": "20/12",
+   "date": "21/12",
    "source": "france24",
-   "title": "À Kramatorsk, la guerre vide la ville mais les habitants tiennent bon",
+   "title": "Projet d'attentat : LFI déplore un manque de communication, le parquet antiterroriste temporise",
    "cats": [
-    "militaire",
     "sécuritaire"
    ],
    "pol": -0.75
   },
   {
-   "date": "16/12",
+   "date": "18/12",
    "source": "france24",
-   "title": "Guerre hybride : un mélange entre stratégie militaire conventionnelle et nouvelles méthodes",
+   "title": "\"L'Ukraine rave encore\" : malgré la guerre, la jeunesse résiste en musique",
+   "cats": [
+    "militaire"
+   ],
+   "pol": -0.75
+  },
+  {
+   "date": "18/12",
+   "source": "france24",
+   "title": "Malgré la guerre, l'Ukraine rave encore",
    "cats": [
     "militaire"
    ],
@@ -4471,20 +4478,13 @@
    "pol": -0.75
   },
   {
-   "date": "18/12",
-   "source": "france24",
-   "title": "Malgré la guerre, l'Ukraine rave encore",
+   "date": "19/12",
+   "source": "lemonde_inter",
+   "title": "Cuba met en garde contre une intervention américaine, promettant « l’enfer sur terre pour tout envahisseur »",
    "cats": [
-    "militaire"
-   ],
-   "pol": -0.75
-  },
-  {
-   "date": "18/12",
-   "source": "france24",
-   "title": "\"L'Ukraine rave encore\" : malgré la guerre, la jeunesse résiste en musique",
-   "cats": [
-    "militaire"
+    "militaire",
+    "sécuritaire",
+    "politique"
    ],
    "pol": -0.75
   }
@@ -4496,7 +4496,7 @@
  "mode": "live",
  "eval": {
   "version": 5,
-  "date": "2026-12-15",
+  "date": "2026-12-22",
   "reserve_debut": "2025-11-17",
   "groupes": [],
   "trace": [
@@ -4541,24 +4541,24 @@
     "blocs": 5
    },
    {
-    "ic": 0.011970103693426206,
-    "t": 1.383552599938097,
+    "ic": 0.011902105540215284,
+    "t": 1.4058390230730624,
     "n": 276,
-    "ic_pos": 0.5253623188405797,
-    "auc": 0.506267238162839,
-    "brut": 7.436013180735143e-06,
-    "net": -0.001123945002404153,
-    "rotation": 0.5641112005480529,
-    "ir_brut": 0.005232510834732218,
-    "ir_net": -0.7908025448325048,
-    "net_maintien": -0.0006552243886685423,
-    "rotation_maintien": 0.2910187159783127,
-    "ir_net_maintien": -0.4431920989410664,
+    "ic_pos": 0.5289855072463768,
+    "auc": 0.5061551478326991,
+    "brut": 0.00014016039445401834,
+    "net": -0.000987078506211545,
+    "rotation": 0.5620326119703554,
+    "ir_brut": 0.09790144136288621,
+    "ir_net": -0.6894286842926786,
+    "net_maintien": -0.0007392903284827351,
+    "rotation_maintien": 0.28876443159507187,
+    "ir_net_maintien": -0.4985745037632838,
     "debut": "2020-07-09",
     "fin": "2025-11-07",
     "groupe": "calendrier",
     "garde": false,
-    "blocs_mieux": 5,
+    "blocs_mieux": 4,
     "blocs": 5
    },
    {
@@ -4654,92 +4654,92 @@
   "regimes": {
    "regimes": {
     "calme": {
-     "dates": 1398,
-     "ic": 0.006824863957185424,
-     "t": 0.9332338816135582,
-     "ic_pos": 0.547925608011445,
-     "net": -0.00102467092089655
+     "dates": 1397,
+     "ic": 0.008130638702965527,
+     "t": 1.0856499744589896,
+     "ic_pos": 0.5397279885468862,
+     "net": -0.0011642533480483873
     },
     "tension": {
-     "dates": 638,
-     "ic": 0.017367762961821166,
-     "t": 1.2927968685051892,
-     "ic_pos": 0.5329153605015674,
-     "net": 0.00024211505812708897
+     "dates": 642,
+     "ic": 0.018401675858440523,
+     "t": 1.3520826842341807,
+     "ic_pos": 0.5327102803738317,
+     "net": 0.0008975800234590671
     },
     "stress": {
      "dates": 116,
-     "ic": 0.03991461525641592,
-     "t": 1.2376664850032888,
-     "ic_pos": 0.5603448275862069,
-     "net": -0.0005864613692630078
+     "ic": 0.03827583075597859,
+     "t": 1.2012592282629344,
+     "ic_pos": 0.603448275862069,
+     "net": -0.0013831080344866048
     },
     "krach": {
      "dates": 39,
-     "ic": 0.05153751039926974,
-     "t": 0.6247307795038186,
-     "ic_pos": 0.5641025641025641,
-     "net": 0.008190321197072407
+     "ic": 0.06765006704699368,
+     "t": 0.7881740664486208,
+     "ic_pos": 0.5897435897435898,
+     "net": 0.018218079989849367
     }
    },
    "episodes": {
     "fin 2018": {
      "dates": 65,
-     "ic": 0.0220212607153214,
-     "t": 0.6320016845637173,
-     "ic_pos": 0.6,
-     "net": -0.0019700886590771436
+     "ic": 0.026280836911662286,
+     "t": 0.7231340763065304,
+     "ic_pos": 0.5846153846153846,
+     "net": -0.0025209298181721506
     },
     "Covid 2020": {
      "dates": 51,
-     "ic": 0.031818550365133924,
-     "t": 0.4300255061129691,
-     "ic_pos": 0.5490196078431373,
-     "net": 0.008008745905138283
+     "ic": 0.04505034844867858,
+     "t": 0.5852271631878602,
+     "ic_pos": 0.5882352941176471,
+     "net": 0.0081906121133504
     },
     "rebond 2020": {
      "dates": 70,
-     "ic": 0.06213066777613095,
-     "t": 1.0430268761154369,
-     "ic_pos": 0.6,
-     "net": 0.006215467094112926
+     "ic": 0.0636282095665343,
+     "t": 1.0608161490572332,
+     "ic_pos": 0.6142857142857143,
+     "net": 0.0025415002967504458
     },
     "baisse 2022": {
      "dates": 204,
-     "ic": 0.009554783360022434,
-     "t": 0.5051071237961584,
-     "ic_pos": 0.5196078431372549,
-     "net": 0.0003036068728661655
+     "ic": 0.008677849182945825,
+     "t": 0.43826191601433745,
+     "ic_pos": 0.5490196078431373,
+     "net": -1.1565164347073365e-05
     }
    },
    "frein": {
     "periodes": 28,
-    "radar": 0.0038238873676054814,
-    "neutre": 0.005158956367820178,
-    "gagnees": 16
+    "radar": 0.0043421382184234076,
+    "neutre": 0.0019062543217809992,
+    "gagnees": 15
    }
   },
   "regimes_groupes": [],
   "reserve": {
-   "ic": 0.03180032757169805,
-   "t": 2.1654951100901125,
-   "n": 55,
-   "ic_pos": 0.6545454545454545,
-   "auc": 0.5169121803432389,
-   "brut": 0.0035377635918278087,
-   "net": 0.002310676279729443,
-   "rotation": 0.6063870570871307,
-   "ir_brut": 1.3373106261521868,
-   "ir_net": 0.8711979626375259,
-   "net_maintien": 0.002469665661469213,
-   "rotation_maintien": 0.29435675610293105,
-   "ir_net_maintien": 0.9550173541428599,
+   "ic": 0.02900274642117021,
+   "t": 2.0769025934921848,
+   "n": 56,
+   "ic_pos": 0.625,
+   "auc": 0.5154622456773027,
+   "brut": 0.004369563761548137,
+   "net": 0.0031628236753299946,
+   "rotation": 0.5961585893474187,
+   "ir_brut": 1.563449818009122,
+   "ir_net": 1.1288529724866148,
+   "net_maintien": 0.002617107356027434,
+   "rotation_maintien": 0.28466886563829613,
+   "ir_net_maintien": 0.9834838053588482,
    "debut": "2025-11-17",
-   "fin": "2026-12-07"
+   "fin": "2026-12-11"
   },
   "reserve_ouverte_le": "2026-11-17",
-  "recalcule": false,
-  "prochain_recalcul": "2026-12-22"
+  "recalcule": true,
+  "prochain_recalcul": "2026-12-29"
  },
  "main_horizon": 5,
  "horizons": [
@@ -4886,10 +4886,10 @@
  "shrink_requis": 20,
  "n_resolved": 10663,
  "live_hit": 0.5131764043890087,
- "n_articles": 13408,
- "n_gdelt": 8550,
- "generated_utc": "2026-12-21 09:27",
- "stale_days": 3,
+ "n_articles": 13513,
+ "n_gdelt": 8555,
+ "generated_utc": "2026-12-22 01:50",
+ "stale_days": 4,
  "errors": [
   "cours manquants (2 valeurs sur 592, séances du 14/12, 15/12, 16/12, 17/12, 18/12) : AES, TECH",
   "contrôle croisé des cours indisponible (Stooq : réponse sans cours : <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name= ; Nasdaq : ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=44)",
@@ -4918,18 +4918,18 @@
   "flux_ok": 5,
   "gdelt_series": 3,
   "gdelt_evenements": {
-   "jours_acquis": 2,
+   "jours_acquis": 1,
    "sources": {
-    "v1": 2
+    "v2": 1
    },
    "historique": {
-    "jours": 1111,
+    "jours": 1112,
     "du": "2023-11-18",
-    "au": "2026-12-20"
+    "au": "2026-12-21"
    }
   },
-  "gdelt_signaux": 8550,
-  "nouveaux_articles": 278,
+  "gdelt_signaux": 8555,
+  "nouveaux_articles": 100,
   "univers_du_jour": 592,
   "couverture_indice": {
    "2016": 0.767,
@@ -4945,8 +4945,8 @@
    "2026": 0.985
   },
   "rejeu": 0,
-  "resolues": 1180,
-  "signalees_resolues": 3
+  "resolues": 0,
+  "signalees_resolues": 0
  },
  "risque": {
   "A": {
@@ -8514,7 +8514,7 @@
      "p5": 0.5061171633827535,
      "rang": 3,
      "vol": 0.24050818959545434,
-     "beta": 1.1546401974287883
+     "beta": 1.1546401962101425
     },
     {
      "ticker": "DGX",
@@ -8522,7 +8522,7 @@
      "p5": 0.5056121516798169,
      "rang": 4,
      "vol": 0.23798949229651087,
-     "beta": 0.512990532142806
+     "beta": 0.5129905322336217
     },
     {
      "ticker": "LH",
@@ -8530,7 +8530,7 @@
      "p5": 0.5048708280336497,
      "rang": 6,
      "vol": 0.24044758794385762,
-     "beta": 0.8219236366569909
+     "beta": 0.8219236360790861
     }
    ]
   },
@@ -8545,7 +8545,7 @@
      "p5": 0.5064075243934827,
      "rang": 2,
      "vol": 0.32854603483675077,
-     "beta": 1.0330416186187326
+     "beta": 1.0330416186301377
     },
     {
      "ticker": "BEN",
@@ -8553,7 +8553,7 @@
      "p5": 0.5050195380225297,
      "rang": 5,
      "vol": 0.30234149506277225,
-     "beta": 1.602586218529405
+     "beta": 1.6025862169636236
     },
     {
      "ticker": "GIS",
@@ -8561,7 +8561,7 @@
      "p5": 0.5042591180525144,
      "rang": 12,
      "vol": 0.31485853559626725,
-     "beta": 0.43307390300838267
+     "beta": 0.4330739033628544
     }
    ]
   },
@@ -8576,7 +8576,7 @@
      "p5": 0.5067959517464857,
      "rang": 1,
      "vol": 0.4057784343321086,
-     "beta": 1.5870585045775893
+     "beta": 1.5870585015197725
     },
     {
      "ticker": "TWLO",
@@ -8584,7 +8584,7 @@
      "p5": 0.5048552128384572,
      "rang": 7,
      "vol": 0.6540767006820792,
-     "beta": 1.1027242354208104
+     "beta": 1.102724233029279
     },
     {
      "ticker": "DOW",
@@ -8592,7 +8592,7 @@
      "p5": 0.5046824987335065,
      "rang": 8,
      "vol": 0.4102613201898439,
-     "beta": 0.05656470270951878
+     "beta": 0.056564703289549496
     }
    ]
   }

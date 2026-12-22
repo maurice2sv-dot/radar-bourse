@@ -1,4 +1,4 @@
-Radar bourse, cours au 2026-12-18, généré le 2026-12-21 09:27 UTC
+Radar bourse, cours au 2026-12-18, généré le 2026-12-22 01:50 UTC
 
 1. Valeurs à surveiller
   ⚠ Cours du jour manquant pour 2 valeurs : leur rang repose sur un ancien cours, il n'entre pas dans les notes.
@@ -18,7 +18,7 @@ Radar bourse, cours au 2026-12-18, généré le 2026-12-21 09:27 UTC
   Fonctionnement : les valeurs sont réparties en trois tiers selon leur agitation sur un an (volatilité : ampleur habituelle des variations, en % par an). Le bêta mesure la sensibilité au marché : 1 = suit le marché, 1,5 = amplifie ses mouvements de moitié, 0,5 = les amortit, négatif = évolue souvent à contre-courant. Une valeur dynamique peut gagner ou perdre beaucoup plus qu'une valeur prudente, dans les deux sens.
 
 3. Technologie à veiller
-  Constat : cyber (émergente, 28 mentions sur 7 jours).
+  Constat : cyber (émergente, 33 mentions sur 7 jours).
   Appréciation : thème à suivre ; valeurs liées : CSCO, HO.PA, MSFT, RTX. Une hausse des mentions ne garantit aucun effet sur les cours.
   Fonctionnement : le radar compte les mentions de chaque technologie (IA, semi-conducteurs, quantique...) dans la presse et compare les 7 derniers jours à l'habitude.
 
@@ -27,9 +27,9 @@ Radar bourse, cours au 2026-12-18, généré le 2026-12-21 09:27 UTC
   Europe (dernière séance close) : CAC 40 +1,0 % le 18/12 ; DAX +1,1 % le 18/12 ; Euro Stoxx 50 +1,1 % le 18/12 ; FTSE 100 +0,8 % le 18/12 ; SMI +1,0 % le 18/12
   Valeurs européennes les mieux classées : Bayer (10e) ; Rheinmetall (13e) ; BAE Systems (27e) ; Air Liquide (30e) ; L'Oréal (39e)
   Valeurs européennes les plus fortes sur 20 séances : argenx +24,2 % ; Thales +20,8 % ; Saab +20,2 % ; Nokia +19,4 % ; Dassault Aviation +19,1 %
-  Actualité : économique à ×3,9 la normale
+  Actualité : économique à ×4,1 la normale
   Événement marquant : Attentat de Sydney : l'enquête pointe un raté de la police et appelle à mieux protéger les juifs (france24)
-  À venir : résultats Paychex le 22/12 ; résultats General Mills le 23/12 ; résultats Micron Technology le 23/12
+  À venir : résultats Paychex le 22/12 ; résultats Micron Technology le 23/12 ; résultats General Mills le 23/12
   Régime de marché : calme (VIX 17,4 ; S&P 500 +3,5 % sur 5 séances ; 6 % sous son plus haut d'un an)
   Frein anti-krach du momentum : inactif
   Constat : climat de marché normal (VIX 17,4), actualité chargée, 3 rendez-vous de résultats proches.
@@ -38,12 +38,12 @@ Radar bourse, cours au 2026-12-18, généré le 2026-12-21 09:27 UTC
 
 5. Fiabilité du modèle
   Période fraîche depuis le 2026-11-26 (mesure de référence) : IC +0,070 (t = 5,0) sur 12 dates, 51 % de prévisions justes (réponse unique : 52 %) ; 12 sur 20, 20 dates vers le 2026-12-30
-  Historique, test réservé depuis le 2025-11-17 (ne sert plus aux réglages) : IC +0,032 (t = 2,2) ; les 20 % les mieux classées font +0,23 % par 5 jours de mieux que la moyenne, frais déduits ; calculé le 2026-12-15, prochain recalcul à partir du 2026-12-22
+  Historique, test réservé depuis le 2025-11-17 (ne sert plus aux réglages) : IC +0,029 (t = 2,1) ; les 20 % les mieux classées font +0,32 % par 5 jours de mieux que la moyenne, frais déduits ; calculé le 2026-12-22, prochain recalcul à partir du 2026-12-29
   Variables retenues : prix ; coefficient de confiance 0,30 (fixe tant que moins de 20 périodes indépendantes en direct : 5 à ce jour) ; 10663 prévisions résolues, 51 % justes (point de comparaison, toujours la même réponse : 52 %)
-  Selon le climat de marché (IC hors échantillon) : calme +0,007 (1398 dates) ; tension +0,017 (638 dates) ; stress +0,040 (116 dates) ; krach +0,052 (39 dates) ; épisodes de stress : fin 2018 +0,022 ; Covid 2020 +0,032 ; rebond 2020 +0,062 ; baisse 2022 +0,010
-  Frein anti-krach, effet passé (28 périodes de 5 séances où il aurait été actif) : radar +0,38 % contre +0,52 % avec frein, par période, avant frais ; le frein fait mieux 16 fois sur 28
+  Selon le climat de marché (IC hors échantillon) : calme +0,008 (1397 dates) ; tension +0,018 (642 dates) ; stress +0,038 (116 dates) ; krach +0,068 (39 dates) ; épisodes de stress : fin 2018 +0,026 ; Covid 2020 +0,045 ; rebond 2020 +0,064 ; baisse 2022 +0,009
+  Frein anti-krach, effet passé (28 périodes de 5 séances où il aurait été actif) : radar +0,43 % contre +0,19 % avec frein, par période, avant frais ; le frein fait mieux 15 fois sur 28
   Valeurs signalées : 70 % ont battu le marché à 5 jours (écart moyen +3,92 %, 57 cas sur 19 jours) ; hasard : 50 %. Marge d'incertitude à 90 % : 61 % à 77 % (écart moyen de +2,16 à +5,74 %), distincte du hasard
-  Constat : période fraîche : 12 dates sur 20 ; test historique : IC +0,032 (t = 2,2).
+  Constat : période fraîche : 12 dates sur 20 ; test historique : IC +0,029 (t = 2,1).
   Appréciation : modèle non éprouvé en conditions réelles. L'historique montre un avantage faible mais significatif, à confirmer. En direct à 5 jours, le modèle ne fait pas mieux que la réponse unique (52 % contre 52 %). Le suivi des valeurs signalées (19 jours) est trop court pour conclure. Prochaine échéance : 20 dates de période fraîche vers le 2026-12-30.
   Fonctionnement : l'IC (coefficient d'information) mesure si le classement prévu ressemble au classement réellement observé. 0 = hasard ; 0,02 à 0,05 = niveau courant chez les professionnels quand il est confirmé. Le t indique si ce résultat peut être dû à la chance : au-dessus de 2, c'est peu probable. La « période fraîche » ne contient que des prévisions faites avant les faits, après le dernier réglage du modèle : c'est la mesure de référence. Le test réservé, consulté souvent, est affiché pour mémoire.
 
