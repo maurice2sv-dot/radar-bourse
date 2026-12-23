@@ -1,39 +1,38 @@
-Radar bourse, cours au 2026-12-22, généré le 2026-12-23 10:40 UTC
+Radar bourse, cours au 2026-12-23, généré le 2026-12-23 23:22 UTC
 
 1. Valeurs à surveiller
-  ⚠ Cours du jour manquant pour 2 valeurs : leur rang repose sur un ancien cours, il n'entre pas dans les notes.
-  Axon Enterprise (Défense) : 574e sur 590, hier 576e (gagne 2 places) ; signal net, défavorable (49,3 %, soit -0,7 pt par rapport à pile ou face) ; thème d'actualité dominant : militaire ; profil dynamique (volatilité 66 % par an, bêta 2,0, pire baisse sur un an -55 %)
-  Leonardo (Défense) : 527e sur 590, hier 523e (perd 4 places) ; signal faible, défavorable (49,6 %, soit -0,4 pt par rapport à pile ou face) ; thème d'actualité dominant : militaire ; profil équilibré (volatilité 37 % par an, bêta 0,7, pire baisse sur un an -28 %)
-  BAE Systems (Défense) : 269e sur 590, hier 439e (gagne 170 places) ; signal faible, défavorable (49,9 %, soit -0,1 pt par rapport à pile ou face) ; thème d'actualité dominant : militaire ; profil équilibré (volatilité 32 % par an, bêta 0,6, pire baisse sur un an -23 %)
-  Constat : 1 signal net (0 favorable, 1 défavorable). Écart maximal à 50 % dans l'ensemble du classement : 1,7 pt.
+  ⚠ Cours du jour manquant pour 78 valeurs : leur rang repose sur un ancien cours, il n'entre pas dans les notes.
+  Axon Enterprise (Défense) : 571e sur 590, hier 574e (gagne 3 places) ; signal net, défavorable (49,1 %, soit -0,9 pt par rapport à pile ou face) ; thème d'actualité dominant : militaire ; profil dynamique (volatilité 66 % par an, bêta 2,0, pire baisse sur un an -55 %)
+  Robinhood Markets (Finance) : 589e sur 590, hier 589e (stable) ; signal net, défavorable (48,1 %, soit -1,9 pt par rapport à pile ou face) ; thème d'actualité dominant : militaire ; profil dynamique (volatilité 71 % par an, bêta 2,7, pire baisse sur un an -50 %)
+  Leonardo (Défense) : 495e sur 590, hier 527e (gagne 32 places) ; signal faible, défavorable (49,5 %, soit -0,5 pt par rapport à pile ou face) ; thème d'actualité dominant : militaire ; profil équilibré (volatilité 37 % par an, bêta 0,7, pire baisse sur un an -28 %) ; ⚠ cours du jour manquant
+  Constat : 2 signaux nets (0 favorable, 2 défavorables). Écart maximal à 50 % dans l'ensemble du classement : 2,1 pt.
   Appréciation : pistes de veille à recouper avec l'actualité, l'avantage statistique restant mince valeur par valeur. Des signaux tous défavorables invitent plutôt à la prudence. La fiabilité du modèle n'est pas encore démontrée en conditions réelles.
   Fonctionnement : chaque jour, les 590 valeurs suivies sont classées selon leur chance de faire mieux que leur secteur sur 5 séances. 50 % équivaut à pile ou face. Les écarts à 50 % sont petits par construction : le rang et la force du signal sont plus parlants que le pourcentage brut. Signal « net » : la valeur se détache nettement des autres (haut ou bas du classement) ; « faible » : elle reste dans le peloton. Ces trois valeurs sont retenues pour l'attention qu'elles suscitent (actualité, volumes, résultats proches), pas parce qu'elles sont en tête.
 
 2. Par profil de risque
-  Prudent (peu agité), 197 valeurs, volatilité de 15 à 28 % par an : Labcorp (5e, 50,7 %, bêta 0,8) ; Quest Diagnostics (14e, 50,6 %, bêta 0,5) ; Fastenal (23e, 50,5 %, bêta 1,1)
-  Équilibré, 197 valeurs, volatilité de 28 à 37 % par an : Healthpeak Properties (7e, 50,7 %, bêta 0,9) ; Hormel Foods (11e, 50,6 %, bêta 0,5) ; Ross Stores (13e, 50,6 %, bêta 1,0)
-  Dynamique (très agité), 196 valeurs, volatilité de 37 à 194 % par an : SharkNinja (1re, 51,2 %, bêta 1,8) ; LyondellBasell (2e, 50,8 %, bêta -0,2) ; Applied Materials (3e, 50,8 %, bêta 2,1)
-  Constat : les signaux les plus marqués se trouvent dans le profil dynamique.
-  Appréciation : cela ne désigne pas un potentiel supérieur : les valeurs agitées produisent souvent des écarts plus grands. Le risque se mesure bien, le potentiel beaucoup moins. La fiabilité du modèle n'est pas encore démontrée en conditions réelles.
+  Prudent (peu agité), 197 valeurs, volatilité de 15 à 28 % par an : Quest Diagnostics (6e, 50,6 %, bêta 0,5) ; Motorola Solutions (13e, 50,5 %, bêta 0,5) ; AB InBev (15e, 50,5 %, bêta 0,4)
+  Équilibré, 197 valeurs, volatilité de 28 à 37 % par an : eBay Inc. (1re, 51,0 %, bêta 0,8) ; Hasbro (2e, 50,8 %, bêta 1,0) ; Agilent Technologies (9e, 50,5 %, bêta 1,1)
+  Dynamique (très agité), 196 valeurs, volatilité de 37 à 194 % par an : Twilio (3e, 50,7 %, bêta 1,1) ; Dow Inc. (4e, 50,6 %, bêta 0,0) ; LyondellBasell (5e, 50,6 %, bêta -0,3)
+  Constat : les signaux les plus marqués se trouvent dans le profil équilibré.
+  Appréciation : les écarts restent faibles, aucune catégorie de risque n'est à privilégier. Le risque se mesure bien, le potentiel beaucoup moins. La fiabilité du modèle n'est pas encore démontrée en conditions réelles.
   Fonctionnement : les valeurs sont réparties en trois tiers selon leur agitation sur un an (volatilité : ampleur habituelle des variations, en % par an). Le bêta mesure la sensibilité au marché : 1 = suit le marché, 1,5 = amplifie ses mouvements de moitié, 0,5 = les amortit, négatif = évolue souvent à contre-courant. Une valeur dynamique peut gagner ou perdre beaucoup plus qu'une valeur prudente, dans les deux sens.
 
 3. Technologie à veiller
-  Constat : cyber (émergente, 33 mentions sur 7 jours).
-  Appréciation : thème à suivre ; valeurs liées : CSCO, HO.PA, MSFT, RTX. Une hausse des mentions ne garantit aucun effet sur les cours.
+  Constat : batteries (émergente, 4 mentions sur 7 jours).
+  Appréciation : thème à suivre ; valeurs liées : BMW.DE, MBG.DE, RNO.PA, STLAP.PA, TSLA. Une hausse des mentions ne garantit aucun effet sur les cours.
   Fonctionnement : le radar compte les mentions de chaque technologie (IA, semi-conducteurs, quantique...) dans la presse et compare les 7 derniers jours à l'habitude.
 
 4. Alerte marchés et actualité
   Asie (dernière séance close) : Nikkei 225 +1,6 % le 21/12 ; Hang Seng +0,9 % le 21/12 ; Shanghai +0,1 % le 21/12
-  Europe (dernière séance close) : CAC 40 +0,6 % le 22/12 ; DAX +0,6 % le 22/12 ; Euro Stoxx 50 +0,2 % le 22/12 ; FTSE 100 +0,5 % le 22/12 ; SMI +0,8 % le 22/12
-  Valeurs européennes les mieux classées : Kering (10e) ; L'Oréal (29e) ; ASML (46e) ; AB InBev (53e) ; Iberdrola (85e)
-  Valeurs européennes les plus fortes sur 20 séances : Leonardo +22,9 % ; Thales +22,6 % ; Dassault Aviation +22,4 % ; Saab +20,7 % ; argenx +19,3 %
-  Actualité : économique à ×3,6 la normale
-  Événement marquant : Attentat de Sydney : l'enquête pointe un raté de la police et appelle à mieux protéger les juifs (france24)
-  À venir : résultats General Mills le 23/12 ; résultats Micron Technology le 23/12
-  Régime de marché : calme (VIX 17,4 ; S&P 500 +6,2 % sur 5 séances ; 6 % sous son plus haut d'un an)
+  Europe (dernière séance close) : CAC 40 +0,6 % le 22/12 ; DAX +0,6 % le 22/12 ; Euro Stoxx 50 +0,2 % le 22/12 ; FTSE 100 +1,0 % le 23/12 ; SMI +0,8 % le 22/12
+  Valeurs européennes les mieux classées : Bayer (7e) ; AB InBev (15e) ; TotalEnergies (34e) ; Iberdrola (37e) ; Novartis (38e)
+  Valeurs européennes les plus fortes sur 20 séances : Dassault Aviation +24,9 % ; Thales +23,7 % ; Leonardo +23,5 % ; argenx +23,2 % ; STMicroelectronics +22,3 %
+  Actualité : économique à ×2,9 la normale
+  Événement marquant : Après bientôt cinq ans de guerre en Ukraine, quelles leçons pour l'armée française ? (france24)
+  Régime de marché : calme (VIX 15,7 ; S&P 500 +5,8 % sur 5 séances ; 5 % sous son plus haut d'un an)
   Frein anti-krach du momentum : inactif
-  Constat : climat de marché normal (VIX 17,4), actualité chargée, 2 rendez-vous de résultats proches.
-  Appréciation : pas d'alerte particulière à court terme. Les résultats attendus peuvent déplacer les titres concernés bien au-delà de ce que le classement anticipe. Historiquement, dans ce climat, le classement montre : léger avantage, non significatif.
+  Constat : climat de marché normal (VIX 15,7), actualité chargée.
+  Appréciation : pas d'alerte particulière à court terme. Historiquement, dans ce climat, le classement montre : léger avantage, non significatif.
   Fonctionnement : le VIX mesure la nervosité attendue sur la bourse américaine (sous 15 : calme ; 15 à 20 : normal ; 20 à 30 : tension ; au-delà de 30 : stress). La pression d'actualité compare le volume d'articles par thème à sa moyenne : ×1 = habituel, ×2 ou plus = inhabituel. Les bourses asiatiques (Tokyo, Hong Kong, Shanghai) ferment avant l'ouverture de l'Europe : une forte variation y donne souvent le ton de la séance européenne ; alerte au-delà de 3 % sur une séance ou de 10 % de baisse sur 20 séances. Régime de marché : calme (VIX sous 20), tension (20 à 30), stress (30 ou plus, ou S&P 500 en baisse de 5 % en 5 séances), krach (40 ou plus, ou baisse de 10 % en 5 séances). Le frein anti-krach s'active après un marché baissier agité : les rebonds qui suivent sont historiquement défavorables aux stratégies de tendance.
 
 5. Fiabilité du modèle
@@ -48,6 +47,7 @@ Radar bourse, cours au 2026-12-22, généré le 2026-12-23 10:40 UTC
   Fonctionnement : l'IC (coefficient d'information) mesure si le classement prévu ressemble au classement réellement observé. 0 = hasard ; 0,02 à 0,05 = niveau courant chez les professionnels quand il est confirmé. Le t indique si ce résultat peut être dû à la chance : au-dessus de 2, c'est peu probable. La « période fraîche » ne contient que des prévisions faites avant les faits, après le dernier réglage du modèle : c'est la mesure de référence. Le test réservé, consulté souvent, est affiché pour mémoire.
 
 6. Portefeuille fictif (sans argent réel)
+  ⚠ Cours incomplets au 2026-12-23 : suivi suspendu, chiffres arrêtés à la dernière date complète
   Règle : 20 % les mieux classées, parts égales, revues toutes les 5 séances, maintien tant qu'elles restent dans les 50 % premières, frais 10 pb par sens
   Depuis le 2026-11-30 (16 séances) : radar +0,56 % ; momentum +1,33 % ; moyenne de l'univers -0,39 % ; S&P 500 -0,25 % ; Stoxx 600 +1,10 %
   Radar : pire baisse -6,26 %, frais payés 0,27 % ; 118 lignes, dont EQT Corporation, Gilead, Occidental Petroleum, Hasbro, McCormick & Company ; prochaine revue dans 4 séances
@@ -58,7 +58,7 @@ Radar bourse, cours au 2026-12-22, généré le 2026-12-23 10:40 UTC
   Fonctionnement : deux règles sont appliquées sans argent réel, avec les mêmes frais. « Radar » suit le classement du modèle ; « momentum » achète simplement ce qui a le plus monté sur 12 mois. Elle sert de point de comparaison au radar. Les indices réels (S&P 500, Stoxx 600) montrent ce qu'aurait rapporté un simple fonds indiciel. Par profil, la même règle est appliquée dans chaque tiers de risque et jugée contre la moyenne de ce tiers. « Radar avec frein » répartit ses lignes entre les cinq tranches de tendance quand le frein est actif, pour mesurer l'effet de ce garde-fou.
 
 7. État de la collecte
-  Constat : anomalies : cours manquants (2 valeurs sur 592, séances du 16/12, 17/12, 18/12, 21/12, 22/12) : AES, TECH ; contrôle croisé des cours indisponible (Stooq : ConnectTimeout HTTPSConnectionPool(host='stooq.com', port=443): M ; Nasdaq : ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=44) ; valeurs actives écartées faute d'historique (6) : ROG.SW, SNDK, VYLR, WBD, KVUE, PSKY.
+  Constat : anomalies : cours manquants (78 valeurs sur 592, séances du 17/12, 18/12, 21/12, 22/12, 23/12) : ABBN.SW, ABI.BR, AC.PA, ACA.PA, AD.AS, ADS.DE, ADYEN.AS, AES, AI.PA, AIR.PA, ALV.DE, AM.PA, ARGX.BR, BAS.DE, BAYN.DE ... ; contrôle croisé des cours indisponible (Stooq : réponse sans cours : <!DOCTYPE html><html><head><meta charset="utf-8"><meta name= ; Nasdaq : ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=44) ; valeurs actives écartées faute d'historique (6) : ROG.SW, SNDK, VYLR, WBD, KVUE, PSKY.
   Appréciation : données incomplètes, l'ensemble du brief est à lire avec réserve.
 
 Veille informative, pas un conseil en investissement.

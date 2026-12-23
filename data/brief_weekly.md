@@ -1,25 +1,25 @@
-BILAN DE LA SEMAINE au 2026-12-22
+BILAN DE LA SEMAINE au 2026-12-23
 
 A. Secteurs
-  Porteurs : Défense (militaire), Télécoms (sécuritaire), Aéronautique (militaire)
+  Porteurs : Défense (militaire), Aéronautique (militaire), Télécoms (sécuritaire)
   Sous pression : Consommation (militaire), Luxe (militaire)
   En clair : le score de chaque secteur combine sa performance sur 20 séances et la tonalité de l'actualité qui le concerne ; entre parenthèses, le thème d'actualité qui pèse le plus.
   Appréciation : écart marqué entre Défense (en tête) et Luxe (en queue), le thème « militaire » structure la semaine.
 
 B. Mouvements du classement sur la semaine
-  Comparaison avec le 2026-12-15. Plus fortes progressions : Equinix (531e → 30e), Cadence Design Systems (522e → 21e), SharkNinja (496e → 1re)
-  Plus forts reculs : Nvidia (1re → 581e), Dell Technologies (7e → 569e), Valero Energy (36e → 576e)
-  Appréciation : 7 % des valeurs ont bougé de 10 places ou moins ; classement très mouvant, les signaux de court terme sont à prendre avec recul.
+  Comparaison avec le 2026-12-16. Plus fortes progressions : Micron Technology (588e → 8e), Teradyne (578e → 26e), Fair Isaac (568e → 20e)
+  Plus forts reculs : Coinbase (9e → 583e), Nvidia (15e → 588e), Dell Technologies (62e → 587e)
+  Appréciation : 5 % des valeurs ont bougé de 10 places ou moins ; classement très mouvant, les signaux de court terme sont à prendre avec recul.
 
 C. Journal des prédictions
-  Taux de réussite : 1 j (en direct) 51 % sur 13836 contre 51 % en répondant toujours pareil; 1 j (rejeu) 44 % sur 374 contre 54 % en répondant toujours pareil; 5 j (en direct) 52 % sur 11469 contre 52 % en répondant toujours pareil; 5 j (rejeu) 45 % sur 374 contre 55 % en répondant toujours pareil; 20 j (en direct) 54 % sur 2568 contre 55 % en répondant toujours pareil; 20 j (rejeu) 50 % sur 374 contre 51 % en répondant toujours pareil
+  Taux de réussite : 1 j (en direct) 51 % sur 13836 contre 51 % en répondant toujours pareil; 1 j (rejeu) 44 % sur 374 contre 54 % en répondant toujours pareil; 5 j (en direct) 52 % sur 11469 contre 52 % en répondant toujours pareil; 5 j (rejeu) 45 % sur 374 contre 55 % en répondant toujours pareil; 20 j (en direct) 55 % sur 3137 contre 55 % en répondant toujours pareil; 20 j (rejeu) 50 % sur 374 contre 51 % en répondant toujours pareil
   En clair : part des prévisions dont le sens s'est révélé juste. « En direct » = prévisions faites avant les faits ; « rejeu » = prévisions recalculées sur le passé récent pour enrichir l'échantillon.
   Appréciation : meilleur résultat à 1 j (51 %) ; aucun horizon ne fait nettement mieux que la réponse unique.
 
 D. Marchés sur 20 séances
-  VIX 17,35 (-34,2 %), Taux US 10 ans 5,01 (+0,09 pt), Pétrole WTI 84,34 (+2,8 %), Dollar 106,13 (+2,2 %), Or 3607,30 (+1,3 %), EUR/USD 1,07 (-1,8 %), CAC 40 8267,09 (+2,8 %), DAX 25939,93 (+3,7 %), Euro Stoxx 50 6173,03 (+2,8 %), FTSE 100 10802,32 (+3,2 %), SMI 14931,54 (+1,3 %), Nikkei 225 61438,76 (+8,9 %), Hang Seng 22214,80 (-0,8 %), Shanghai 3624,26 (+2,4 %)
+  VIX 15,68 (-44,6 %), Taux US 10 ans 5,03 (+0,12 pt), Pétrole WTI 81,25 (-2,9 %), Dollar 106,35 (+2,6 %), Or 3641,50 (+3,0 %), EUR/USD 1,07 (-2,6 %), CAC 40 8267,09 (+2,8 %), DAX 25939,93 (+3,7 %), Euro Stoxx 50 6173,03 (+2,8 %), FTSE 100 10907,42 (+4,6 %), SMI 14931,54 (+1,3 %), Nikkei 225 61438,76 (+8,9 %), Hang Seng 22214,80 (-0,8 %), Shanghai 3624,26 (+2,4 %)
   En clair : VIX = nervosité ; taux 10 ans = coût de l'argent à long terme ; pétrole, or, dollar = thermomètres de l'économie mondiale ; Nikkei, Hang Seng, Shanghai = santé des bourses asiatiques.
-  Appréciation : contexte serein, les mouvements de plus de 10 % sur 20 séances signalent les marchés à surveiller. Sur la semaine, le VIX baisse (-8,0 pt).
+  Appréciation : contexte serein, les mouvements de plus de 10 % sur 20 séances signalent les marchés à surveiller. Sur la semaine, le VIX baisse (-8,1 pt).
 
 E. Fiabilité et construction du modèle
   Variables testées (IC en développement) : prix +0,009, actualités +0,010 (écartée), calendrier +0,012 (écartée), marchés +0,009 (écartée), fondamentaux +0,009 (écartée)
