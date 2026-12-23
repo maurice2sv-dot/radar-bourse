@@ -1,11 +1,11 @@
 {
- "genere_utc": "2026-12-22 22:20",
+ "genere_utc": "2026-12-23 10:40",
  "mode": "live",
  "cours_au": "2026-12-22",
- "jours_de_retard": 0,
+ "jours_de_retard": 1,
  "anomalies": [
-  "cours manquants (4 valeurs sur 592, séances du 16/12, 17/12, 18/12, 21/12, 22/12) : AES, NDA-FI.HE, NOKIA.HE, TECH",
-  "contrôle croisé des cours indisponible (Stooq : réponse sans cours : <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name= ; Nasdaq : ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=44)",
+  "cours manquants (2 valeurs sur 592, séances du 16/12, 17/12, 18/12, 21/12, 22/12) : AES, TECH",
+  "contrôle croisé des cours indisponible (Stooq : ConnectTimeout HTTPSConnectionPool(host='stooq.com', port=443): M ; Nasdaq : ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=44)",
   "valeurs actives écartées faute d'historique (6) : ROG.SW, SNDK, VYLR, WBD, KVUE, PSKY"
  ],
  "journal": {
@@ -18,9 +18,9 @@
   "cours": [
    "yfinance (700)"
   ],
-  "controle_croise": "contrôle croisé des cours indisponible (Stooq : réponse sans cours : <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name= ; Nasdaq : ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=44)",
+  "controle_croise": "contrôle croisé des cours indisponible (Stooq : ConnectTimeout HTTPSConnectionPool(host='stooq.com', port=443): M ; Nasdaq : ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=44)",
   "resultats": {
-   "rafraichies": 120,
+   "rafraichies": 118,
    "sans_donnees": 0
   },
   "marches": 16,
@@ -31,16 +31,18 @@
   "flux_ok": 5,
   "gdelt_series": 3,
   "gdelt_evenements": {
-   "jours_acquis": 0,
-   "sources": {},
+   "jours_acquis": 1,
+   "sources": {
+    "v1": 1
+   },
    "historique": {
-    "jours": 1112,
+    "jours": 1113,
     "du": "2023-11-18",
-    "au": "2026-12-21"
+    "au": "2026-12-22"
    }
   },
-  "gdelt_signaux": 8555,
-  "nouveaux_articles": 110,
+  "gdelt_signaux": 8560,
+  "nouveaux_articles": 57,
   "univers_du_jour": 592,
   "couverture_indice": {
    "2016": 0.767,
@@ -56,7 +58,7 @@
    "2026": 0.985
   },
   "rejeu": 0,
-  "resolues": 1745,
-  "signalees_resolues": 3
+  "resolues": 4,
+  "signalees_resolues": 0
  }
 }

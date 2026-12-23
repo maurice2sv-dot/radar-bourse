@@ -7,17 +7,17 @@ A. Secteurs
   Appréciation : écart marqué entre Défense (en tête) et Luxe (en queue), le thème « militaire » structure la semaine.
 
 B. Mouvements du classement sur la semaine
-  Comparaison avec le 2026-12-15. Plus fortes progressions : Coherent Corp. (582e → 49e), Cadence Design Systems (522e → 10e), SharkNinja (496e → 1re)
-  Plus forts reculs : Dell Technologies (7e → 579e), Nvidia (1re → 567e), Occidental Petroleum (6e → 549e)
+  Comparaison avec le 2026-12-15. Plus fortes progressions : Equinix (531e → 30e), Cadence Design Systems (522e → 21e), SharkNinja (496e → 1re)
+  Plus forts reculs : Nvidia (1re → 581e), Dell Technologies (7e → 569e), Valero Energy (36e → 576e)
   Appréciation : 7 % des valeurs ont bougé de 10 places ou moins ; classement très mouvant, les signaux de court terme sont à prendre avec recul.
 
 C. Journal des prédictions
-  Taux de réussite : 1 j (en direct) 51 % sur 13834 contre 51 % en répondant toujours pareil; 1 j (rejeu) 44 % sur 374 contre 54 % en répondant toujours pareil; 5 j (en direct) 52 % sur 11467 contre 52 % en répondant toujours pareil; 5 j (rejeu) 45 % sur 374 contre 55 % en répondant toujours pareil; 20 j (en direct) 54 % sur 2568 contre 55 % en répondant toujours pareil; 20 j (rejeu) 50 % sur 374 contre 51 % en répondant toujours pareil
+  Taux de réussite : 1 j (en direct) 51 % sur 13836 contre 51 % en répondant toujours pareil; 1 j (rejeu) 44 % sur 374 contre 54 % en répondant toujours pareil; 5 j (en direct) 52 % sur 11469 contre 52 % en répondant toujours pareil; 5 j (rejeu) 45 % sur 374 contre 55 % en répondant toujours pareil; 20 j (en direct) 54 % sur 2568 contre 55 % en répondant toujours pareil; 20 j (rejeu) 50 % sur 374 contre 51 % en répondant toujours pareil
   En clair : part des prévisions dont le sens s'est révélé juste. « En direct » = prévisions faites avant les faits ; « rejeu » = prévisions recalculées sur le passé récent pour enrichir l'échantillon.
   Appréciation : meilleur résultat à 1 j (51 %) ; aucun horizon ne fait nettement mieux que la réponse unique.
 
 D. Marchés sur 20 séances
-  VIX 17,35 (-34,2 %), Taux US 10 ans 5,01 (+0,09 pt), Pétrole WTI 84,52 (+3,0 %), Dollar 106,13 (+2,2 %), Or 3615,80 (+1,5 %), EUR/USD 1,07 (-1,9 %), CAC 40 8267,09 (+2,8 %), DAX 25939,93 (+3,7 %), Euro Stoxx 50 6173,03 (+2,8 %), FTSE 100 10802,32 (+3,2 %), SMI 14931,54 (+1,3 %), Nikkei 225 61438,76 (+8,9 %), Hang Seng 22214,80 (-0,8 %), Shanghai 3624,26 (+2,4 %)
+  VIX 17,35 (-34,2 %), Taux US 10 ans 5,01 (+0,09 pt), Pétrole WTI 84,34 (+2,8 %), Dollar 106,13 (+2,2 %), Or 3607,30 (+1,3 %), EUR/USD 1,07 (-1,8 %), CAC 40 8267,09 (+2,8 %), DAX 25939,93 (+3,7 %), Euro Stoxx 50 6173,03 (+2,8 %), FTSE 100 10802,32 (+3,2 %), SMI 14931,54 (+1,3 %), Nikkei 225 61438,76 (+8,9 %), Hang Seng 22214,80 (-0,8 %), Shanghai 3624,26 (+2,4 %)
   En clair : VIX = nervosité ; taux 10 ans = coût de l'argent à long terme ; pétrole, or, dollar = thermomètres de l'économie mondiale ; Nikkei, Hang Seng, Shanghai = santé des bourses asiatiques.
   Appréciation : contexte serein, les mouvements de plus de 10 % sur 20 séances signalent les marchés à surveiller. Sur la semaine, le VIX baisse (-8,0 pt).
 

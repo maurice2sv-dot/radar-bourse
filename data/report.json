@@ -20,9 +20,9 @@
   },
   {
    "label": "Pétrole WTI",
-   "niveau": 84.5199966430664,
-   "chg20": 0.03010351614186413,
-   "chg1": 0.031486381801185015,
+   "niveau": 84.33999633789062,
+   "chg20": 0.02790972822619242,
+   "chg1": 0.02928964882812357,
    "points": false,
    "date": "22/12",
    "asie": false
@@ -38,18 +38,18 @@
   },
   {
    "label": "Or",
-   "niveau": 3615.800048828125,
-   "chg20": 0.015132414711853226,
-   "chg1": -0.005528164706258387,
+   "niveau": 3607.300048828125,
+   "chg20": 0.012746047819732764,
+   "chg1": -0.007865962838302876,
    "points": false,
    "date": "22/12",
    "asie": false
   },
   {
    "label": "EUR/USD",
-   "niveau": 1.0702054500579834,
-   "chg20": -0.018889167080219704,
-   "chg1": 0.002011940834251158,
+   "niveau": 1.0706638097763062,
+   "chg20": -0.018468965814195437,
+   "chg1": 0.0024410938636363344,
    "points": false,
    "date": "22/12",
    "asie": false
@@ -455,7 +455,7 @@
   "vix": 17.350000381469727,
   "spy5": 0.06173055462006727,
   "spy_dd": -0.061628624402957466,
-  "spy24": 0.23772884051375143
+  "spy24": 0.23772858388092288
  },
  "agenda": [
   {
@@ -473,120 +473,120 @@
   {
    "sector": "Défense",
    "ret20": 0.13271667404045434,
-   "news": 130.62270065764804,
-   "score": 4.864714672408542,
+   "news": 142.75434067311136,
+   "score": 4.856875871575318,
    "label": "haussière",
    "driver": "militaire"
   },
   {
    "sector": "Télécoms",
    "ret20": 0.11530417992048125,
-   "news": 2.409968595938146,
-   "score": 1.3541114848169655,
+   "news": 2.3472675483574235,
+   "score": 1.3456535974366404,
    "label": "haussière",
    "driver": "sécuritaire"
   },
   {
    "sector": "Aéronautique",
    "ret20": 0.07308584613945672,
-   "news": 26.110042412397984,
-   "score": 1.2841294848693596,
+   "news": 30.148847557698172,
+   "score": 1.3179875460758428,
    "label": "haussière",
    "driver": "militaire"
   },
   {
    "sector": "Technologie",
-   "ret20": 0.103945702830472,
-   "news": -0.17605162248442308,
-   "score": 1.1091437448005028,
+   "ret20": 0.1036276230880332,
+   "news": -0.8072566180210037,
+   "score": 1.0881155240680593,
    "label": "haussière",
    "driver": "militaire"
   },
   {
    "sector": "Énergie",
    "ret20": 0.03470889733550396,
-   "news": 40.85562663363481,
-   "score": 1.0489846940688214,
+   "news": 44.99542450834697,
+   "score": 1.05259377812597,
    "label": "haussière",
    "driver": "militaire"
   },
   {
    "sector": "Automobile",
    "ret20": 0.052914839096312595,
-   "news": -6.718318185525076,
-   "score": 0.13664481292677477,
+   "news": -7.13539935993781,
+   "score": 0.13948515505243747,
    "label": "neutre",
    "driver": "sécuritaire"
   },
   {
    "sector": "Industrie",
    "ret20": 0.0114001305382623,
-   "news": 1.3268221476940463,
-   "score": -0.3172137931827425,
+   "news": 1.907625048069184,
+   "score": -0.30931908544923603,
    "label": "neutre",
    "driver": "militaire"
   },
   {
    "sector": "Immobilier",
    "ret20": 0.014702014067985821,
-   "news": -4.792484852191744,
-   "score": -0.41937460907179236,
+   "news": -5.209566026604477,
+   "score": -0.42105931916651174,
    "label": "neutre",
    "driver": "sécuritaire"
   },
   {
    "sector": "Services publics",
    "ret20": 0.00671859193905467,
-   "news": -1.164938300321635,
-   "score": -0.45415900725797415,
+   "news": -1.486399601566378,
+   "score": -0.4616424128613831,
    "label": "neutre",
    "driver": "sécuritaire"
   },
   {
    "sector": "Matériaux",
    "ret20": -0.022212234374755547,
-   "news": 14.064462480913171,
-   "score": -0.5276371694945061,
+   "news": 15.843149456076175,
+   "score": -0.5202821629468968,
    "label": "baissière",
    "driver": "militaire"
   },
   {
    "sector": "Santé",
    "ret20": -0.002882775726341545,
-   "news": -3.5133181855250766,
-   "score": -0.6653291309750827,
+   "news": -3.7053993599378106,
+   "score": -0.664770977275309,
    "label": "baissière",
    "driver": "sécuritaire"
   },
   {
    "sector": "Finance",
-   "ret20": -0.02696622119436721,
-   "news": -14.106791852077532,
-   "score": -1.3136806432681594,
+   "ret20": -0.026907679558256885,
+   "news": -15.57175710127814,
+   "score": -1.3185458519792412,
    "label": "baissière",
    "driver": "militaire"
   },
   {
    "sector": "Grande consommation",
    "ret20": -0.0328780634289527,
-   "news": -14.165125185410865,
-   "score": -1.4086911253335976,
+   "news": -15.630090434611471,
+   "score": -1.4144035950806093,
    "label": "baissière",
    "driver": "militaire"
   },
   {
    "sector": "Consommation",
    "ret20": -0.030362823554993153,
-   "news": -18.160485662098868,
-   "score": -1.4697064119361785,
+   "news": -19.802527874996677,
+   "score": -1.470737063666395,
    "label": "baissière",
    "driver": "militaire"
   },
   {
    "sector": "Luxe",
    "ret20": -0.0937404178296446,
-   "news": -47.86272395385189,
-   "score": -3.2219370033709334,
+   "news": -52.17164394852544,
+   "score": -3.2199510039086876,
    "label": "baissière",
    "driver": "militaire"
   }
@@ -621,8 +621,8 @@
   },
   {
    "tech": "spatial",
-   "z": 4.505566831775168,
-   "m7": 17,
+   "z": 5.1673391938474085,
+   "m7": 19,
    "related": [
     "AIR.PA",
     "BA",
@@ -636,8 +636,8 @@
   },
   {
    "tech": "drones",
-   "z": 4.1689128829351505,
-   "m7": 31,
+   "z": 4.695143120612799,
+   "m7": 34,
    "related": [
     "HO.PA",
     "LMT",
@@ -650,8 +650,8 @@
   },
   {
    "tech": "semi-conducteurs",
-   "z": 3.633215805554081,
-   "m7": 38,
+   "z": 4.1594510459481535,
+   "m7": 42,
    "related": [
     "AAPL",
     "AMD",
@@ -668,8 +668,8 @@
   },
   {
    "tech": "ia",
-   "z": 3.588703669914576,
-   "m7": 78,
+   "z": 3.656521692023199,
+   "m7": 79,
    "related": [
     "AAPL",
     "ADBE",
@@ -773,20 +773,20 @@
  "heat": [
   {
    "cat": "militaire",
-   "s7": 5.2910127261289395,
-   "ratio": 1.019459080861243,
+   "s7": 5.769853474007643,
+   "ratio": 1.1117209169178128,
    "hist": 60
   },
   {
    "cat": "sécuritaire",
-   "s7": 5.657709243420244,
-   "ratio": 1.0290789875441713,
+   "s7": 6.201510511740352,
+   "ratio": 1.1279908323475976,
    "hist": 60
   },
   {
    "cat": "politique",
-   "s7": 5.581795737172283,
-   "ratio": 1.0243058665911877,
+   "s7": 6.07958379165316,
+   "ratio": 1.1156541080053537,
    "hist": 60
   },
   {
@@ -803,26 +803,26 @@
   },
   {
    "cat": "économique",
-   "s7": 53.0,
-   "ratio": 3.5138121546961325,
+   "s7": 55.0,
+   "ratio": 3.6464088397790055,
    "hist": 39
   },
   {
    "cat": "scientifique",
-   "s7": 19.0,
-   "ratio": 2.09366391184573,
+   "s7": 19.5,
+   "ratio": 2.1487603305785123,
    "hist": 39
   },
   {
    "cat": "religieux",
-   "s7": 6.891441621139994,
-   "ratio": 1.1575373626565322,
+   "s7": 7.1622112581120945,
+   "ratio": 1.20301782794941,
    "hist": 60
   },
   {
    "cat": "médiatique",
-   "s7": 6.474157310539837,
-   "ratio": 1.055888441693286,
+   "s7": 6.728539677839426,
+   "ratio": 1.0973763741790994,
    "hist": 60
   }
  ],
@@ -832,15 +832,15 @@
    "name": "Axon Enterprise",
    "sector": "Défense",
    "p": {
-    "1": 0.4932725001332341,
-    "5": 0.4921056776298459,
+    "1": 0.49320826112530625,
+    "5": 0.49251198156000514,
     "20": 0.49048449002218136
    },
    "driver": "militaire",
    "mentions": 0.0,
    "ret5": 0.10218397597462925,
    "volratio": 0.9952150004237399,
-   "attention": 8.380104518728928,
+   "attention": 8.34073707693101,
    "earn": false,
    "spark": [
     1.0,
@@ -910,15 +910,15 @@
    "name": "Leonardo",
    "sector": "Défense",
    "p": {
-    "1": 0.49554666771391565,
-    "5": 0.4959273439720375,
+    "1": 0.49609220568130974,
+    "5": 0.49645874511197663,
     "20": 0.4924460424533595
    },
    "driver": "militaire",
    "mentions": 0.0,
    "ret5": 0.052366077943663214,
    "volratio": 1.3734267020516984,
-   "attention": 7.973354138364797,
+   "attention": 7.807903224809441,
    "earn": false,
    "spark": [
     1.0,
@@ -988,15 +988,15 @@
    "name": "BAE Systems",
    "sector": "Défense",
    "p": {
-    "1": 0.49740081906855427,
-    "5": 0.49985911655634,
+    "1": 0.49796604480789647,
+    "5": 0.499497362062438,
     "20": 0.4997197082949736
    },
    "driver": "militaire",
    "mentions": 0.0,
    "ret5": 0.0,
    "volratio": 1.7624633954651796,
-   "attention": 7.554654435310094,
+   "attention": 7.712106588760472,
    "earn": false,
    "spark": [
     1.0,
@@ -1066,15 +1066,15 @@
    "name": "Robinhood Markets",
    "sector": "Finance",
    "p": {
-    "1": 0.4823700864489308,
-    "5": 0.4833981770742587,
+    "1": 0.48286214090866425,
+    "5": 0.483841685142913,
     "20": 0.49494947524506
    },
    "driver": "militaire",
    "mentions": 0.0,
    "ret5": 0.17800715155786784,
    "volratio": 1.166209960622453,
-   "attention": 7.480697249356762,
+   "attention": 7.5821552324578425,
    "earn": false,
    "spark": [
     1.0,
@@ -1140,97 +1140,19 @@
    ]
   },
   {
-   "ticker": "SN",
-   "name": "SharkNinja",
-   "sector": "Consommation",
-   "p": {
-    "1": 0.5095903214010683,
-    "5": 0.5139125706624398,
-    "20": 0.4998711699795707
-   },
-   "driver": "militaire",
-   "mentions": 0.0,
-   "ret5": -0.031110045071526593,
-   "volratio": 1.4397236838707577,
-   "attention": 7.397185609440179,
-   "earn": false,
-   "spark": [
-    1.0,
-    0.9981123898117507,
-    1.0136021112227838,
-    1.014268306650501,
-    1.0255385644471222,
-    1.028147942825116,
-    1.0263713087317685,
-    1.0269820161120347,
-    1.0547412884612648,
-    1.048190140849843,
-    1.0344215654847062,
-    1.0752831330567798,
-    1.035476346673733,
-    1.0489673970870386,
-    1.1032645270249664,
-    1.096935416317925,
-    1.105707356546031,
-    1.090273207897025,
-    1.1027648804541785,
-    1.0966578066515174,
-    1.1002109901236359,
-    1.1610037796255344,
-    1.1547857297279713,
-    1.1837664168377335,
-    1.1691650124733741,
-    1.217244092513739,
-    1.2054741881463298,
-    1.237785937109254,
-    1.2742060888771116,
-    1.2574950374201226,
-    1.2598822941791599,
-    1.2221852396033188,
-    1.2568843300398564,
-    1.2396735472975033,
-    1.2220741787938407,
-    1.2774261746353714,
-    1.2036420660055316,
-    1.1805463310794737,
-    1.2512214147605323,
-    1.2709860031188518,
-    1.2908061642391988,
-    1.2908061642391988,
-    1.3156784485440276,
-    1.3085720815997908,
-    1.33477684147463,
-    1.4215522692324114,
-    1.4323228804582449,
-    1.4585276403330842,
-    1.4669665675619077,
-    1.4154452801443265,
-    1.3820230925157722,
-    1.3703642489578414,
-    1.339273830040873,
-    1.3283366699581103,
-    1.3509327583133803,
-    1.3471574532223052,
-    1.3793027380428764,
-    1.4047302416805203,
-    1.4066178518687698,
-    1.3089051793136492
-   ]
-  },
-  {
    "ticker": "HO.PA",
    "name": "Thales",
    "sector": "Défense",
    "p": {
-    "1": 0.4951768955613908,
-    "5": 0.4968863271485084,
+    "1": 0.49569431996128677,
+    "5": 0.4973726185912413,
     "20": 0.4951142261572946
    },
    "driver": "militaire",
    "mentions": 0.0,
    "ret5": 0.03241247805881686,
    "volratio": 1.2653780554736156,
-   "attention": 7.21895161011797,
+   "attention": 7.055913093625232,
    "earn": false,
    "spark": [
     1.0,
@@ -1296,19 +1218,97 @@
    ]
   },
   {
+   "ticker": "SN",
+   "name": "SharkNinja",
+   "sector": "Consommation",
+   "p": {
+    "1": 0.5110029587251855,
+    "5": 0.5121947016228615,
+    "20": 0.4998711699795707
+   },
+   "driver": "militaire",
+   "mentions": 0.0,
+   "ret5": -0.031110045071526593,
+   "volratio": 1.4397236838707577,
+   "attention": 6.876688993854785,
+   "earn": false,
+   "spark": [
+    1.0,
+    0.9981123898117507,
+    1.0136021112227838,
+    1.014268306650501,
+    1.0255385644471222,
+    1.028147942825116,
+    1.0263713087317685,
+    1.0269820161120347,
+    1.0547412884612648,
+    1.048190140849843,
+    1.0344215654847062,
+    1.0752831330567798,
+    1.035476346673733,
+    1.0489673970870386,
+    1.1032645270249664,
+    1.096935416317925,
+    1.105707356546031,
+    1.090273207897025,
+    1.1027648804541785,
+    1.0966578066515174,
+    1.1002109901236359,
+    1.1610037796255344,
+    1.1547857297279713,
+    1.1837664168377335,
+    1.1691650124733741,
+    1.217244092513739,
+    1.2054741881463298,
+    1.237785937109254,
+    1.2742060888771116,
+    1.2574950374201226,
+    1.2598822941791599,
+    1.2221852396033188,
+    1.2568843300398564,
+    1.2396735472975033,
+    1.2220741787938407,
+    1.2774261746353714,
+    1.2036420660055316,
+    1.1805463310794737,
+    1.2512214147605323,
+    1.2709860031188518,
+    1.2908061642391988,
+    1.2908061642391988,
+    1.3156784485440276,
+    1.3085720815997908,
+    1.33477684147463,
+    1.4215522692324114,
+    1.4323228804582449,
+    1.4585276403330842,
+    1.4669665675619077,
+    1.4154452801443265,
+    1.3820230925157722,
+    1.3703642489578414,
+    1.339273830040873,
+    1.3283366699581103,
+    1.3509327583133803,
+    1.3471574532223052,
+    1.3793027380428764,
+    1.4047302416805203,
+    1.4066178518687698,
+    1.3089051793136492
+   ]
+  },
+  {
    "ticker": "SMCI",
    "name": "Supermicro",
    "sector": "Technologie",
    "p": {
-    "1": 0.48259555051629727,
-    "5": 0.4832415952816951,
+    "1": 0.4814016659065825,
+    "5": 0.4833842482865493,
     "20": 0.4928976283047611
    },
    "driver": "militaire",
    "mentions": 0.0,
    "ret5": 0.2318634117718772,
    "volratio": 0.9663403203343404,
-   "attention": 6.289540807036211,
+   "attention": 6.544835725802967,
    "earn": false,
    "spark": [
     1.0,
@@ -1378,15 +1378,15 @@
    "name": "Dassault Aviation",
    "sector": "Défense",
    "p": {
-    "1": 0.49670156775283997,
-    "5": 0.4991451200606664,
+    "1": 0.4972908588879438,
+    "5": 0.4985248954648579,
     "20": 0.4966085144235199
    },
    "driver": "militaire",
    "mentions": 0.0,
    "ret5": 0.021229067328256024,
    "volratio": 1.2212698875127288,
-   "attention": 6.118263327222164,
+   "attention": 6.4037899621907455,
    "earn": false,
    "spark": [
     1.0,
@@ -1456,2952 +1456,2952 @@
   {
    "ticker": "SN",
    "name": "SharkNinja",
-   "p5": 0.5139125706624398
-  },
-  {
-   "ticker": "AMAT",
-   "name": "Applied Materials",
-   "p5": 0.5094597090151973
-  },
-  {
-   "ticker": "KER.PA",
-   "name": "Kering",
-   "p5": 0.5092713187541189
-  },
-  {
-   "ticker": "WSM",
-   "name": "Williams-Sonoma, Inc.",
-   "p5": 0.509072804963216
-  },
-  {
-   "ticker": "LEN",
-   "name": "Lennar",
-   "p5": 0.508449852393029
+   "p5": 0.5121947016228615
   },
   {
    "ticker": "LYB",
    "name": "LyondellBasell",
-   "p5": 0.5083867541746949
+   "p5": 0.5080934327912432
   },
   {
-   "ticker": "LRCX",
-   "name": "Lam Research",
-   "p5": 0.5077261796554734
+   "ticker": "AMAT",
+   "name": "Applied Materials",
+   "p5": 0.5080727314582121
   },
   {
-   "ticker": "BLDR",
-   "name": "Builders FirstSource, Inc.",
-   "p5": 0.5073120409017513
+   "ticker": "WSM",
+   "name": "Williams-Sonoma, Inc.",
+   "p5": 0.5075291217462771
   },
   {
    "ticker": "LH",
    "name": "Labcorp",
-   "p5": 0.5072301616802117
-  },
-  {
-   "ticker": "CDNS",
-   "name": "Cadence Design Systems",
-   "p5": 0.5071310899707574
+   "p5": 0.5074666684035154
   },
   {
    "ticker": "DOW",
    "name": "Dow Inc.",
-   "p5": 0.5069197062622715
-  },
-  {
-   "ticker": "HRL",
-   "name": "Hormel Foods",
-   "p5": 0.5068785315548181
-  },
-  {
-   "ticker": "TWLO",
-   "name": "Twilio",
-   "p5": 0.5065466868256548
-  },
-  {
-   "ticker": "HUM",
-   "name": "Humana",
-   "p5": 0.5065136280646734
+   "p5": 0.5072369170480607
   },
   {
    "ticker": "DOC",
    "name": "Healthpeak Properties",
-   "p5": 0.5064024732533028
+   "p5": 0.5068629371726916
   },
   {
-   "ticker": "ROST",
-   "name": "Ross Stores",
-   "p5": 0.5058610233238333
+   "ticker": "HUM",
+   "name": "Humana",
+   "p5": 0.5066131390785207
   },
   {
-   "ticker": "CF",
-   "name": "CF Industries",
-   "p5": 0.5058479585029811
+   "ticker": "LEN",
+   "name": "Lennar",
+   "p5": 0.5065953001853004
   },
   {
-   "ticker": "TER",
-   "name": "Teradyne",
-   "p5": 0.5057396845731016
+   "ticker": "KER.PA",
+   "name": "Kering",
+   "p5": 0.5065834255995023
   },
   {
-   "ticker": "CRM",
-   "name": "Salesforce",
-   "p5": 0.5055518927861531
-  },
-  {
-   "ticker": "DGX",
-   "name": "Quest Diagnostics",
-   "p5": 0.5054685185534465
-  },
-  {
-   "ticker": "ZBRA",
-   "name": "Zebra Technologies",
-   "p5": 0.5053754191174689
-  },
-  {
-   "ticker": "MRK",
-   "name": "Merck",
-   "p5": 0.5053486502409719
-  },
-  {
-   "ticker": "Q",
-   "name": "Qnity Electronics",
-   "p5": 0.5052397158578701
-  },
-  {
-   "ticker": "INCY",
-   "name": "Incyte",
-   "p5": 0.5052358548425812
-  },
-  {
-   "ticker": "FAST",
-   "name": "Fastenal",
-   "p5": 0.505231635440541
-  },
-  {
-   "ticker": "MAR",
-   "name": "Marriott International",
-   "p5": 0.505231635440541
-  },
-  {
-   "ticker": "RVTY",
-   "name": "Revvity",
-   "p5": 0.5051843876692862
-  },
-  {
-   "ticker": "DVA",
-   "name": "DaVita",
-   "p5": 0.5050434159888267
-  },
-  {
-   "ticker": "GL",
-   "name": "Globe Life",
-   "p5": 0.5050418057750282
-  },
-  {
-   "ticker": "CTVA",
-   "name": "Corteva, Inc.",
-   "p5": 0.5049255803839141
-  },
-  {
-   "ticker": "CLX",
-   "name": "Clorox",
-   "p5": 0.5049105058826
-  },
-  {
-   "ticker": "OR.PA",
-   "name": "L'Oréal",
-   "p5": 0.5049060505007917
+   "ticker": "HRL",
+   "name": "Hormel Foods",
+   "p5": 0.5060880249834554
   },
   {
    "ticker": "INTC",
    "name": "Intel",
-   "p5": 0.5048674295077531
+   "p5": 0.5059560963445158
+  },
+  {
+   "ticker": "ROST",
+   "name": "Ross Stores",
+   "p5": 0.5056916117649588
+  },
+  {
+   "ticker": "DGX",
+   "name": "Quest Diagnostics",
+   "p5": 0.5056807788657869
+  },
+  {
+   "ticker": "CF",
+   "name": "CF Industries",
+   "p5": 0.5056434562920674
+  },
+  {
+   "ticker": "RVTY",
+   "name": "Revvity",
+   "p5": 0.5055946018722808
+  },
+  {
+   "ticker": "TWLO",
+   "name": "Twilio",
+   "p5": 0.5055822059966353
   },
   {
    "ticker": "FIX",
    "name": "Comfort Systems USA",
-   "p5": 0.5048237610995668
+   "p5": 0.5055810955397628
   },
   {
-   "ticker": "AMGN",
-   "name": "Amgen",
-   "p5": 0.5048051449068047
+   "ticker": "ZBRA",
+   "name": "Zebra Technologies",
+   "p5": 0.5055361152151145
   },
   {
-   "ticker": "GWW",
-   "name": "W. W. Grainger",
-   "p5": 0.5048051449068047
+   "ticker": "BLDR",
+   "name": "Builders FirstSource, Inc.",
+   "p5": 0.5054615731489167
   },
   {
-   "ticker": "EW",
-   "name": "Edwards Lifesciences",
-   "p5": 0.5047655894051704
+   "ticker": "CDNS",
+   "name": "Cadence Design Systems",
+   "p5": 0.5052940637991062
   },
   {
-   "ticker": "EXPD",
-   "name": "Expeditors International",
-   "p5": 0.5047041918299682
+   "ticker": "Q",
+   "name": "Qnity Electronics",
+   "p5": 0.5052594605276182
   },
   {
-   "ticker": "NVR",
-   "name": "NVR, Inc.",
-   "p5": 0.5046482276262338
+   "ticker": "FAST",
+   "name": "Fastenal",
+   "p5": 0.5051895352718576
   },
   {
-   "ticker": "NDSN",
-   "name": "Nordson Corporation",
-   "p5": 0.5046168902754642
+   "ticker": "MAR",
+   "name": "Marriott International",
+   "p5": 0.5050797599933518
   },
   {
-   "ticker": "EQIX",
-   "name": "Equinix",
-   "p5": 0.5043943904599463
+   "ticker": "DVA",
+   "name": "DaVita",
+   "p5": 0.5050221355864323
   },
   {
-   "ticker": "WST",
-   "name": "West Pharmaceutical Services",
-   "p5": 0.5043780666579348
+   "ticker": "LRCX",
+   "name": "Lam Research",
+   "p5": 0.5049304991387216
   },
   {
    "ticker": "ADM",
    "name": "Archer Daniels Midland",
-   "p5": 0.5043673860682045
+   "p5": 0.5048990259805645
+  },
+  {
+   "ticker": "EXPD",
+   "name": "Expeditors International",
+   "p5": 0.5048497308676392
+  },
+  {
+   "ticker": "OR.PA",
+   "name": "L'Oréal",
+   "p5": 0.504754083209776
+  },
+  {
+   "ticker": "EQIX",
+   "name": "Equinix",
+   "p5": 0.5047288064798016
   },
   {
    "ticker": "A",
    "name": "Agilent Technologies",
-   "p5": 0.5043597830701699
+   "p5": 0.504721018399954
   },
   {
-   "ticker": "VTRS",
-   "name": "Viatris",
-   "p5": 0.5042226995701071
+   "ticker": "GWW",
+   "name": "W. W. Grainger",
+   "p5": 0.5047040654635131
+  },
+  {
+   "ticker": "AMGN",
+   "name": "Amgen",
+   "p5": 0.5046550016078284
+  },
+  {
+   "ticker": "GL",
+   "name": "Globe Life",
+   "p5": 0.5046521538169635
+  },
+  {
+   "ticker": "NDSN",
+   "name": "Nordson Corporation",
+   "p5": 0.5045973666616351
+  },
+  {
+   "ticker": "INCY",
+   "name": "Incyte",
+   "p5": 0.5044409873060266
   },
   {
    "ticker": "DRI",
    "name": "Darden Restaurants",
-   "p5": 0.5041541074850603
+   "p5": 0.5043914881546311
   },
   {
-   "ticker": "KEYS",
-   "name": "Keysight Technologies",
-   "p5": 0.5041257655111862
+   "ticker": "CRM",
+   "name": "Salesforce",
+   "p5": 0.5043173105472831
   },
   {
-   "ticker": "EXR",
-   "name": "Extra Space Storage",
-   "p5": 0.5039598883994373
+   "ticker": "EW",
+   "name": "Edwards Lifesciences",
+   "p5": 0.5042603520253233
   },
   {
-   "ticker": "COHR",
-   "name": "Coherent Corp.",
-   "p5": 0.503852780746278
+   "ticker": "CTVA",
+   "name": "Corteva, Inc.",
+   "p5": 0.5040884534234583
   },
   {
-   "ticker": "IP",
-   "name": "International Paper",
-   "p5": 0.5038085772392016
-  },
-  {
-   "ticker": "ASML",
-   "name": "ASML",
-   "p5": 0.5037430467942227
-  },
-  {
-   "ticker": "STT",
-   "name": "State Street Corporation",
-   "p5": 0.503729534971829
-  },
-  {
-   "ticker": "FIS",
-   "name": "Fidelity National Information Services",
-   "p5": 0.5036798586943458
-  },
-  {
-   "ticker": "IFF",
-   "name": "International Flavors & Fragrances",
-   "p5": 0.5036746681688452
-  },
-  {
-   "ticker": "MET",
-   "name": "MetLife",
-   "p5": 0.5036520839485861
-  },
-  {
-   "ticker": "BDX",
-   "name": "Becton Dickinson",
-   "p5": 0.5035765930328407
-  },
-  {
-   "ticker": "ABI.BR",
-   "name": "AB InBev",
-   "p5": 0.5035551418462724
-  },
-  {
-   "ticker": "CBOE",
-   "name": "Cboe Global Markets",
-   "p5": 0.5035451638150421
-  },
-  {
-   "ticker": "EBAY",
-   "name": "eBay Inc.",
-   "p5": 0.5035257826986363
-  },
-  {
-   "ticker": "RF",
-   "name": "Regions Financial Corporation",
-   "p5": 0.5034853754707034
-  },
-  {
-   "ticker": "MDLZ",
-   "name": "Mondelez International",
-   "p5": 0.5034154824487983
-  },
-  {
-   "ticker": "MSI",
-   "name": "Motorola Solutions",
-   "p5": 0.5032833833561061
-  },
-  {
-   "ticker": "KMB",
-   "name": "Kimberly-Clark",
-   "p5": 0.5032639592171532
-  },
-  {
-   "ticker": "IEX",
-   "name": "IDEX Corporation",
-   "p5": 0.5032451347039552
-  },
-  {
-   "ticker": "DD",
-   "name": "DuPont",
-   "p5": 0.5032084751075444
-  },
-  {
-   "ticker": "CRL",
-   "name": "Charles River Laboratories",
-   "p5": 0.5032070940611197
-  },
-  {
-   "ticker": "CFG",
-   "name": "Citizens Financial Group",
-   "p5": 0.5031811106424873
-  },
-  {
-   "ticker": "CAH",
-   "name": "Cardinal Health",
-   "p5": 0.5030860262797244
-  },
-  {
-   "ticker": "KEY",
-   "name": "KeyCorp",
-   "p5": 0.5030677462968659
-  },
-  {
-   "ticker": "PKG",
-   "name": "Packaging Corporation of America",
-   "p5": 0.502944917056727
-  },
-  {
-   "ticker": "FDXF",
-   "name": "FedEx Freight",
-   "p5": 0.5029326822838244
-  },
-  {
-   "ticker": "VZ",
-   "name": "Verizon",
-   "p5": 0.5029116141430685
-  },
-  {
-   "ticker": "CSX",
-   "name": "CSX Corporation",
-   "p5": 0.5028898395507616
-  },
-  {
-   "ticker": "SYF",
-   "name": "Synchrony Financial",
-   "p5": 0.5028369131354378
-  },
-  {
-   "ticker": "CHD",
-   "name": "Church & Dwight",
-   "p5": 0.5028140491410096
-  },
-  {
-   "ticker": "IBE.MC",
-   "name": "Iberdrola",
-   "p5": 0.5027918855389474
-  },
-  {
-   "ticker": "STZ",
-   "name": "Constellation Brands",
-   "p5": 0.5027872737338329
-  },
-  {
-   "ticker": "KO",
-   "name": "Coca-Cola",
-   "p5": 0.5027850691945873
-  },
-  {
-   "ticker": "FCX",
-   "name": "Freeport-McMoRan",
-   "p5": 0.5027812656834311
-  },
-  {
-   "ticker": "JNJ",
-   "name": "Johnson & Johnson",
-   "p5": 0.5027562871475796
-  },
-  {
-   "ticker": "VRTX",
-   "name": "Vertex Pharmaceuticals",
-   "p5": 0.5027323953157166
-  },
-  {
-   "ticker": "MTD",
-   "name": "Mettler Toledo",
-   "p5": 0.5026645283833396
-  },
-  {
-   "ticker": "KDP",
-   "name": "Keurig Dr Pepper",
-   "p5": 0.502634992862323
+   "ticker": "VTRS",
+   "name": "Viatris",
+   "p5": 0.5040876911097745
   },
   {
    "ticker": "MPWR",
    "name": "Monolithic Power Systems",
-   "p5": 0.5025967692957906
+   "p5": 0.503978142353008
   },
   {
-   "ticker": "KIM",
-   "name": "Kimco Realty",
-   "p5": 0.5025866302674811
+   "ticker": "MRK",
+   "name": "Merck",
+   "p5": 0.5039183145744031
   },
   {
-   "ticker": "GRMN",
-   "name": "Garmin",
-   "p5": 0.5025679059936436
+   "ticker": "IFF",
+   "name": "International Flavors & Fragrances",
+   "p5": 0.503902332599479
   },
   {
-   "ticker": "DE",
-   "name": "Deere",
-   "p5": 0.5025496471924898
+   "ticker": "EXR",
+   "name": "Extra Space Storage",
+   "p5": 0.5038869097102692
   },
   {
-   "ticker": "CNC",
-   "name": "Centene Corporation",
-   "p5": 0.502547889263504
+   "ticker": "ASML",
+   "name": "ASML",
+   "p5": 0.5037886857989028
   },
   {
-   "ticker": "LYV",
-   "name": "Live Nation Entertainment",
-   "p5": 0.502486050215598
+   "ticker": "RF",
+   "name": "Regions Financial Corporation",
+   "p5": 0.503770351759653
   },
   {
-   "ticker": "WAB",
-   "name": "Wabtec",
-   "p5": 0.5024584470662756
+   "ticker": "MET",
+   "name": "MetLife",
+   "p5": 0.5037348473448734
   },
   {
-   "ticker": "BF-B",
-   "name": "Brown–Forman",
-   "p5": 0.502455000596214
+   "ticker": "EBAY",
+   "name": "eBay Inc.",
+   "p5": 0.5037279454775099
   },
   {
-   "ticker": "SNPS",
-   "name": "Synopsys",
-   "p5": 0.5024502231917679
+   "ticker": "MDLZ",
+   "name": "Mondelez International",
+   "p5": 0.5035731352359314
   },
   {
-   "ticker": "WAT",
-   "name": "Waters Corporation",
-   "p5": 0.5024070414226716
+   "ticker": "TER",
+   "name": "Teradyne",
+   "p5": 0.5035202016919298
   },
   {
-   "ticker": "WELL",
-   "name": "Welltower",
-   "p5": 0.5023703138455375
+   "ticker": "WST",
+   "name": "West Pharmaceutical Services",
+   "p5": 0.5035086066545889
   },
   {
-   "ticker": "CL",
-   "name": "Colgate-Palmolive",
-   "p5": 0.5023607192689657
+   "ticker": "ABI.BR",
+   "name": "AB InBev",
+   "p5": 0.503504192071419
   },
   {
-   "ticker": "EIX",
-   "name": "Edison International",
-   "p5": 0.5023550670756162
+   "ticker": "STT",
+   "name": "State Street Corporation",
+   "p5": 0.5034212213184013
   },
   {
-   "ticker": "HONA",
-   "name": "Honeywell Aerospace",
-   "p5": 0.5023300662085028
-  },
-  {
-   "ticker": "BNY",
-   "name": "BNY Mellon",
-   "p5": 0.5023099281476113
-  },
-  {
-   "ticker": "CPAY",
-   "name": "Corpay",
-   "p5": 0.5022771026114305
-  },
-  {
-   "ticker": "YUM",
-   "name": "Yum! Brands",
-   "p5": 0.50225101233344
-  },
-  {
-   "ticker": "LVS",
-   "name": "Las Vegas Sands",
-   "p5": 0.5022479953167324
-  },
-  {
-   "ticker": "DAL",
-   "name": "Delta Air Lines",
-   "p5": 0.5022451942295929
-  },
-  {
-   "ticker": "UAL",
-   "name": "United Airlines Holdings",
-   "p5": 0.5022321315471123
-  },
-  {
-   "ticker": "MTB",
-   "name": "M&T Bank",
-   "p5": 0.5022268983475853
-  },
-  {
-   "ticker": "GNRC",
-   "name": "Generac",
-   "p5": 0.5021772881685169
+   "ticker": "IEX",
+   "name": "IDEX Corporation",
+   "p5": 0.503405632061207
   },
   {
    "ticker": "GLW",
    "name": "Corning Inc.",
-   "p5": 0.5021629297538981
+   "p5": 0.5033740475636609
   },
   {
-   "ticker": "VRSN",
-   "name": "Verisign",
-   "p5": 0.502159766466213
+   "ticker": "BDX",
+   "name": "Becton Dickinson",
+   "p5": 0.5033687075478047
   },
   {
-   "ticker": "BAYN.DE",
-   "name": "Bayer",
-   "p5": 0.5021236739748419
+   "ticker": "KEY",
+   "name": "KeyCorp",
+   "p5": 0.5033126919577531
   },
   {
-   "ticker": "MAS",
-   "name": "Masco",
-   "p5": 0.502112660239453
+   "ticker": "VZ",
+   "name": "Verizon",
+   "p5": 0.5032829721551401
   },
   {
-   "ticker": "FDX",
-   "name": "FedEx",
-   "p5": 0.5020997225545153
+   "ticker": "CRL",
+   "name": "Charles River Laboratories",
+   "p5": 0.5032592519922263
   },
   {
-   "ticker": "AIZ",
-   "name": "Assurant",
-   "p5": 0.5020894536873599
+   "ticker": "SYF",
+   "name": "Synchrony Financial",
+   "p5": 0.5032131644908127
   },
   {
-   "ticker": "UNP",
-   "name": "Union Pacific",
-   "p5": 0.5020820337321293
+   "ticker": "KDP",
+   "name": "Keurig Dr Pepper",
+   "p5": 0.5032130819123246
   },
   {
-   "ticker": "PPG",
-   "name": "PPG Industries",
-   "p5": 0.5020602078949231
+   "ticker": "KEYS",
+   "name": "Keysight Technologies",
+   "p5": 0.5031957794412838
+  },
+  {
+   "ticker": "CSX",
+   "name": "CSX Corporation",
+   "p5": 0.5031732106786605
+  },
+  {
+   "ticker": "JNJ",
+   "name": "Johnson & Johnson",
+   "p5": 0.5031506225408893
+  },
+  {
+   "ticker": "CNC",
+   "name": "Centene Corporation",
+   "p5": 0.5031476146920433
+  },
+  {
+   "ticker": "CHD",
+   "name": "Church & Dwight",
+   "p5": 0.5031198965225118
+  },
+  {
+   "ticker": "NVR",
+   "name": "NVR, Inc.",
+   "p5": 0.5030424609519275
+  },
+  {
+   "ticker": "DD",
+   "name": "DuPont",
+   "p5": 0.5030144293191676
+  },
+  {
+   "ticker": "GRMN",
+   "name": "Garmin",
+   "p5": 0.5029830987322691
+  },
+  {
+   "ticker": "KO",
+   "name": "Coca-Cola",
+   "p5": 0.5029234206400732
+  },
+  {
+   "ticker": "MTD",
+   "name": "Mettler Toledo",
+   "p5": 0.5028825583942743
+  },
+  {
+   "ticker": "IP",
+   "name": "International Paper",
+   "p5": 0.5028635645228238
+  },
+  {
+   "ticker": "CBOE",
+   "name": "Cboe Global Markets",
+   "p5": 0.5027740658780241
+  },
+  {
+   "ticker": "CFG",
+   "name": "Citizens Financial Group",
+   "p5": 0.5027630797410022
+  },
+  {
+   "ticker": "KIM",
+   "name": "Kimco Realty",
+   "p5": 0.5027012417250543
+  },
+  {
+   "ticker": "KMB",
+   "name": "Kimberly-Clark",
+   "p5": 0.5026697184008292
+  },
+  {
+   "ticker": "GNRC",
+   "name": "Generac",
+   "p5": 0.5026461438645647
   },
   {
    "ticker": "HLT",
    "name": "Hilton Worldwide",
-   "p5": 0.5020541980415691
+   "p5": 0.5025921525707524
   },
   {
-   "ticker": "KLAC",
-   "name": "KLA Corporation",
-   "p5": 0.5020404191656244
+   "ticker": "DE",
+   "name": "Deere",
+   "p5": 0.5025477407872526
   },
   {
-   "ticker": "UCG.MI",
-   "name": "UniCredit",
-   "p5": 0.5019853398449776
-  },
-  {
-   "ticker": "AAPL",
-   "name": "Apple",
-   "p5": 0.5019724602536275
-  },
-  {
-   "ticker": "MCK",
-   "name": "McKesson",
-   "p5": 0.5019598728224305
-  },
-  {
-   "ticker": "ALV.DE",
-   "name": "Allianz",
-   "p5": 0.501910636543333
-  },
-  {
-   "ticker": "REGN",
-   "name": "Regeneron Pharmaceuticals",
-   "p5": 0.5018862933214479
-  },
-  {
-   "ticker": "TSN",
-   "name": "Tyson Foods",
-   "p5": 0.5018784864645366
+   "ticker": "PKG",
+   "name": "Packaging Corporation of America",
+   "p5": 0.5024977587741204
   },
   {
    "ticker": "PG",
    "name": "Procter & Gamble",
-   "p5": 0.5018730088383095
+   "p5": 0.5023711607789619
   },
   {
-   "ticker": "BBY",
-   "name": "Best Buy",
-   "p5": 0.5018592404544029
+   "ticker": "MSI",
+   "name": "Motorola Solutions",
+   "p5": 0.5023422335670812
   },
   {
-   "ticker": "USB",
-   "name": "U.S. Bancorp",
-   "p5": 0.5018473226467393
+   "ticker": "CLX",
+   "name": "Clorox",
+   "p5": 0.50232010067538
   },
   {
-   "ticker": "DHI",
-   "name": "D. R. Horton",
-   "p5": 0.5018376109662995
+   "ticker": "IBE.MC",
+   "name": "Iberdrola",
+   "p5": 0.5023066255661464
   },
   {
-   "ticker": "HBAN",
-   "name": "Huntington Bancshares",
-   "p5": 0.5018127295548218
+   "ticker": "WAB",
+   "name": "Wabtec",
+   "p5": 0.5022841799485759
   },
   {
-   "ticker": "SYY",
-   "name": "Sysco",
-   "p5": 0.50178176267927
-  },
-  {
-   "ticker": "STLAP.PA",
-   "name": "Stellantis",
-   "p5": 0.5017470655261628
-  },
-  {
-   "ticker": "ENEL.MI",
-   "name": "Enel",
-   "p5": 0.501746354894177
-  },
-  {
-   "ticker": "RCL",
-   "name": "Royal Caribbean Group",
-   "p5": 0.5017256098838758
-  },
-  {
-   "ticker": "WYNN",
-   "name": "Wynn Resorts",
-   "p5": 0.5017237884879764
-  },
-  {
-   "ticker": "FITB",
-   "name": "Fifth Third Bancorp",
-   "p5": 0.50169710076618
-  },
-  {
-   "ticker": "SWKS",
-   "name": "Skyworks Solutions",
-   "p5": 0.5016927264481083
+   "ticker": "CAH",
+   "name": "Cardinal Health",
+   "p5": 0.5022817969427398
   },
   {
    "ticker": "ABNB",
    "name": "Airbnb",
-   "p5": 0.5016651163533713
+   "p5": 0.5022607766163455
   },
   {
-   "ticker": "ALL",
-   "name": "Allstate",
-   "p5": 0.501660043105931
+   "ticker": "MCK",
+   "name": "McKesson",
+   "p5": 0.5022451073180664
   },
   {
-   "ticker": "VIE.PA",
-   "name": "Veolia",
-   "p5": 0.5016572318223447
+   "ticker": "MTB",
+   "name": "M&T Bank",
+   "p5": 0.502232607954112
   },
   {
-   "ticker": "TMO",
-   "name": "Thermo Fisher",
-   "p5": 0.5016555641064043
+   "ticker": "MAS",
+   "name": "Masco",
+   "p5": 0.502192290404827
   },
   {
-   "ticker": "IQV",
-   "name": "IQVIA",
-   "p5": 0.5016144120331109
+   "ticker": "UNP",
+   "name": "Union Pacific",
+   "p5": 0.502191904562933
   },
   {
-   "ticker": "JCI",
-   "name": "Johnson Controls",
-   "p5": 0.5016045876366466
+   "ticker": "BNY",
+   "name": "BNY Mellon",
+   "p5": 0.5021908179243972
   },
   {
-   "ticker": "LLY",
-   "name": "Eli Lilly",
-   "p5": 0.5015949066340836
+   "ticker": "FDXF",
+   "name": "FedEx Freight",
+   "p5": 0.5021832211251297
   },
   {
-   "ticker": "NKE",
-   "name": "Nike",
-   "p5": 0.5015800711866047
-  },
-  {
-   "ticker": "WDC",
-   "name": "Western Digital",
-   "p5": 0.5015687012889952
-  },
-  {
-   "ticker": "CINF",
-   "name": "Cincinnati Financial",
-   "p5": 0.5015135559275606
-  },
-  {
-   "ticker": "MO",
-   "name": "Altria",
-   "p5": 0.5015076919075041
-  },
-  {
-   "ticker": "MMM",
-   "name": "3M",
-   "p5": 0.5014936800583745
-  },
-  {
-   "ticker": "HON",
-   "name": "Honeywell",
-   "p5": 0.5014297438964853
+   "ticker": "BBY",
+   "name": "Best Buy",
+   "p5": 0.5021753937235117
   },
   {
    "ticker": "URI",
    "name": "United Rentals",
-   "p5": 0.5014272835247647
+   "p5": 0.5021342990792104
   },
   {
-   "ticker": "ABBN.SW",
-   "name": "ABB",
-   "p5": 0.5014177475228593
+   "ticker": "AAPL",
+   "name": "Apple",
+   "p5": 0.502110240544297
   },
   {
-   "ticker": "HST",
-   "name": "Host Hotels & Resorts",
-   "p5": 0.5014075208717191
+   "ticker": "VRTX",
+   "name": "Vertex Pharmaceuticals",
+   "p5": 0.5021034692100427
   },
   {
-   "ticker": "PFE",
-   "name": "Pfizer",
-   "p5": 0.5013778265253933
+   "ticker": "FIS",
+   "name": "Fidelity National Information Services",
+   "p5": 0.502079596841239
+  },
+  {
+   "ticker": "FCX",
+   "name": "Freeport-McMoRan",
+   "p5": 0.5020554458260985
+  },
+  {
+   "ticker": "EIX",
+   "name": "Edison International",
+   "p5": 0.5020459688012863
+  },
+  {
+   "ticker": "HONA",
+   "name": "Honeywell Aerospace",
+   "p5": 0.5020435094721731
+  },
+  {
+   "ticker": "WAT",
+   "name": "Waters Corporation",
+   "p5": 0.5020200029433486
+  },
+  {
+   "ticker": "WDC",
+   "name": "Western Digital",
+   "p5": 0.5020182813241341
+  },
+  {
+   "ticker": "STZ",
+   "name": "Constellation Brands",
+   "p5": 0.5019530566676099
+  },
+  {
+   "ticker": "AIZ",
+   "name": "Assurant",
+   "p5": 0.5019445913325499
+  },
+  {
+   "ticker": "ALL",
+   "name": "Allstate",
+   "p5": 0.5019181825347804
+  },
+  {
+   "ticker": "LYV",
+   "name": "Live Nation Entertainment",
+   "p5": 0.5018957833336501
+  },
+  {
+   "ticker": "YUM",
+   "name": "Yum! Brands",
+   "p5": 0.5017838136627372
+  },
+  {
+   "ticker": "WELL",
+   "name": "Welltower",
+   "p5": 0.501771314646463
+  },
+  {
+   "ticker": "LVS",
+   "name": "Las Vegas Sands",
+   "p5": 0.5017209664430617
+  },
+  {
+   "ticker": "BF-B",
+   "name": "Brown–Forman",
+   "p5": 0.5016924654704873
   },
   {
    "ticker": "SWK",
    "name": "Stanley Black & Decker",
-   "p5": 0.5013088118310779
+   "p5": 0.5016904582021372
   },
   {
-   "ticker": "NOW",
-   "name": "ServiceNow",
-   "p5": 0.5012824146207326
+   "ticker": "SWKS",
+   "name": "Skyworks Solutions",
+   "p5": 0.5016851024916925
+  },
+  {
+   "ticker": "CL",
+   "name": "Colgate-Palmolive",
+   "p5": 0.5016597824401919
+  },
+  {
+   "ticker": "VRSN",
+   "name": "Verisign",
+   "p5": 0.5016468161408568
+  },
+  {
+   "ticker": "SNPS",
+   "name": "Synopsys",
+   "p5": 0.5015859375943862
+  },
+  {
+   "ticker": "ENEL.MI",
+   "name": "Enel",
+   "p5": 0.5015317384875295
+  },
+  {
+   "ticker": "ALV.DE",
+   "name": "Allianz",
+   "p5": 0.5014980421462529
+  },
+  {
+   "ticker": "FDX",
+   "name": "FedEx",
+   "p5": 0.5014465665393678
+  },
+  {
+   "ticker": "COHR",
+   "name": "Coherent Corp.",
+   "p5": 0.5014362637446789
+  },
+  {
+   "ticker": "UAL",
+   "name": "United Airlines Holdings",
+   "p5": 0.5014181021471624
+  },
+  {
+   "ticker": "TSN",
+   "name": "Tyson Foods",
+   "p5": 0.5013872442739977
   },
   {
    "ticker": "LULU",
    "name": "Lululemon Athletica",
-   "p5": 0.5012561802335699
+   "p5": 0.5013473186725781
   },
   {
-   "ticker": "BAS.DE",
-   "name": "BASF",
-   "p5": 0.5012475145454369
+   "ticker": "UCG.MI",
+   "name": "UniCredit",
+   "p5": 0.5013332524047232
   },
   {
-   "ticker": "BEN",
-   "name": "Franklin Resources",
-   "p5": 0.5012379234939456
+   "ticker": "VIE.PA",
+   "name": "Veolia",
+   "p5": 0.5013310430011524
   },
   {
-   "ticker": "COF",
-   "name": "Capital One",
-   "p5": 0.5012152127762076
+   "ticker": "REGN",
+   "name": "Regeneron Pharmaceuticals",
+   "p5": 0.5013225524397722
   },
   {
-   "ticker": "EME",
-   "name": "Emcor",
-   "p5": 0.5012150894228953
+   "ticker": "HBAN",
+   "name": "Huntington Bancshares",
+   "p5": 0.5013219030343442
   },
   {
-   "ticker": "NTRS",
-   "name": "Northern Trust",
-   "p5": 0.501165444623441
-  },
-  {
-   "ticker": "NI",
-   "name": "NiSource",
-   "p5": 0.501143976605502
-  },
-  {
-   "ticker": "ADP",
-   "name": "Automatic Data Processing",
-   "p5": 0.5011421169320335
-  },
-  {
-   "ticker": "FTV",
-   "name": "Fortive",
-   "p5": 0.501137992262304
-  },
-  {
-   "ticker": "PUB.PA",
-   "name": "Publicis",
-   "p5": 0.5011243933821334
-  },
-  {
-   "ticker": "TTE.PA",
-   "name": "TotalEnergies",
-   "p5": 0.5010908992307656
-  },
-  {
-   "ticker": "IRM",
-   "name": "Iron Mountain",
-   "p5": 0.5010801925395536
-  },
-  {
-   "ticker": "EVRG",
-   "name": "Evergy",
-   "p5": 0.5010760216675493
-  },
-  {
-   "ticker": "IR",
-   "name": "Ingersoll Rand",
-   "p5": 0.5010701732090777
-  },
-  {
-   "ticker": "LUV",
-   "name": "Southwest Airlines",
-   "p5": 0.5010680676524134
-  },
-  {
-   "ticker": "ENGI.PA",
-   "name": "Engie",
-   "p5": 0.5010363340154425
-  },
-  {
-   "ticker": "TRV",
-   "name": "Travelers Companies (The)",
-   "p5": 0.5009797700957686
-  },
-  {
-   "ticker": "TFC",
-   "name": "Truist Financial",
-   "p5": 0.5009616828989635
-  },
-  {
-   "ticker": "VLTO",
-   "name": "Veralto",
-   "p5": 0.5009181631385605
-  },
-  {
-   "ticker": "DXCM",
-   "name": "Dexcom",
-   "p5": 0.5008943815779675
-  },
-  {
-   "ticker": "DLR",
-   "name": "Digital Realty",
-   "p5": 0.5008796350887743
-  },
-  {
-   "ticker": "AI.PA",
-   "name": "Air Liquide",
-   "p5": 0.5008634233883864
-  },
-  {
-   "ticker": "RTX",
-   "name": "RTX",
-   "p5": 0.5008451287159627
-  },
-  {
-   "ticker": "AD.AS",
-   "name": "Ahold Delhaize",
-   "p5": 0.5008373937043786
-  },
-  {
-   "ticker": "AWK",
-   "name": "American Water Works",
-   "p5": 0.5008290228458979
-  },
-  {
-   "ticker": "RACE.MI",
-   "name": "Ferrari",
-   "p5": 0.5008237581782324
-  },
-  {
-   "ticker": "CS.PA",
-   "name": "AXA",
-   "p5": 0.5008235491572872
-  },
-  {
-   "ticker": "COIN",
-   "name": "Coinbase",
-   "p5": 0.500823312158856
-  },
-  {
-   "ticker": "IT",
-   "name": "Gartner",
-   "p5": 0.5008216170918669
-  },
-  {
-   "ticker": "DB1.DE",
-   "name": "Deutsche Börse",
-   "p5": 0.5008187671710967
-  },
-  {
-   "ticker": "GE",
-   "name": "GE Aerospace",
-   "p5": 0.5008041338893006
-  },
-  {
-   "ticker": "AEP",
-   "name": "American Electric Power",
-   "p5": 0.5008017871124865
-  },
-  {
-   "ticker": "ICE",
-   "name": "Intercontinental Exchange",
-   "p5": 0.500801451113255
-  },
-  {
-   "ticker": "RL",
-   "name": "Ralph Lauren Corporation",
-   "p5": 0.5007883027996058
-  },
-  {
-   "ticker": "RHM.DE",
-   "name": "Rheinmetall",
-   "p5": 0.5007857822980084
-  },
-  {
-   "ticker": "CASY",
-   "name": "Casey's",
-   "p5": 0.5007736460058133
-  },
-  {
-   "ticker": "NCLH",
-   "name": "Norwegian Cruise Line Holdings",
-   "p5": 0.5007672925617359
-  },
-  {
-   "ticker": "BIIB",
-   "name": "Biogen",
-   "p5": 0.5007262547085002
-  },
-  {
-   "ticker": "BRK-B",
-   "name": "Berkshire Hathaway",
-   "p5": 0.5007243834474038
-  },
-  {
-   "ticker": "AMCR",
-   "name": "Amcor",
-   "p5": 0.5006819446909394
-  },
-  {
-   "ticker": "MU",
-   "name": "Micron Technology",
-   "p5": 0.5006769304960504
-  },
-  {
-   "ticker": "ERIE",
-   "name": "Erie Indemnity",
-   "p5": 0.5006680960974332
-  },
-  {
-   "ticker": "AC.PA",
-   "name": "Accor",
-   "p5": 0.5006593212197912
-  },
-  {
-   "ticker": "NDA-FI.HE",
-   "name": "Nordea",
-   "p5": 0.5005998663278506
-  },
-  {
-   "ticker": "ODFL",
-   "name": "Old Dominion",
-   "p5": 0.5005998663278506
-  },
-  {
-   "ticker": "TGT",
-   "name": "Target Corporation",
-   "p5": 0.5005964795416812
-  },
-  {
-   "ticker": "BNP.PA",
-   "name": "BNP Paribas",
-   "p5": 0.5005803843064891
-  },
-  {
-   "ticker": "ETR",
-   "name": "Entergy",
-   "p5": 0.5005665690595483
+   "ticker": "PPG",
+   "name": "PPG Industries",
+   "p5": 0.5013187675272349
   },
   {
    "ticker": "ADBE",
    "name": "Adobe",
-   "p5": 0.5005431613581863
+   "p5": 0.5012588590190656
   },
   {
-   "ticker": "PHM",
-   "name": "PulteGroup",
-   "p5": 0.5005412985979214
+   "ticker": "BAYN.DE",
+   "name": "Bayer",
+   "p5": 0.5012574196094358
+  },
+  {
+   "ticker": "KLAC",
+   "name": "KLA Corporation",
+   "p5": 0.5012552594033927
+  },
+  {
+   "ticker": "TMO",
+   "name": "Thermo Fisher",
+   "p5": 0.5012190810047453
+  },
+  {
+   "ticker": "DHI",
+   "name": "D. R. Horton",
+   "p5": 0.5011771853961507
+  },
+  {
+   "ticker": "IT",
+   "name": "Gartner",
+   "p5": 0.5011768952142911
+  },
+  {
+   "ticker": "IQV",
+   "name": "IQVIA",
+   "p5": 0.5011683814730808
+  },
+  {
+   "ticker": "WYNN",
+   "name": "Wynn Resorts",
+   "p5": 0.5011672081836274
+  },
+  {
+   "ticker": "ADP",
+   "name": "Automatic Data Processing",
+   "p5": 0.501161030068724
+  },
+  {
+   "ticker": "RCL",
+   "name": "Royal Caribbean Group",
+   "p5": 0.5011126772638731
+  },
+  {
+   "ticker": "CASY",
+   "name": "Casey's",
+   "p5": 0.5010690192486247
+  },
+  {
+   "ticker": "CPAY",
+   "name": "Corpay",
+   "p5": 0.5010458752964183
+  },
+  {
+   "ticker": "ABBN.SW",
+   "name": "ABB",
+   "p5": 0.5010308567599594
+  },
+  {
+   "ticker": "RTX",
+   "name": "RTX",
+   "p5": 0.5010266619681978
+  },
+  {
+   "ticker": "AD.AS",
+   "name": "Ahold Delhaize",
+   "p5": 0.501020978699692
+  },
+  {
+   "ticker": "ENGI.PA",
+   "name": "Engie",
+   "p5": 0.5010154710725554
+  },
+  {
+   "ticker": "JCI",
+   "name": "Johnson Controls",
+   "p5": 0.5009992781944316
+  },
+  {
+   "ticker": "BRK-B",
+   "name": "Berkshire Hathaway",
+   "p5": 0.5009847917520941
+  },
+  {
+   "ticker": "LLY",
+   "name": "Eli Lilly",
+   "p5": 0.5009845687276173
+  },
+  {
+   "ticker": "BAS.DE",
+   "name": "BASF",
+   "p5": 0.5009672587330254
+  },
+  {
+   "ticker": "CS.PA",
+   "name": "AXA",
+   "p5": 0.5009459778781212
+  },
+  {
+   "ticker": "SYY",
+   "name": "Sysco",
+   "p5": 0.5009402481445436
+  },
+  {
+   "ticker": "RACE.MI",
+   "name": "Ferrari",
+   "p5": 0.5009329874270619
+  },
+  {
+   "ticker": "PFE",
+   "name": "Pfizer",
+   "p5": 0.5008996091970053
+  },
+  {
+   "ticker": "AWK",
+   "name": "American Water Works",
+   "p5": 0.5008917781195849
+  },
+  {
+   "ticker": "CINF",
+   "name": "Cincinnati Financial",
+   "p5": 0.500872976770468
   },
   {
    "ticker": "FICO",
    "name": "Fair Isaac",
-   "p5": 0.5005403257261852
+   "p5": 0.5008706503245841
   },
   {
-   "ticker": "SJM",
-   "name": "J.M. Smucker Company (The)",
-   "p5": 0.5005368935850292
-  },
-  {
-   "ticker": "ABBV",
-   "name": "AbbVie",
-   "p5": 0.5005344522815
-  },
-  {
-   "ticker": "INTU",
-   "name": "Intuit",
-   "p5": 0.5005287264223295
-  },
-  {
-   "ticker": "KMI",
-   "name": "Kinder Morgan",
-   "p5": 0.50051827314785
-  },
-  {
-   "ticker": "PNC",
-   "name": "PNC Financial Services",
-   "p5": 0.5005162159778808
-  },
-  {
-   "ticker": "WDAY",
-   "name": "Workday, Inc.",
-   "p5": 0.5005048998810538
-  },
-  {
-   "ticker": "NESN.SW",
-   "name": "Nestlé",
-   "p5": 0.5004980506746058
-  },
-  {
-   "ticker": "CTAS",
-   "name": "Cintas",
-   "p5": 0.5004908766117562
-  },
-  {
-   "ticker": "AME",
-   "name": "Ametek",
-   "p5": 0.5004905612652707
-  },
-  {
-   "ticker": "OMC",
-   "name": "Omnicom Group",
-   "p5": 0.5004867253396342
-  },
-  {
-   "ticker": "LMT",
-   "name": "Lockheed Martin",
-   "p5": 0.50046144955063
-  },
-  {
-   "ticker": "SPG",
-   "name": "Simon Property Group",
-   "p5": 0.5004395467577103
-  },
-  {
-   "ticker": "VRT",
-   "name": "Vertiv",
-   "p5": 0.5004335270468911
-  },
-  {
-   "ticker": "DPZ",
-   "name": "Domino's",
-   "p5": 0.5004296404458125
-  },
-  {
-   "ticker": "UNH",
-   "name": "UnitedHealth",
-   "p5": 0.5004089398708423
-  },
-  {
-   "ticker": "EMR",
-   "name": "Emerson Electric",
-   "p5": 0.5003859933162791
-  },
-  {
-   "ticker": "EL.PA",
-   "name": "EssilorLuxottica",
-   "p5": 0.5003737419558971
-  },
-  {
-   "ticker": "VTR",
-   "name": "Ventas",
-   "p5": 0.5003659751342743
-  },
-  {
-   "ticker": "PFG",
-   "name": "Principal Financial Group",
-   "p5": 0.500363586796325
-  },
-  {
-   "ticker": "EL",
-   "name": "Estée Lauder Companies (The)",
-   "p5": 0.5003582918743356
-  },
-  {
-   "ticker": "TT",
-   "name": "Trane Technologies",
-   "p5": 0.5003453802485716
-  },
-  {
-   "ticker": "AMT",
-   "name": "American Tower",
-   "p5": 0.500334035280067
-  },
-  {
-   "ticker": "AIR.PA",
-   "name": "Airbus",
-   "p5": 0.5003247715524975
-  },
-  {
-   "ticker": "CME",
-   "name": "CME Group",
-   "p5": 0.5003198812692355
-  },
-  {
-   "ticker": "APD",
-   "name": "Air Products",
-   "p5": 0.500308273923288
-  },
-  {
-   "ticker": "SOLV",
-   "name": "Solventum",
-   "p5": 0.5003040510000313
-  },
-  {
-   "ticker": "ES",
-   "name": "Eversource Energy",
-   "p5": 0.500304011519286
-  },
-  {
-   "ticker": "SBUX",
-   "name": "Starbucks",
-   "p5": 0.5002921759925186
-  },
-  {
-   "ticker": "BAX",
-   "name": "Baxter International",
-   "p5": 0.500288254134416
-  },
-  {
-   "ticker": "GIS",
-   "name": "General Mills",
-   "p5": 0.5002789819726272
-  },
-  {
-   "ticker": "IVZ",
-   "name": "Invesco",
-   "p5": 0.5002663205904685
-  },
-  {
-   "ticker": "PSA",
-   "name": "Public Storage",
-   "p5": 0.5002511072499458
-  },
-  {
-   "ticker": "DHL.DE",
-   "name": "DHL Group",
-   "p5": 0.5002317890153296
-  },
-  {
-   "ticker": "J",
-   "name": "Jacobs Solutions",
-   "p5": 0.500224149179531
-  },
-  {
-   "ticker": "LR.PA",
-   "name": "Legrand",
-   "p5": 0.5002128838281903
-  },
-  {
-   "ticker": "CVS",
-   "name": "CVS Health",
-   "p5": 0.5001909024708571
-  },
-  {
-   "ticker": "WTW",
-   "name": "Willis Towers Watson",
-   "p5": 0.5001733194818132
-  },
-  {
-   "ticker": "COST",
-   "name": "Costco",
-   "p5": 0.5001683122699867
-  },
-  {
-   "ticker": "CSCO",
-   "name": "Cisco",
-   "p5": 0.5001610323976511
-  },
-  {
-   "ticker": "STLD",
-   "name": "Steel Dynamics",
-   "p5": 0.5001569812634168
-  },
-  {
-   "ticker": "NSC",
-   "name": "Norfolk Southern",
-   "p5": 0.500149054792778
-  },
-  {
-   "ticker": "IBKR",
-   "name": "Interactive Brokers",
-   "p5": 0.5001306901856717
-  },
-  {
-   "ticker": "ITX.MC",
-   "name": "Inditex",
-   "p5": 0.5001199175839139
-  },
-  {
-   "ticker": "SAF.PA",
-   "name": "Safran",
-   "p5": 0.5001055377081601
-  },
-  {
-   "ticker": "UPS",
-   "name": "UPS",
-   "p5": 0.5000941168637876
-  },
-  {
-   "ticker": "UDR",
-   "name": "UDR, Inc.",
-   "p5": 0.5000727753462054
-  },
-  {
-   "ticker": "NOVN.SW",
-   "name": "Novartis",
-   "p5": 0.5000595886054716
-  },
-  {
-   "ticker": "TROW",
-   "name": "T. Rowe Price",
-   "p5": 0.5000353213090033
-  },
-  {
-   "ticker": "BLK",
-   "name": "BlackRock",
-   "p5": 0.5000226135542741
-  },
-  {
-   "ticker": "CDW",
-   "name": "CDW Corporation",
-   "p5": 0.5000188223589047
-  },
-  {
-   "ticker": "AMZN",
-   "name": "Amazon",
-   "p5": 0.5000040466727363
+   "ticker": "BNP.PA",
+   "name": "BNP Paribas",
+   "p5": 0.5008619013903741
   },
   {
    "ticker": "TDY",
    "name": "Teledyne Technologies",
-   "p5": 0.500001526294262
+   "p5": 0.5008431872055544
   },
   {
-   "ticker": "ED",
-   "name": "Consolidated Edison",
-   "p5": 0.49997722583605086
+   "ticker": "NTRS",
+   "name": "Northern Trust",
+   "p5": 0.5008420836442903
   },
   {
-   "ticker": "ECL",
-   "name": "Ecolab",
-   "p5": 0.4999597957340795
+   "ticker": "TFC",
+   "name": "Truist Financial",
+   "p5": 0.5007799711731332
   },
   {
-   "ticker": "TAP",
-   "name": "Molson Coors Beverage Company",
-   "p5": 0.4999591015920118
+   "ticker": "HON",
+   "name": "Honeywell",
+   "p5": 0.5007795407959227
   },
   {
-   "ticker": "NDAQ",
-   "name": "Nasdaq, Inc.",
-   "p5": 0.4999314998650253
+   "ticker": "HST",
+   "name": "Host Hotels & Resorts",
+   "p5": 0.5007713963443466
   },
   {
-   "ticker": "AVY",
-   "name": "Avery Dennison",
-   "p5": 0.4999229870837917
+   "ticker": "COF",
+   "name": "Capital One",
+   "p5": 0.5007699032008814
   },
   {
-   "ticker": "GILD",
-   "name": "Gilead",
-   "p5": 0.49987600778605673
+   "ticker": "NKE",
+   "name": "Nike",
+   "p5": 0.500769183665329
   },
   {
-   "ticker": "BA.L",
-   "name": "BAE Systems",
-   "p5": 0.49985911655634
+   "ticker": "WDAY",
+   "name": "Workday, Inc.",
+   "p5": 0.5007666551354966
   },
   {
-   "ticker": "AEE",
-   "name": "Ameren",
-   "p5": 0.4998489954547675
+   "ticker": "FITB",
+   "name": "Fifth Third Bancorp",
+   "p5": 0.5007651042847366
   },
   {
-   "ticker": "SIE.DE",
-   "name": "Siemens",
-   "p5": 0.4998192644398486
+   "ticker": "MO",
+   "name": "Altria",
+   "p5": 0.5007145940074902
   },
   {
-   "ticker": "GEN",
-   "name": "Gen Digital",
-   "p5": 0.4998077817583976
-  },
-  {
-   "ticker": "STE",
-   "name": "Steris",
-   "p5": 0.49980582665423356
-  },
-  {
-   "ticker": "MA",
-   "name": "Mastercard",
-   "p5": 0.49976655922355756
-  },
-  {
-   "ticker": "WMT",
-   "name": "Walmart",
-   "p5": 0.49974327353068015
-  },
-  {
-   "ticker": "HAS",
-   "name": "Hasbro",
-   "p5": 0.49973798314246304
-  },
-  {
-   "ticker": "ETN",
-   "name": "Eaton Corporation",
-   "p5": 0.4997270902999012
-  },
-  {
-   "ticker": "DOV",
-   "name": "Dover Corporation",
-   "p5": 0.4997085737690637
-  },
-  {
-   "ticker": "MLM",
-   "name": "Martin Marietta Materials",
-   "p5": 0.49970759359080247
-  },
-  {
-   "ticker": "SAAB-B.ST",
-   "name": "Saab",
-   "p5": 0.49969945652493986
-  },
-  {
-   "ticker": "BSX",
-   "name": "Boston Scientific",
-   "p5": 0.4996901317899807
-  },
-  {
-   "ticker": "DLTR",
-   "name": "Dollar Tree",
-   "p5": 0.49968240883547704
-  },
-  {
-   "ticker": "MCD",
-   "name": "McDonald's",
-   "p5": 0.4996803731570309
-  },
-  {
-   "ticker": "XOM",
-   "name": "Exxon Mobil",
-   "p5": 0.4996562991738358
-  },
-  {
-   "ticker": "PH",
-   "name": "Parker Hannifin",
-   "p5": 0.4996540898043318
-  },
-  {
-   "ticker": "AJG",
-   "name": "Arthur J. Gallagher & Co.",
-   "p5": 0.4996494774246708
-  },
-  {
-   "ticker": "FERG",
-   "name": "Ferguson Enterprises",
-   "p5": 0.49961009257223155
-  },
-  {
-   "ticker": "BP.L",
-   "name": "BP",
-   "p5": 0.49959265978412115
-  },
-  {
-   "ticker": "PCG",
-   "name": "PG&E Corporation",
-   "p5": 0.49959159520911567
-  },
-  {
-   "ticker": "ULTA",
-   "name": "Ulta Beauty",
-   "p5": 0.49959141388166634
-  },
-  {
-   "ticker": "UBSG.SW",
-   "name": "UBS",
-   "p5": 0.4995853329580771
-  },
-  {
-   "ticker": "RNO.PA",
-   "name": "Renault",
-   "p5": 0.49954783952259474
-  },
-  {
-   "ticker": "ANET",
-   "name": "Arista Networks",
-   "p5": 0.4995103504754667
-  },
-  {
-   "ticker": "P",
-   "name": "Everpure",
-   "p5": 0.4995103504754667
-  },
-  {
-   "ticker": "MNST",
-   "name": "Monster Beverage",
-   "p5": 0.4995077022611914
-  },
-  {
-   "ticker": "DIS",
-   "name": "Disney",
-   "p5": 0.49950579740670553
-  },
-  {
-   "ticker": "WRB",
-   "name": "W. R. Berkley Corporation",
-   "p5": 0.49950207152109366
-  },
-  {
-   "ticker": "SW",
-   "name": "Smurfit Westrock",
-   "p5": 0.49948732506549115
-  },
-  {
-   "ticker": "HII",
-   "name": "Huntington Ingalls Industries",
-   "p5": 0.49948295238037915
+   "ticker": "PUB.PA",
+   "name": "Publicis",
+   "p5": 0.5006946438673504
   },
   {
    "ticker": "PWR",
    "name": "Quanta Services",
-   "p5": 0.49948265153804094
+   "p5": 0.5006673237131987
   },
   {
-   "ticker": "DG.PA",
-   "name": "Vinci",
-   "p5": 0.49947335652183245
+   "ticker": "USB",
+   "name": "U.S. Bancorp",
+   "p5": 0.5006627581969683
   },
   {
-   "ticker": "GD",
-   "name": "General Dynamics",
-   "p5": 0.49947048862220306
+   "ticker": "LUV",
+   "name": "Southwest Airlines",
+   "p5": 0.5006151056756281
   },
   {
-   "ticker": "TRGP",
-   "name": "Targa Resources",
-   "p5": 0.49945414787867715
+   "ticker": "VRT",
+   "name": "Vertiv",
+   "p5": 0.5006062273524943
   },
   {
-   "ticker": "DG",
-   "name": "Dollar General",
-   "p5": 0.4994529967764854
+   "ticker": "ERIE",
+   "name": "Erie Indemnity",
+   "p5": 0.5005955071029415
   },
   {
-   "ticker": "ELV",
-   "name": "Elevance Health",
-   "p5": 0.4994232422036682
+   "ticker": "MMM",
+   "name": "3M",
+   "p5": 0.5005951527614687
   },
   {
-   "ticker": "HSIC",
-   "name": "Henry Schein",
-   "p5": 0.49942165402867916
+   "ticker": "BIIB",
+   "name": "Biogen",
+   "p5": 0.5005845413923162
   },
   {
-   "ticker": "PLD",
-   "name": "Prologis",
-   "p5": 0.499419094768146
+   "ticker": "NOW",
+   "name": "ServiceNow",
+   "p5": 0.5005810976158103
   },
   {
-   "ticker": "ENI.MI",
-   "name": "Eni",
-   "p5": 0.49940264087740127
+   "ticker": "EME",
+   "name": "Emcor",
+   "p5": 0.5005739984071542
   },
   {
-   "ticker": "RI.PA",
-   "name": "Pernod Ricard",
-   "p5": 0.499399506957787
+   "ticker": "LMT",
+   "name": "Lockheed Martin",
+   "p5": 0.5005466061291001
   },
   {
-   "ticker": "DECK",
-   "name": "Deckers Brands",
-   "p5": 0.49939469453019836
+   "ticker": "TTE.PA",
+   "name": "TotalEnergies",
+   "p5": 0.5005353478396551
   },
   {
-   "ticker": "CPRT",
-   "name": "Copart",
-   "p5": 0.49938802576842356
+   "ticker": "DAL",
+   "name": "Delta Air Lines",
+   "p5": 0.5004956070420081
+  },
+  {
+   "ticker": "DPZ",
+   "name": "Domino's",
+   "p5": 0.500482744312522
+  },
+  {
+   "ticker": "OMC",
+   "name": "Omnicom Group",
+   "p5": 0.5004593560101113
+  },
+  {
+   "ticker": "DLR",
+   "name": "Digital Realty",
+   "p5": 0.500447513910697
+  },
+  {
+   "ticker": "DXCM",
+   "name": "Dexcom",
+   "p5": 0.5004357507418171
+  },
+  {
+   "ticker": "EVRG",
+   "name": "Evergy",
+   "p5": 0.500408684541954
+  },
+  {
+   "ticker": "EL",
+   "name": "Estée Lauder Companies (The)",
+   "p5": 0.5004080387502192
+  },
+  {
+   "ticker": "NSC",
+   "name": "Norfolk Southern",
+   "p5": 0.5003797366117393
+  },
+  {
+   "ticker": "VTR",
+   "name": "Ventas",
+   "p5": 0.5003765915482835
+  },
+  {
+   "ticker": "EMR",
+   "name": "Emerson Electric",
+   "p5": 0.5003674836038919
+  },
+  {
+   "ticker": "ABBV",
+   "name": "AbbVie",
+   "p5": 0.5003608456439251
+  },
+  {
+   "ticker": "NCLH",
+   "name": "Norwegian Cruise Line Holdings",
+   "p5": 0.5003541181235331
+  },
+  {
+   "ticker": "GIS",
+   "name": "General Mills",
+   "p5": 0.5003504232272814
+  },
+  {
+   "ticker": "NOVN.SW",
+   "name": "Novartis",
+   "p5": 0.5003463263901398
+  },
+  {
+   "ticker": "AEP",
+   "name": "American Electric Power",
+   "p5": 0.5003432759100258
+  },
+  {
+   "ticker": "GILD",
+   "name": "Gilead",
+   "p5": 0.500321096377454
+  },
+  {
+   "ticker": "CTAS",
+   "name": "Cintas",
+   "p5": 0.5003080155282715
+  },
+  {
+   "ticker": "AC.PA",
+   "name": "Accor",
+   "p5": 0.5002614657520273
+  },
+  {
+   "ticker": "ETR",
+   "name": "Entergy",
+   "p5": 0.5002543680838719
+  },
+  {
+   "ticker": "ICE",
+   "name": "Intercontinental Exchange",
+   "p5": 0.5002488438071175
+  },
+  {
+   "ticker": "UPS",
+   "name": "UPS",
+   "p5": 0.5002466507011352
+  },
+  {
+   "ticker": "IVZ",
+   "name": "Invesco",
+   "p5": 0.500235340078353
+  },
+  {
+   "ticker": "BAX",
+   "name": "Baxter International",
+   "p5": 0.5002037703674842
+  },
+  {
+   "ticker": "DB1.DE",
+   "name": "Deutsche Börse",
+   "p5": 0.5001982926678934
+  },
+  {
+   "ticker": "IR",
+   "name": "Ingersoll Rand",
+   "p5": 0.5001965876142892
+  },
+  {
+   "ticker": "IRM",
+   "name": "Iron Mountain",
+   "p5": 0.5001954846919597
+  },
+  {
+   "ticker": "RL",
+   "name": "Ralph Lauren Corporation",
+   "p5": 0.5001899026297124
+  },
+  {
+   "ticker": "NI",
+   "name": "NiSource",
+   "p5": 0.5001825967813005
+  },
+  {
+   "ticker": "SOLV",
+   "name": "Solventum",
+   "p5": 0.5001604814784266
+  },
+  {
+   "ticker": "AI.PA",
+   "name": "Air Liquide",
+   "p5": 0.500138194930132
+  },
+  {
+   "ticker": "CDW",
+   "name": "CDW Corporation",
+   "p5": 0.5001260127403118
+  },
+  {
+   "ticker": "MCD",
+   "name": "McDonald's",
+   "p5": 0.5001187125497532
   },
   {
    "ticker": "ROL",
    "name": "Rollins, Inc.",
-   "p5": 0.499376440407785
+   "p5": 0.5001177851929234
   },
   {
-   "ticker": "SHW",
-   "name": "Sherwin-Williams",
-   "p5": 0.4993750212423873
+   "ticker": "UDR",
+   "name": "UDR, Inc.",
+   "p5": 0.500104258907362
   },
   {
-   "ticker": "SU.PA",
-   "name": "Schneider Electric",
-   "p5": 0.49936875198490305
+   "ticker": "KMI",
+   "name": "Kinder Morgan",
+   "p5": 0.5000899245838583
   },
   {
-   "ticker": "OKE",
-   "name": "Oneok",
-   "p5": 0.49932257311538364
+   "ticker": "TRV",
+   "name": "Travelers Companies (The)",
+   "p5": 0.5000848991003223
   },
   {
-   "ticker": "SCHW",
-   "name": "Charles Schwab Corporation",
-   "p5": 0.4993188400261551
+   "ticker": "MNST",
+   "name": "Monster Beverage",
+   "p5": 0.5000531626893769
   },
   {
-   "ticker": "ARGX.BR",
-   "name": "argenx",
-   "p5": 0.49931139644489025
+   "ticker": "GE",
+   "name": "GE Aerospace",
+   "p5": 0.5000362350820331
   },
   {
-   "ticker": "LNT",
-   "name": "Alliant Energy",
-   "p5": 0.49930814084197583
+   "ticker": "AME",
+   "name": "Ametek",
+   "p5": 0.5000223088459699
   },
   {
-   "ticker": "PPL",
-   "name": "PPL Corporation",
-   "p5": 0.4992999636209124
+   "ticker": "CME",
+   "name": "CME Group",
+   "p5": 0.5000122840719393
   },
   {
-   "ticker": "LIN",
-   "name": "Linde",
-   "p5": 0.4992874409518805
+   "ticker": "DHL.DE",
+   "name": "DHL Group",
+   "p5": 0.49999262145365775
   },
   {
-   "ticker": "ALLE",
-   "name": "Allegion",
-   "p5": 0.49927626808018166
+   "ticker": "SBUX",
+   "name": "Starbucks",
+   "p5": 0.49999262145365775
   },
   {
-   "ticker": "BXP",
-   "name": "BXP, Inc.",
-   "p5": 0.49927537995569127
+   "ticker": "STLAP.PA",
+   "name": "Stellantis",
+   "p5": 0.4999781575420043
   },
   {
-   "ticker": "SBAC",
-   "name": "SBA Communications",
-   "p5": 0.499270297557648
+   "ticker": "STLD",
+   "name": "Steel Dynamics",
+   "p5": 0.49997557290643174
   },
   {
-   "ticker": "JBHT",
-   "name": "J.B. Hunt",
-   "p5": 0.4992623266483426
+   "ticker": "AIR.PA",
+   "name": "Airbus",
+   "p5": 0.4999574152873498
   },
   {
-   "ticker": "RMD",
-   "name": "ResMed",
-   "p5": 0.4992320585495437
-  },
-  {
-   "ticker": "SO",
-   "name": "Southern Company",
-   "p5": 0.4992271983289459
-  },
-  {
-   "ticker": "APA",
-   "name": "APA Corporation",
-   "p5": 0.4992154084151181
-  },
-  {
-   "ticker": "ADSK",
-   "name": "Autodesk",
-   "p5": 0.4992137956700789
-  },
-  {
-   "ticker": "MC.PA",
-   "name": "LVMH",
-   "p5": 0.49920293162330637
+   "ticker": "SJM",
+   "name": "J.M. Smucker Company (The)",
+   "p5": 0.49993719067042924
   },
   {
    "ticker": "INGA.AS",
    "name": "ING",
-   "p5": 0.4992006206725258
+   "p5": 0.4999353181834867
   },
   {
-   "ticker": "ARE",
-   "name": "Alexandria Real Estate Equities",
-   "p5": 0.49919869223454605
+   "ticker": "SPG",
+   "name": "Simon Property Group",
+   "p5": 0.49993252364403223
   },
   {
-   "ticker": "NOC",
-   "name": "Northrop Grumman",
-   "p5": 0.499187301619088
+   "ticker": "CSCO",
+   "name": "Cisco",
+   "p5": 0.49991880966784913
   },
   {
-   "ticker": "PNR",
-   "name": "Pentair",
-   "p5": 0.4991675552676343
+   "ticker": "J",
+   "name": "Jacobs Solutions",
+   "p5": 0.4999025544020341
   },
   {
-   "ticker": "LHX",
-   "name": "L3Harris",
-   "p5": 0.499161128391247
+   "ticker": "PNC",
+   "name": "PNC Financial Services",
+   "p5": 0.4999002961639883
   },
   {
-   "ticker": "MDT",
-   "name": "Medtronic",
-   "p5": 0.4991488749982074
+   "ticker": "PSA",
+   "name": "Public Storage",
+   "p5": 0.499896760991585
   },
   {
-   "ticker": "AM.PA",
-   "name": "Dassault Aviation",
-   "p5": 0.4991451200606664
+   "ticker": "GD",
+   "name": "General Dynamics",
+   "p5": 0.4998839601859077
   },
   {
-   "ticker": "BRO",
-   "name": "Brown & Brown",
-   "p5": 0.4991415829494347
+   "ticker": "MA",
+   "name": "Mastercard",
+   "p5": 0.49987496870715903
   },
   {
-   "ticker": "VRSK",
-   "name": "Verisk Analytics",
-   "p5": 0.4991282899182798
+   "ticker": "XOM",
+   "name": "Exxon Mobil",
+   "p5": 0.4998697615807935
   },
   {
-   "ticker": "ITW",
-   "name": "Illinois Tool Works",
-   "p5": 0.4991099026603903
+   "ticker": "INTU",
+   "name": "Intuit",
+   "p5": 0.49986162283972674
   },
   {
-   "ticker": "NWS",
-   "name": "News Corp (Class B)",
-   "p5": 0.49910065017555216
-  },
-  {
-   "ticker": "WY",
-   "name": "Weyerhaeuser",
-   "p5": 0.49909986077273
-  },
-  {
-   "ticker": "MUV2.DE",
-   "name": "Munich Re",
-   "p5": 0.4990983754825713
-  },
-  {
-   "ticker": "GS",
-   "name": "Goldman Sachs",
-   "p5": 0.4990746779931095
-  },
-  {
-   "ticker": "HUBB",
-   "name": "Hubbell Incorporated",
-   "p5": 0.49905435387042674
-  },
-  {
-   "ticker": "TPR",
-   "name": "Tapestry, Inc.",
-   "p5": 0.49903764723676153
-  },
-  {
-   "ticker": "CRH",
-   "name": "CRH plc",
-   "p5": 0.49903623048656515
-  },
-  {
-   "ticker": "FRT",
-   "name": "Federal Realty Investment Trust",
-   "p5": 0.4990231634237186
-  },
-  {
-   "ticker": "DTE.DE",
-   "name": "Deutsche Telekom",
-   "p5": 0.4990203005351521
-  },
-  {
-   "ticker": "GPC",
-   "name": "Genuine Parts Company",
-   "p5": 0.4990176522098498
-  },
-  {
-   "ticker": "DHR",
-   "name": "Danaher Corporation",
-   "p5": 0.4990084722264509
+   "ticker": "ES",
+   "name": "Eversource Energy",
+   "p5": 0.4998530589647006
   },
   {
    "ticker": "PODD",
    "name": "Insulet Corporation",
-   "p5": 0.49899844648668695
+   "p5": 0.49982942381667234
   },
   {
-   "ticker": "EG",
-   "name": "Everest Group",
-   "p5": 0.49899748835689206
+   "ticker": "BEN",
+   "name": "Franklin Resources",
+   "p5": 0.49981499771963595
   },
   {
-   "ticker": "BX",
-   "name": "Blackstone Inc.",
-   "p5": 0.4989951976949046
+   "ticker": "ODFL",
+   "name": "Old Dominion",
+   "p5": 0.4998037904612391
   },
   {
-   "ticker": "SPGI",
-   "name": "S&P Global",
-   "p5": 0.49899083242573
+   "ticker": "NDAQ",
+   "name": "Nasdaq, Inc.",
+   "p5": 0.49979568491174875
   },
   {
-   "ticker": "VMRK",
-   "name": "Vivmark Residential",
-   "p5": 0.49898637130435497
+   "ticker": "BSX",
+   "name": "Boston Scientific",
+   "p5": 0.49979063157506926
   },
   {
-   "ticker": "BALL",
-   "name": "Ball Corporation",
-   "p5": 0.4989815696558247
+   "ticker": "SCHW",
+   "name": "Charles Schwab Corporation",
+   "p5": 0.4997826332878729
   },
   {
-   "ticker": "ADS.DE",
-   "name": "Adidas",
-   "p5": 0.4989761796630957
+   "ticker": "APD",
+   "name": "Air Products",
+   "p5": 0.499764929946881
   },
   {
-   "ticker": "MGM",
-   "name": "MGM Resorts",
-   "p5": 0.4989753414537784
+   "ticker": "ECL",
+   "name": "Ecolab",
+   "p5": 0.49976061232149727
   },
   {
    "ticker": "SAN.PA",
    "name": "Sanofi",
-   "p5": 0.49896937200048264
+   "p5": 0.4997366379310981
   },
   {
-   "ticker": "PM",
-   "name": "Philip Morris International",
-   "p5": 0.4989621014718797
+   "ticker": "LIN",
+   "name": "Linde",
+   "p5": 0.4997334525984545
   },
   {
-   "ticker": "ALGN",
-   "name": "Align Technology",
-   "p5": 0.4989469693853338
+   "ticker": "FTV",
+   "name": "Fortive",
+   "p5": 0.49972892972997446
   },
   {
-   "ticker": "NWSA",
-   "name": "News Corp (Class A)",
-   "p5": 0.4989284070898057
+   "ticker": "UNH",
+   "name": "UnitedHealth",
+   "p5": 0.49972701903234834
   },
   {
-   "ticker": "ML.PA",
-   "name": "Michelin",
-   "p5": 0.4989089480525096
+   "ticker": "AMCR",
+   "name": "Amcor",
+   "p5": 0.49972303408890145
   },
   {
-   "ticker": "MS",
-   "name": "Morgan Stanley",
-   "p5": 0.4989083509273695
+   "ticker": "AEE",
+   "name": "Ameren",
+   "p5": 0.49972116892205004
   },
   {
-   "ticker": "KHC",
-   "name": "Kraft Heinz",
-   "p5": 0.4989016743763542
+   "ticker": "NESN.SW",
+   "name": "Nestlé",
+   "p5": 0.499717633372946
   },
   {
-   "ticker": "LDOS",
-   "name": "Leidos",
-   "p5": 0.4988974484254286
+   "ticker": "DG",
+   "name": "Dollar General",
+   "p5": 0.49971391496936324
+  },
+  {
+   "ticker": "WMT",
+   "name": "Walmart",
+   "p5": 0.4996485828788485
+  },
+  {
+   "ticker": "ITX.MC",
+   "name": "Inditex",
+   "p5": 0.4996469811625377
   },
   {
    "ticker": "WM",
    "name": "Waste Management",
-   "p5": 0.49884937616844094
+   "p5": 0.4996466468753626
   },
   {
-   "ticker": "C",
-   "name": "Citigroup",
-   "p5": 0.4988352357594648
+   "ticker": "TGT",
+   "name": "Target Corporation",
+   "p5": 0.4996331993676614
   },
   {
-   "ticker": "VEEV",
-   "name": "Veeva Systems",
-   "p5": 0.4988122412604487
-  },
-  {
-   "ticker": "BG",
-   "name": "Bunge Global",
-   "p5": 0.49880568469908315
-  },
-  {
-   "ticker": "MAA",
-   "name": "Mid-America Apartment Communities",
-   "p5": 0.498803922866246
-  },
-  {
-   "ticker": "XEL",
-   "name": "Xcel Energy",
-   "p5": 0.4987711750480473
-  },
-  {
-   "ticker": "MSCI",
-   "name": "MSCI",
-   "p5": 0.4987560981398105
-  },
-  {
-   "ticker": "COR",
-   "name": "Cencora",
-   "p5": 0.49874690574782854
-  },
-  {
-   "ticker": "MRSH",
-   "name": "Marsh McLennan",
-   "p5": 0.4987451468904608
-  },
-  {
-   "ticker": "AZN.L",
-   "name": "AstraZeneca",
-   "p5": 0.49874290114728587
-  },
-  {
-   "ticker": "BAC",
-   "name": "Bank of America",
-   "p5": 0.49873471951700005
-  },
-  {
-   "ticker": "DUK",
-   "name": "Duke Energy",
-   "p5": 0.49873222325683975
-  },
-  {
-   "ticker": "IDXX",
-   "name": "Idexx Laboratories",
-   "p5": 0.49871559794784004
-  },
-  {
-   "ticker": "HSBA.L",
-   "name": "HSBC",
-   "p5": 0.4987086995451746
-  },
-  {
-   "ticker": "NEM",
-   "name": "Newmont",
-   "p5": 0.4987074667697216
-  },
-  {
-   "ticker": "DTE",
-   "name": "DTE Energy",
-   "p5": 0.49870198575159325
-  },
-  {
-   "ticker": "VMC",
-   "name": "Vulcan Materials Company",
-   "p5": 0.4986969974958299
-  },
-  {
-   "ticker": "FDS",
-   "name": "FactSet",
-   "p5": 0.49869519571614684
-  },
-  {
-   "ticker": "FLEX",
-   "name": "Flex Ltd.",
-   "p5": 0.49866715644933746
-  },
-  {
-   "ticker": "RR.L",
-   "name": "Rolls-Royce",
-   "p5": 0.49865081479082785
-  },
-  {
-   "ticker": "ABT",
-   "name": "Abbott",
-   "p5": 0.49864988775164315
-  },
-  {
-   "ticker": "KR",
-   "name": "Kroger",
-   "p5": 0.49863122353483796
-  },
-  {
-   "ticker": "CSGP",
-   "name": "CoStar Group",
-   "p5": 0.49862657638984487
-  },
-  {
-   "ticker": "EOG",
-   "name": "EOG Resources",
-   "p5": 0.4986217547078926
-  },
-  {
-   "ticker": "CNP",
-   "name": "CenterPoint Energy",
-   "p5": 0.4986204098569163
-  },
-  {
-   "ticker": "CAP.PA",
-   "name": "Capgemini",
-   "p5": 0.49861747208575813
-  },
-  {
-   "ticker": "TSLA",
-   "name": "Tesla",
-   "p5": 0.4985767281002556
-  },
-  {
-   "ticker": "ON",
-   "name": "ON Semiconductor",
-   "p5": 0.49853557673916093
-  },
-  {
-   "ticker": "WEC",
-   "name": "WEC Energy Group",
-   "p5": 0.4984978512443087
-  },
-  {
-   "ticker": "BBVA.MC",
-   "name": "BBVA",
-   "p5": 0.4984914227766317
-  },
-  {
-   "ticker": "ESS",
-   "name": "Essex Property Trust",
-   "p5": 0.4984899168147256
-  },
-  {
-   "ticker": "DASH",
-   "name": "DoorDash",
-   "p5": 0.49848538301649786
-  },
-  {
-   "ticker": "RJF",
-   "name": "Raymond James Financial",
-   "p5": 0.4984808093024071
-  },
-  {
-   "ticker": "HSY",
-   "name": "Hershey Company (The)",
-   "p5": 0.49847784116101823
-  },
-  {
-   "ticker": "CI",
-   "name": "Cigna",
-   "p5": 0.49847554739379696
-  },
-  {
-   "ticker": "PYPL",
-   "name": "PayPal",
-   "p5": 0.4984690009855383
-  },
-  {
-   "ticker": "D",
-   "name": "Dominion Energy",
-   "p5": 0.49845829951480763
-  },
-  {
-   "ticker": "RSG",
-   "name": "Republic Services",
-   "p5": 0.49843316828413786
-  },
-  {
-   "ticker": "IFX.DE",
-   "name": "Infineon",
-   "p5": 0.49842980766755635
-  },
-  {
-   "ticker": "EXC",
-   "name": "Exelon",
-   "p5": 0.49838103188667987
-  },
-  {
-   "ticker": "BKR",
-   "name": "Baker Hughes",
-   "p5": 0.4983682365614643
-  },
-  {
-   "ticker": "ULVR.L",
-   "name": "Unilever",
-   "p5": 0.4983586714673754
-  },
-  {
-   "ticker": "ACA.PA",
-   "name": "Crédit Agricole",
-   "p5": 0.4983561325975141
-  },
-  {
-   "ticker": "UHS",
-   "name": "Universal Health Services",
-   "p5": 0.49834510703727775
-  },
-  {
-   "ticker": "INVH",
-   "name": "Invitation Homes",
-   "p5": 0.49833305462229005
-  },
-  {
-   "ticker": "REG",
-   "name": "Regency Centers",
-   "p5": 0.4983309520521779
-  },
-  {
-   "ticker": "FFIV",
-   "name": "F5, Inc.",
-   "p5": 0.49832363308612415
-  },
-  {
-   "ticker": "SGO.PA",
-   "name": "Saint-Gobain",
-   "p5": 0.498284134094015
-  },
-  {
-   "ticker": "JPM",
-   "name": "JPMorgan",
-   "p5": 0.4982690766871737
-  },
-  {
-   "ticker": "HCA",
-   "name": "HCA Healthcare",
-   "p5": 0.4982685646868476
-  },
-  {
-   "ticker": "BN.PA",
-   "name": "Danone",
-   "p5": 0.4982666923004949
-  },
-  {
-   "ticker": "AXP",
-   "name": "American Express",
-   "p5": 0.49826595822470193
-  },
-  {
-   "ticker": "APTV",
-   "name": "Aptiv",
-   "p5": 0.49822948775308196
-  },
-  {
-   "ticker": "BR",
-   "name": "Broadridge Financial Solutions",
-   "p5": 0.49822304554264907
-  },
-  {
-   "ticker": "DVN",
-   "name": "Devon Energy",
-   "p5": 0.49819211159064936
-  },
-  {
-   "ticker": "CCI",
-   "name": "Crown Castle",
-   "p5": 0.4981915079006521
-  },
-  {
-   "ticker": "ARES",
-   "name": "Ares Management",
-   "p5": 0.4981873945477115
-  },
-  {
-   "ticker": "ATO",
-   "name": "Atmos Energy",
-   "p5": 0.4981862235704029
-  },
-  {
-   "ticker": "CMG",
-   "name": "Chipotle Mexican Grill",
-   "p5": 0.49818436499803204
-  },
-  {
-   "ticker": "SYK",
-   "name": "Stryker Corporation",
-   "p5": 0.49816946097061987
-  },
-  {
-   "ticker": "FISV",
-   "name": "Fiserv",
-   "p5": 0.49816264177200115
-  },
-  {
-   "ticker": "XYL",
-   "name": "Xylem Inc.",
-   "p5": 0.49812541120181886
-  },
-  {
-   "ticker": "LOW",
-   "name": "Lowe's",
-   "p5": 0.49811550571620955
-  },
-  {
-   "ticker": "PRU",
-   "name": "Prudential Financial",
-   "p5": 0.498098052123508
-  },
-  {
-   "ticker": "T",
-   "name": "AT&T",
-   "p5": 0.49807981184110417
-  },
-  {
-   "ticker": "L",
-   "name": "Loews Corporation",
-   "p5": 0.49807957850970597
-  },
-  {
-   "ticker": "SNA",
-   "name": "Snap-on",
-   "p5": 0.49806787595756297
-  },
-  {
-   "ticker": "NEE",
-   "name": "NextEra Energy",
-   "p5": 0.4980649628935494
-  },
-  {
-   "ticker": "DSY.PA",
-   "name": "Dassault Systèmes",
-   "p5": 0.4980528930220358
-  },
-  {
-   "ticker": "ZBH",
-   "name": "Zimmer Biomet",
-   "p5": 0.4980378294827545
+   "ticker": "COIN",
+   "name": "Coinbase",
+   "p5": 0.49962764372568297
   },
   {
    "ticker": "CRWD",
    "name": "CrowdStrike",
-   "p5": 0.4980375636590364
+   "p5": 0.4996208661285493
   },
   {
-   "ticker": "PGR",
-   "name": "Progressive Corporation",
-   "p5": 0.49801729148558077
+   "ticker": "WTW",
+   "name": "Willis Towers Watson",
+   "p5": 0.4995986180890829
   },
   {
-   "ticker": "CPT",
-   "name": "Camden Property Trust",
-   "p5": 0.4979915388773578
+   "ticker": "AMT",
+   "name": "American Tower",
+   "p5": 0.4995777286124337
   },
   {
-   "ticker": "BMY",
-   "name": "Bristol Myers Squibb",
-   "p5": 0.4979790756280986
+   "ticker": "PCG",
+   "name": "PG&E Corporation",
+   "p5": 0.4995674947155827
   },
   {
-   "ticker": "CHRW",
-   "name": "C.H. Robinson",
-   "p5": 0.4979679697226243
+   "ticker": "MLM",
+   "name": "Martin Marietta Materials",
+   "p5": 0.499564294112529
   },
   {
-   "ticker": "ROP",
-   "name": "Roper Technologies",
-   "p5": 0.4979608120585771
+   "ticker": "COST",
+   "name": "Costco",
+   "p5": 0.4995639266804757
   },
   {
-   "ticker": "CBRE",
-   "name": "CBRE Group",
-   "p5": 0.49795319205418037
+   "ticker": "SO",
+   "name": "Southern Company",
+   "p5": 0.4995586275234521
   },
   {
-   "ticker": "MCO",
-   "name": "Moody's Corporation",
-   "p5": 0.49794436934569636
+   "ticker": "WRB",
+   "name": "W. R. Berkley Corporation",
+   "p5": 0.4995574832818639
   },
   {
-   "ticker": "MKC",
-   "name": "McCormick & Company",
-   "p5": 0.49793719267554204
+   "ticker": "DUK",
+   "name": "Duke Energy",
+   "p5": 0.4995485498662779
   },
   {
-   "ticker": "FE",
-   "name": "FirstEnergy",
-   "p5": 0.4979352295614176
+   "ticker": "LR.PA",
+   "name": "Legrand",
+   "p5": 0.49953941791354245
   },
   {
-   "ticker": "CCL",
-   "name": "Carnival Corporation",
-   "p5": 0.49793352615410985
+   "ticker": "ED",
+   "name": "Consolidated Edison",
+   "p5": 0.4995093159667708
   },
   {
-   "ticker": "HWM",
-   "name": "Howmet Aerospace",
-   "p5": 0.49792206401211003
+   "ticker": "BA.L",
+   "name": "BAE Systems",
+   "p5": 0.499497362062438
   },
   {
-   "ticker": "O",
-   "name": "Realty Income",
-   "p5": 0.49792156134373444
+   "ticker": "HAS",
+   "name": "Hasbro",
+   "p5": 0.4994795878173476
   },
   {
-   "ticker": "V",
-   "name": "Visa",
-   "p5": 0.497900534671827
+   "ticker": "APA",
+   "name": "APA Corporation",
+   "p5": 0.499471120616127
   },
   {
-   "ticker": "WFC",
-   "name": "Wells Fargo",
-   "p5": 0.4978917740357982
+   "ticker": "DHR",
+   "name": "Danaher Corporation",
+   "p5": 0.4994366446333928
   },
   {
-   "ticker": "SAP.DE",
-   "name": "SAP",
-   "p5": 0.4978721283853725
+   "ticker": "NOC",
+   "name": "Northrop Grumman",
+   "p5": 0.49942919611600983
   },
   {
-   "ticker": "GSK.L",
-   "name": "GSK",
-   "p5": 0.4978564875429896
+   "ticker": "ADSK",
+   "name": "Autodesk",
+   "p5": 0.4994277141987755
   },
   {
-   "ticker": "ZTS",
-   "name": "Zoetis",
-   "p5": 0.49785446083430807
+   "ticker": "COR",
+   "name": "Cencora",
+   "p5": 0.4994260800167153
   },
   {
-   "ticker": "PEG",
-   "name": "Public Service Enterprise Group",
-   "p5": 0.49784326268787327
+   "ticker": "VRSK",
+   "name": "Verisk Analytics",
+   "p5": 0.49942599553275724
   },
   {
-   "ticker": "AMP",
-   "name": "Ameriprise Financial",
-   "p5": 0.4978263173589332
+   "ticker": "CPRT",
+   "name": "Copart",
+   "p5": 0.4994169713006971
   },
   {
-   "ticker": "AOS",
-   "name": "A. O. Smith",
-   "p5": 0.4978102055076735
+   "ticker": "SIE.DE",
+   "name": "Siemens",
+   "p5": 0.4994133843768428
   },
   {
-   "ticker": "PAYX",
-   "name": "Paychex",
-   "p5": 0.49780074996635326
+   "ticker": "DIS",
+   "name": "Disney",
+   "p5": 0.4994040398079046
   },
   {
-   "ticker": "VICI",
-   "name": "Vici Properties",
-   "p5": 0.497794652160718
+   "ticker": "TROW",
+   "name": "T. Rowe Price",
+   "p5": 0.4993821659647304
   },
   {
-   "ticker": "CB",
-   "name": "Chubb Limited",
-   "p5": 0.49778202878281336
+   "ticker": "TAP",
+   "name": "Molson Coors Beverage Company",
+   "p5": 0.49936952919494076
   },
   {
-   "ticker": "SRE",
-   "name": "Sempra",
-   "p5": 0.49777909604812504
+   "ticker": "ETN",
+   "name": "Eaton Corporation",
+   "p5": 0.49936628272845074
   },
   {
-   "ticker": "PEP",
-   "name": "PepsiCo",
-   "p5": 0.4977707200395956
+   "ticker": "DOV",
+   "name": "Dover Corporation",
+   "p5": 0.49935617745296124
   },
   {
-   "ticker": "MSFT",
-   "name": "Microsoft",
-   "p5": 0.49772400260245786
+   "ticker": "BP.L",
+   "name": "BP",
+   "p5": 0.49933714756245406
   },
   {
-   "ticker": "JBL",
-   "name": "Jabil",
-   "p5": 0.4976757938740862
+   "ticker": "LHX",
+   "name": "L3Harris",
+   "p5": 0.4993342093566015
   },
   {
-   "ticker": "HD",
-   "name": "Home Depot",
-   "p5": 0.4976532426278073
+   "ticker": "VMRK",
+   "name": "Vivmark Residential",
+   "p5": 0.4993281245594508
   },
   {
-   "ticker": "STMPA.PA",
-   "name": "STMicroelectronics",
-   "p5": 0.4976393504534777
+   "ticker": "FLEX",
+   "name": "Flex Ltd.",
+   "p5": 0.4993106674685945
   },
   {
-   "ticker": "TJX",
-   "name": "TJX Companies",
-   "p5": 0.4976366033780696
+   "ticker": "PLD",
+   "name": "Prologis",
+   "p5": 0.49930780581123363
   },
   {
-   "ticker": "ISP.MI",
-   "name": "Intesa Sanpaolo",
-   "p5": 0.49762952639216557
+   "ticker": "ULTA",
+   "name": "Ulta Beauty",
+   "p5": 0.49929952407659994
   },
   {
-   "ticker": "GEHC",
-   "name": "GE HealthCare",
-   "p5": 0.4976218086911044
+   "ticker": "NDA-FI.HE",
+   "name": "Nordea",
+   "p5": 0.49929596737845056
   },
   {
-   "ticker": "TXT",
-   "name": "Textron",
-   "p5": 0.4976128872254741
+   "ticker": "CSGP",
+   "name": "CoStar Group",
+   "p5": 0.4992824815092216
   },
   {
-   "ticker": "GM",
-   "name": "General Motors",
-   "p5": 0.4976111409941965
+   "ticker": "FFIV",
+   "name": "F5, Inc.",
+   "p5": 0.49926097271530445
   },
   {
-   "ticker": "BA",
-   "name": "Boeing",
-   "p5": 0.49760830978329634
+   "ticker": "TT",
+   "name": "Trane Technologies",
+   "p5": 0.49925784344423185
   },
   {
-   "ticker": "ROK",
-   "name": "Rockwell Automation",
-   "p5": 0.49759969779398666
+   "ticker": "FERG",
+   "name": "Ferguson Enterprises",
+   "p5": 0.4992558146055671
   },
   {
-   "ticker": "NOVO-B.CO",
-   "name": "Novo Nordisk",
-   "p5": 0.4975690043454558
-  },
-  {
-   "ticker": "UBER",
-   "name": "Uber",
-   "p5": 0.49754354755877744
-  },
-  {
-   "ticker": "FANG",
-   "name": "Diamondback Energy",
-   "p5": 0.49742631639570545
-  },
-  {
-   "ticker": "LITE",
-   "name": "Lumentum",
-   "p5": 0.4974178456477041
-  },
-  {
-   "ticker": "MRVL",
-   "name": "Marvell Technology",
-   "p5": 0.4974178456477041
-  },
-  {
-   "ticker": "AON",
-   "name": "Aon plc",
-   "p5": 0.4974061542748183
-  },
-  {
-   "ticker": "CTSH",
-   "name": "Cognizant",
-   "p5": 0.4973989156631959
-  },
-  {
-   "ticker": "NUE",
-   "name": "Nucor",
-   "p5": 0.49737433622690597
-  },
-  {
-   "ticker": "PNW",
-   "name": "Pinnacle West Capital",
-   "p5": 0.4973559038615275
-  },
-  {
-   "ticker": "TYL",
-   "name": "Tyler Technologies",
-   "p5": 0.4973321114376219
-  },
-  {
-   "ticker": "PCAR",
-   "name": "Paccar",
-   "p5": 0.49733181503037793
-  },
-  {
-   "ticker": "TMUS",
-   "name": "T-Mobile",
-   "p5": 0.49732972482116866
-  },
-  {
-   "ticker": "BKNG",
-   "name": "Booking Holdings",
-   "p5": 0.4972993605934198
-  },
-  {
-   "ticker": "HIG",
-   "name": "Hartford (The)",
-   "p5": 0.4972902989525798
-  },
-  {
-   "ticker": "APH",
-   "name": "Amphenol",
-   "p5": 0.4972883086217519
-  },
-  {
-   "ticker": "CVX",
-   "name": "Chevron",
-   "p5": 0.4972841876037476
-  },
-  {
-   "ticker": "CAT",
-   "name": "Caterpillar",
-   "p5": 0.49726667416944426
-  },
-  {
-   "ticker": "AFL",
-   "name": "Aflac",
-   "p5": 0.497244933165374
-  },
-  {
-   "ticker": "ISRG",
-   "name": "Intuitive Surgical",
-   "p5": 0.4972443026233747
-  },
-  {
-   "ticker": "OTIS",
-   "name": "Otis Worldwide",
-   "p5": 0.49723867925251425
-  },
-  {
-   "ticker": "CMS",
-   "name": "CMS Energy",
-   "p5": 0.4972252137653089
-  },
-  {
-   "ticker": "ORLY",
-   "name": "O'Reilly Automotive",
-   "p5": 0.49722372409381654
-  },
-  {
-   "ticker": "GLE.PA",
-   "name": "Société Générale",
-   "p5": 0.49722137965864643
-  },
-  {
-   "ticker": "MBG.DE",
-   "name": "Mercedes-Benz",
-   "p5": 0.4972175999390612
-  },
-  {
-   "ticker": "SHEL.L",
-   "name": "Shell",
-   "p5": 0.49720875139434884
-  },
-  {
-   "ticker": "TDG",
-   "name": "TransDigm Group",
-   "p5": 0.49719638129745614
-  },
-  {
-   "ticker": "LII",
-   "name": "Lennox International",
-   "p5": 0.4971962071796222
-  },
-  {
-   "ticker": "CMCSA",
-   "name": "Comcast",
-   "p5": 0.49718120358874274
-  },
-  {
-   "ticker": "ORA.PA",
-   "name": "Orange",
-   "p5": 0.49717598612348674
-  },
-  {
-   "ticker": "PSX",
-   "name": "Phillips 66",
-   "p5": 0.4971132466382279
-  },
-  {
-   "ticker": "SAN.MC",
-   "name": "Banco Santander",
-   "p5": 0.49709519003291774
-  },
-  {
-   "ticker": "GPN",
-   "name": "Global Payments",
-   "p5": 0.49702735610036963
-  },
-  {
-   "ticker": "ALB",
-   "name": "Albemarle Corporation",
-   "p5": 0.4970175636472005
-  },
-  {
-   "ticker": "ACGL",
-   "name": "Arch Capital Group",
-   "p5": 0.49700381827683465
-  },
-  {
-   "ticker": "NXPI",
-   "name": "NXP Semiconductors",
-   "p5": 0.4969904184897699
-  },
-  {
-   "ticker": "DBK.DE",
-   "name": "Deutsche Bank",
-   "p5": 0.49698337034951945
-  },
-  {
-   "ticker": "EXPE",
-   "name": "Expedia Group",
-   "p5": 0.49696961775680887
-  },
-  {
-   "ticker": "CMI",
-   "name": "Cummins",
-   "p5": 0.49693318686070315
+   "ticker": "HII",
+   "name": "Huntington Ingalls Industries",
+   "p5": 0.49925122240455616
   },
   {
    "ticker": "PANW",
    "name": "Palo Alto Networks",
-   "p5": 0.4969225534734469
+   "p5": 0.4992397917856494
+  },
+  {
+   "ticker": "VLTO",
+   "name": "Veralto",
+   "p5": 0.4992309925571493
+  },
+  {
+   "ticker": "SAF.PA",
+   "name": "Safran",
+   "p5": 0.4992240865696259
+  },
+  {
+   "ticker": "GEN",
+   "name": "Gen Digital",
+   "p5": 0.4992218397493723
+  },
+  {
+   "ticker": "EL.PA",
+   "name": "EssilorLuxottica",
+   "p5": 0.4992106153133644
+  },
+  {
+   "ticker": "CVS",
+   "name": "CVS Health",
+   "p5": 0.4992102613264634
+  },
+  {
+   "ticker": "SBAC",
+   "name": "SBA Communications",
+   "p5": 0.4992048452203424
+  },
+  {
+   "ticker": "AMZN",
+   "name": "Amazon",
+   "p5": 0.4992034409291598
+  },
+  {
+   "ticker": "PM",
+   "name": "Philip Morris International",
+   "p5": 0.4991975654766783
+  },
+  {
+   "ticker": "ENI.MI",
+   "name": "Eni",
+   "p5": 0.4991970484585769
+  },
+  {
+   "ticker": "DLTR",
+   "name": "Dollar Tree",
+   "p5": 0.49919519608101587
+  },
+  {
+   "ticker": "RNO.PA",
+   "name": "Renault",
+   "p5": 0.49915687254459234
+  },
+  {
+   "ticker": "FRT",
+   "name": "Federal Realty Investment Trust",
+   "p5": 0.49915295173123525
+  },
+  {
+   "ticker": "VEEV",
+   "name": "Veeva Systems",
+   "p5": 0.4991442712455872
+  },
+  {
+   "ticker": "LNT",
+   "name": "Alliant Energy",
+   "p5": 0.49912458198527154
+  },
+  {
+   "ticker": "MUV2.DE",
+   "name": "Munich Re",
+   "p5": 0.499096732158291
+  },
+  {
+   "ticker": "HSIC",
+   "name": "Henry Schein",
+   "p5": 0.499088225844369
+  },
+  {
+   "ticker": "SPGI",
+   "name": "S&P Global",
+   "p5": 0.499063125337177
+  },
+  {
+   "ticker": "JBHT",
+   "name": "J.B. Hunt",
+   "p5": 0.49904183565987803
+  },
+  {
+   "ticker": "AVY",
+   "name": "Avery Dennison",
+   "p5": 0.4990369820856028
+  },
+  {
+   "ticker": "DTE.DE",
+   "name": "Deutsche Telekom",
+   "p5": 0.499036288357434
+  },
+  {
+   "ticker": "PHM",
+   "name": "PulteGroup",
+   "p5": 0.4990290050138336
+  },
+  {
+   "ticker": "ARE",
+   "name": "Alexandria Real Estate Equities",
+   "p5": 0.49902732712484216
+  },
+  {
+   "ticker": "BRO",
+   "name": "Brown & Brown",
+   "p5": 0.49902732712484216
+  },
+  {
+   "ticker": "PFG",
+   "name": "Principal Financial Group",
+   "p5": 0.499023820584689
+  },
+  {
+   "ticker": "BLK",
+   "name": "BlackRock",
+   "p5": 0.4990077378786785
+  },
+  {
+   "ticker": "DG.PA",
+   "name": "Vinci",
+   "p5": 0.4989992019815424
+  },
+  {
+   "ticker": "SW",
+   "name": "Smurfit Westrock",
+   "p5": 0.49899726135196937
+  },
+  {
+   "ticker": "LDOS",
+   "name": "Leidos",
+   "p5": 0.4989907764461119
+  },
+  {
+   "ticker": "ELV",
+   "name": "Elevance Health",
+   "p5": 0.4989832741791789
+  },
+  {
+   "ticker": "STE",
+   "name": "Steris",
+   "p5": 0.49898033004623327
+  },
+  {
+   "ticker": "HUBB",
+   "name": "Hubbell Incorporated",
+   "p5": 0.49895931089255063
+  },
+  {
+   "ticker": "UBSG.SW",
+   "name": "UBS",
+   "p5": 0.4989511747129357
+  },
+  {
+   "ticker": "IDXX",
+   "name": "Idexx Laboratories",
+   "p5": 0.49894500367293687
+  },
+  {
+   "ticker": "MU",
+   "name": "Micron Technology",
+   "p5": 0.4989437659223961
+  },
+  {
+   "ticker": "ITW",
+   "name": "Illinois Tool Works",
+   "p5": 0.4989222630745471
+  },
+  {
+   "ticker": "SHW",
+   "name": "Sherwin-Williams",
+   "p5": 0.4989222630745471
+  },
+  {
+   "ticker": "D",
+   "name": "Dominion Energy",
+   "p5": 0.4989169402531655
+  },
+  {
+   "ticker": "XEL",
+   "name": "Xcel Energy",
+   "p5": 0.49891658910322023
+  },
+  {
+   "ticker": "RSG",
+   "name": "Republic Services",
+   "p5": 0.4989107022179181
+  },
+  {
+   "ticker": "RI.PA",
+   "name": "Pernod Ricard",
+   "p5": 0.49888210561465696
+  },
+  {
+   "ticker": "GPC",
+   "name": "Genuine Parts Company",
+   "p5": 0.49887402758803223
+  },
+  {
+   "ticker": "MS",
+   "name": "Morgan Stanley",
+   "p5": 0.49887402758803223
+  },
+  {
+   "ticker": "BXP",
+   "name": "BXP, Inc.",
+   "p5": 0.4988719731122242
+  },
+  {
+   "ticker": "BX",
+   "name": "Blackstone Inc.",
+   "p5": 0.4988700042393088
+  },
+  {
+   "ticker": "MGM",
+   "name": "MGM Resorts",
+   "p5": 0.49886171044166794
+  },
+  {
+   "ticker": "GS",
+   "name": "Goldman Sachs",
+   "p5": 0.4988597415707896
+  },
+  {
+   "ticker": "RHM.DE",
+   "name": "Rheinmetall",
+   "p5": 0.49885044752292557
+  },
+  {
+   "ticker": "IBKR",
+   "name": "Interactive Brokers",
+   "p5": 0.4988482357400216
+  },
+  {
+   "ticker": "C",
+   "name": "Citigroup",
+   "p5": 0.4988395250712528
+  },
+  {
+   "ticker": "ML.PA",
+   "name": "Michelin",
+   "p5": 0.49882898342476406
+  },
+  {
+   "ticker": "ANET",
+   "name": "Arista Networks",
+   "p5": 0.49882831384862386
+  },
+  {
+   "ticker": "P",
+   "name": "Everpure",
+   "p5": 0.49882831384862386
+  },
+  {
+   "ticker": "KR",
+   "name": "Kroger",
+   "p5": 0.49882549402871246
+  },
+  {
+   "ticker": "MC.PA",
+   "name": "LVMH",
+   "p5": 0.4988229979483006
+  },
+  {
+   "ticker": "AZN.L",
+   "name": "AstraZeneca",
+   "p5": 0.4988186045176161
+  },
+  {
+   "ticker": "MAA",
+   "name": "Mid-America Apartment Communities",
+   "p5": 0.49881823382287854
+  },
+  {
+   "ticker": "PH",
+   "name": "Parker Hannifin",
+   "p5": 0.4988127452482862
+  },
+  {
+   "ticker": "DECK",
+   "name": "Deckers Brands",
+   "p5": 0.4988034828511609
+  },
+  {
+   "ticker": "ADS.DE",
+   "name": "Adidas",
+   "p5": 0.49879223743506373
+  },
+  {
+   "ticker": "ABT",
+   "name": "Abbott",
+   "p5": 0.4987811347848396
+  },
+  {
+   "ticker": "MDT",
+   "name": "Medtronic",
+   "p5": 0.4987789137877952
+  },
+  {
+   "ticker": "SAAB-B.ST",
+   "name": "Saab",
+   "p5": 0.4987736189817191
+  },
+  {
+   "ticker": "BR",
+   "name": "Broadridge Financial Solutions",
+   "p5": 0.49877046430295485
+  },
+  {
+   "ticker": "CCL",
+   "name": "Carnival Corporation",
+   "p5": 0.4987587220734699
+  },
+  {
+   "ticker": "ALLE",
+   "name": "Allegion",
+   "p5": 0.49875111379407233
+  },
+  {
+   "ticker": "ON",
+   "name": "ON Semiconductor",
+   "p5": 0.4987343820004846
+  },
+  {
+   "ticker": "DTE",
+   "name": "DTE Energy",
+   "p5": 0.49870806530780604
+  },
+  {
+   "ticker": "FDS",
+   "name": "FactSet",
+   "p5": 0.49870521937277335
+  },
+  {
+   "ticker": "BAC",
+   "name": "Bank of America",
+   "p5": 0.498694127698442
+  },
+  {
+   "ticker": "WEC",
+   "name": "WEC Energy Group",
+   "p5": 0.4986728419394648
+  },
+  {
+   "ticker": "ACA.PA",
+   "name": "Crédit Agricole",
+   "p5": 0.49866167907223935
+  },
+  {
+   "ticker": "SU.PA",
+   "name": "Schneider Electric",
+   "p5": 0.4986558300770936
+  },
+  {
+   "ticker": "VMC",
+   "name": "Vulcan Materials Company",
+   "p5": 0.49865137443155244
+  },
+  {
+   "ticker": "PNR",
+   "name": "Pentair",
+   "p5": 0.49865045544061387
+  },
+  {
+   "ticker": "RMD",
+   "name": "ResMed",
+   "p5": 0.4986401268064714
+  },
+  {
+   "ticker": "BBVA.MC",
+   "name": "BBVA",
+   "p5": 0.49860130847527456
+  },
+  {
+   "ticker": "MRSH",
+   "name": "Marsh McLennan",
+   "p5": 0.4985871162802672
+  },
+  {
+   "ticker": "AJG",
+   "name": "Arthur J. Gallagher & Co.",
+   "p5": 0.49857917973063803
+  },
+  {
+   "ticker": "SGO.PA",
+   "name": "Saint-Gobain",
+   "p5": 0.49856408181897566
+  },
+  {
+   "ticker": "IFX.DE",
+   "name": "Infineon",
+   "p5": 0.4985572521121322
+  },
+  {
+   "ticker": "T",
+   "name": "AT&T",
+   "p5": 0.4985547730922818
+  },
+  {
+   "ticker": "PPL",
+   "name": "PPL Corporation",
+   "p5": 0.49853707151185117
+  },
+  {
+   "ticker": "AM.PA",
+   "name": "Dassault Aviation",
+   "p5": 0.4985248954648579
+  },
+  {
+   "ticker": "CNP",
+   "name": "CenterPoint Energy",
+   "p5": 0.4985230620548292
+  },
+  {
+   "ticker": "NWS",
+   "name": "News Corp (Class B)",
+   "p5": 0.4985047100387709
+  },
+  {
+   "ticker": "OKE",
+   "name": "Oneok",
+   "p5": 0.4984978813155864
+  },
+  {
+   "ticker": "ULVR.L",
+   "name": "Unilever",
+   "p5": 0.49849498901925926
+  },
+  {
+   "ticker": "CRH",
+   "name": "CRH plc",
+   "p5": 0.49848287687579557
+  },
+  {
+   "ticker": "TPR",
+   "name": "Tapestry, Inc.",
+   "p5": 0.4984828106621606
+  },
+  {
+   "ticker": "CMG",
+   "name": "Chipotle Mexican Grill",
+   "p5": 0.49847085691362997
+  },
+  {
+   "ticker": "EOG",
+   "name": "EOG Resources",
+   "p5": 0.4984647702087869
+  },
+  {
+   "ticker": "CI",
+   "name": "Cigna",
+   "p5": 0.4984623036684412
+  },
+  {
+   "ticker": "NWSA",
+   "name": "News Corp (Class A)",
+   "p5": 0.49846209616030895
+  },
+  {
+   "ticker": "V",
+   "name": "Visa",
+   "p5": 0.4984408162721582
+  },
+  {
+   "ticker": "BALL",
+   "name": "Ball Corporation",
+   "p5": 0.4984064726610838
+  },
+  {
+   "ticker": "PYPL",
+   "name": "PayPal",
+   "p5": 0.49840427369232687
+  },
+  {
+   "ticker": "CPT",
+   "name": "Camden Property Trust",
+   "p5": 0.49839305972008174
+  },
+  {
+   "ticker": "DASH",
+   "name": "DoorDash",
+   "p5": 0.49839075179055053
+  },
+  {
+   "ticker": "HSBA.L",
+   "name": "HSBC",
+   "p5": 0.4983752998135439
+  },
+  {
+   "ticker": "BN.PA",
+   "name": "Danone",
+   "p5": 0.4983674872163241
+  },
+  {
+   "ticker": "WY",
+   "name": "Weyerhaeuser",
+   "p5": 0.4983633863813662
+  },
+  {
+   "ticker": "EG",
+   "name": "Everest Group",
+   "p5": 0.4983600741043661
+  },
+  {
+   "ticker": "DVN",
+   "name": "Devon Energy",
+   "p5": 0.49833612524856313
+  },
+  {
+   "ticker": "NEM",
+   "name": "Newmont",
+   "p5": 0.49833607730830204
+  },
+  {
+   "ticker": "XYL",
+   "name": "Xylem Inc.",
+   "p5": 0.49831122767237906
+  },
+  {
+   "ticker": "JPM",
+   "name": "JPMorgan",
+   "p5": 0.4983097382615173
+  },
+  {
+   "ticker": "ALGN",
+   "name": "Align Technology",
+   "p5": 0.498280721943024
+  },
+  {
+   "ticker": "GSK.L",
+   "name": "GSK",
+   "p5": 0.4982738398613112
+  },
+  {
+   "ticker": "SYK",
+   "name": "Stryker Corporation",
+   "p5": 0.4982651475473367
+  },
+  {
+   "ticker": "ARGX.BR",
+   "name": "argenx",
+   "p5": 0.49824336081615933
+  },
+  {
+   "ticker": "ZBH",
+   "name": "Zimmer Biomet",
+   "p5": 0.4982302798234697
+  },
+  {
+   "ticker": "BKR",
+   "name": "Baker Hughes",
+   "p5": 0.49821802868543147
+  },
+  {
+   "ticker": "AXP",
+   "name": "American Express",
+   "p5": 0.4981971371317725
+  },
+  {
+   "ticker": "ESS",
+   "name": "Essex Property Trust",
+   "p5": 0.4981721814014349
+  },
+  {
+   "ticker": "STMPA.PA",
+   "name": "STMicroelectronics",
+   "p5": 0.4981713770232967
+  },
+  {
+   "ticker": "PGR",
+   "name": "Progressive Corporation",
+   "p5": 0.4981695241653078
+  },
+  {
+   "ticker": "CAP.PA",
+   "name": "Capgemini",
+   "p5": 0.4981186270811152
+  },
+  {
+   "ticker": "PEG",
+   "name": "Public Service Enterprise Group",
+   "p5": 0.49811595456106994
+  },
+  {
+   "ticker": "O",
+   "name": "Realty Income",
+   "p5": 0.49811218750899816
+  },
+  {
+   "ticker": "HSY",
+   "name": "Hershey Company (The)",
+   "p5": 0.4981090191367419
+  },
+  {
+   "ticker": "INVH",
+   "name": "Invitation Homes",
+   "p5": 0.49807853775138305
+  },
+  {
+   "ticker": "APTV",
+   "name": "Aptiv",
+   "p5": 0.4980613754813456
+  },
+  {
+   "ticker": "BG",
+   "name": "Bunge Global",
+   "p5": 0.498051382850157
+  },
+  {
+   "ticker": "GM",
+   "name": "General Motors",
+   "p5": 0.4980347760695476
+  },
+  {
+   "ticker": "SRE",
+   "name": "Sempra",
+   "p5": 0.49802320225099433
+  },
+  {
+   "ticker": "LOW",
+   "name": "Lowe's",
+   "p5": 0.49800384891714555
+  },
+  {
+   "ticker": "ATO",
+   "name": "Atmos Energy",
+   "p5": 0.4979854006940125
+  },
+  {
+   "ticker": "BMY",
+   "name": "Bristol Myers Squibb",
+   "p5": 0.49797199559915345
+  },
+  {
+   "ticker": "KHC",
+   "name": "Kraft Heinz",
+   "p5": 0.497970854461663
+  },
+  {
+   "ticker": "MCO",
+   "name": "Moody's Corporation",
+   "p5": 0.4979653514266439
+  },
+  {
+   "ticker": "CB",
+   "name": "Chubb Limited",
+   "p5": 0.49796434022513336
+  },
+  {
+   "ticker": "PAYX",
+   "name": "Paychex",
+   "p5": 0.49795512351102844
+  },
+  {
+   "ticker": "REG",
+   "name": "Regency Centers",
+   "p5": 0.4979327509436229
+  },
+  {
+   "ticker": "EXC",
+   "name": "Exelon",
+   "p5": 0.4979248303922584
+  },
+  {
+   "ticker": "NOVO-B.CO",
+   "name": "Novo Nordisk",
+   "p5": 0.4979232699244932
+  },
+  {
+   "ticker": "PEP",
+   "name": "PepsiCo",
+   "p5": 0.49790108754969115
+  },
+  {
+   "ticker": "RJF",
+   "name": "Raymond James Financial",
+   "p5": 0.4978803475163951
+  },
+  {
+   "ticker": "UHS",
+   "name": "Universal Health Services",
+   "p5": 0.49787840407428935
+  },
+  {
+   "ticker": "SHEL.L",
+   "name": "Shell",
+   "p5": 0.4978656741449028
+  },
+  {
+   "ticker": "FANG",
+   "name": "Diamondback Energy",
+   "p5": 0.4978624744866062
+  },
+  {
+   "ticker": "FE",
+   "name": "FirstEnergy",
+   "p5": 0.497858191355301
+  },
+  {
+   "ticker": "TXT",
+   "name": "Textron",
+   "p5": 0.4978576085925511
+  },
+  {
+   "ticker": "ARES",
+   "name": "Ares Management",
+   "p5": 0.49783565527980916
+  },
+  {
+   "ticker": "MBG.DE",
+   "name": "Mercedes-Benz",
+   "p5": 0.49783294206925066
+  },
+  {
+   "ticker": "SNA",
+   "name": "Snap-on",
+   "p5": 0.4978019626450415
+  },
+  {
+   "ticker": "TSLA",
+   "name": "Tesla",
+   "p5": 0.4977827729670224
+  },
+  {
+   "ticker": "AOS",
+   "name": "A. O. Smith",
+   "p5": 0.4977764354067256
+  },
+  {
+   "ticker": "ISP.MI",
+   "name": "Intesa Sanpaolo",
+   "p5": 0.49777222743819205
+  },
+  {
+   "ticker": "MKC",
+   "name": "McCormick & Company",
+   "p5": 0.4977674880461814
+  },
+  {
+   "ticker": "NEE",
+   "name": "NextEra Energy",
+   "p5": 0.49776272637550895
+  },
+  {
+   "ticker": "RR.L",
+   "name": "Rolls-Royce",
+   "p5": 0.4977607703834666
+  },
+  {
+   "ticker": "NUE",
+   "name": "Nucor",
+   "p5": 0.49776061071167893
+  },
+  {
+   "ticker": "ROK",
+   "name": "Rockwell Automation",
+   "p5": 0.4977123701547579
+  },
+  {
+   "ticker": "AMP",
+   "name": "Ameriprise Financial",
+   "p5": 0.49766939016413575
+  },
+  {
+   "ticker": "FISV",
+   "name": "Fiserv",
+   "p5": 0.4976679355046456
+  },
+  {
+   "ticker": "MSCI",
+   "name": "MSCI",
+   "p5": 0.4976587461284796
   },
   {
    "ticker": "RKT",
    "name": "Rocket Companies",
-   "p5": 0.4969174686618758
+   "p5": 0.4976564591768472
   },
   {
-   "ticker": "ADI",
-   "name": "Analog Devices",
-   "p5": 0.4968967843948434
+   "ticker": "TYL",
+   "name": "Tyler Technologies",
+   "p5": 0.4976371888493382
   },
   {
-   "ticker": "HO.PA",
-   "name": "Thales",
-   "p5": 0.4968863271485084
+   "ticker": "PRU",
+   "name": "Prudential Financial",
+   "p5": 0.4976310055470193
   },
   {
-   "ticker": "AIG",
-   "name": "American International Group",
-   "p5": 0.4968691066603953
+   "ticker": "PNW",
+   "name": "Pinnacle West Capital",
+   "p5": 0.4976287483728671
   },
   {
-   "ticker": "DDOG",
-   "name": "Datadog",
-   "p5": 0.49683422077896505
+   "ticker": "CHRW",
+   "name": "C.H. Robinson",
+   "p5": 0.497626695126955
   },
   {
-   "ticker": "ADYEN.AS",
-   "name": "Adyen",
-   "p5": 0.49683331208442605
+   "ticker": "WFC",
+   "name": "Wells Fargo",
+   "p5": 0.4976155706104245
   },
   {
-   "ticker": "TSCO",
-   "name": "Tractor Supply",
-   "p5": 0.4967706814866475
+   "ticker": "CMCSA",
+   "name": "Comcast",
+   "p5": 0.4976153590658709
   },
   {
-   "ticker": "KKR",
-   "name": "KKR & Co.",
-   "p5": 0.496754446352928
+   "ticker": "TJX",
+   "name": "TJX Companies",
+   "p5": 0.49759656649243134
   },
   {
-   "ticker": "PRX.AS",
-   "name": "Prosus",
-   "p5": 0.4967359905044043
+   "ticker": "VICI",
+   "name": "Vici Properties",
+   "p5": 0.4975945980138867
   },
   {
-   "ticker": "XYZ",
-   "name": "Block, Inc.",
-   "p5": 0.49668022464505224
+   "ticker": "GEHC",
+   "name": "GE HealthCare",
+   "p5": 0.4975842712048891
   },
   {
-   "ticker": "MPC",
-   "name": "Marathon Petroleum",
-   "p5": 0.4966702505644488
+   "ticker": "UBER",
+   "name": "Uber",
+   "p5": 0.49757588911487016
   },
   {
-   "ticker": "APO",
-   "name": "Apollo Global Management",
-   "p5": 0.49666024667173014
+   "ticker": "CAT",
+   "name": "Caterpillar",
+   "p5": 0.4975549819269849
   },
   {
-   "ticker": "NFLX",
-   "name": "Netflix",
-   "p5": 0.4966530728624259
+   "ticker": "ZTS",
+   "name": "Zoetis",
+   "p5": 0.4975476306244455
   },
   {
-   "ticker": "F",
-   "name": "Ford Motor Company",
-   "p5": 0.49665294316506076
+   "ticker": "CMS",
+   "name": "CMS Energy",
+   "p5": 0.4975437444020102
   },
   {
-   "ticker": "EFX",
-   "name": "Equifax",
-   "p5": 0.4966309574540599
-  },
-  {
-   "ticker": "MRNA",
-   "name": "Moderna",
-   "p5": 0.4965795759595118
-  },
-  {
-   "ticker": "VOW3.DE",
-   "name": "Volkswagen",
-   "p5": 0.49656604335169496
-  },
-  {
-   "ticker": "CA.PA",
-   "name": "Carrefour",
-   "p5": 0.4965433121957528
-  },
-  {
-   "ticker": "COO",
-   "name": "Cooper Companies (The)",
-   "p5": 0.4965145905851307
-  },
-  {
-   "ticker": "EN.PA",
-   "name": "Bouygues",
-   "p5": 0.4965134373805068
-  },
-  {
-   "ticker": "PTC",
-   "name": "PTC Inc.",
-   "p5": 0.4965133914835579
-  },
-  {
-   "ticker": "TTWO",
-   "name": "Take-Two Interactive",
-   "p5": 0.49647170232245313
-  },
-  {
-   "ticker": "RMS.PA",
-   "name": "Hermès",
-   "p5": 0.4964673546320224
-  },
-  {
-   "ticker": "AZO",
-   "name": "AutoZone",
-   "p5": 0.4964061591453183
-  },
-  {
-   "ticker": "CARR",
-   "name": "Carrier Global",
-   "p5": 0.4963633725934215
-  },
-  {
-   "ticker": "TEL",
-   "name": "TE Connectivity",
-   "p5": 0.49635810646484807
-  },
-  {
-   "ticker": "SLB",
-   "name": "SLB",
-   "p5": 0.4962192791788493
-  },
-  {
-   "ticker": "EXE",
-   "name": "Expand Energy",
-   "p5": 0.4961711790319076
-  },
-  {
-   "ticker": "ILMN",
-   "name": "Illumina, Inc.",
-   "p5": 0.4960899754348132
-  },
-  {
-   "ticker": "AKAM",
-   "name": "Akamai Technologies",
-   "p5": 0.49598975371646786
-  },
-  {
-   "ticker": "JKHY",
-   "name": "Jack Henry & Associates",
-   "p5": 0.4959822559543988
-  },
-  {
-   "ticker": "MOS",
-   "name": "Mosaic Company (The)",
-   "p5": 0.49596043063624606
-  },
-  {
-   "ticker": "TKO",
-   "name": "TKO Group Holdings",
-   "p5": 0.49595365438022365
-  },
-  {
-   "ticker": "LDO.MI",
-   "name": "Leonardo",
-   "p5": 0.4959273439720375
-  },
-  {
-   "ticker": "WMB",
-   "name": "Williams Companies",
-   "p5": 0.49589537735516576
-  },
-  {
-   "ticker": "TPL",
-   "name": "Texas Pacific Land Corporation",
-   "p5": 0.49583645447393154
-  },
-  {
-   "ticker": "COP",
-   "name": "ConocoPhillips",
-   "p5": 0.4958351113216139
-  },
-  {
-   "ticker": "NTAP",
-   "name": "NetApp",
-   "p5": 0.4958324873166677
-  },
-  {
-   "ticker": "EQT",
-   "name": "EQT Corporation",
-   "p5": 0.49577895401674554
-  },
-  {
-   "ticker": "GDDY",
-   "name": "GoDaddy",
-   "p5": 0.49571053247525604
-  },
-  {
-   "ticker": "GOOG",
-   "name": "Alphabet Inc. (Class C)",
-   "p5": 0.4956613019496108
-  },
-  {
-   "ticker": "ACN",
-   "name": "Accenture",
-   "p5": 0.49561751825869355
-  },
-  {
-   "ticker": "FSLR",
-   "name": "First Solar",
-   "p5": 0.4954018355040937
-  },
-  {
-   "ticker": "OXY",
-   "name": "Occidental Petroleum",
-   "p5": 0.49517883838437315
-  },
-  {
-   "ticker": "ECHO",
-   "name": "EchoStar",
-   "p5": 0.49517144772524135
-  },
-  {
-   "ticker": "GEV",
-   "name": "GE Vernova",
-   "p5": 0.4951275975222242
-  },
-  {
-   "ticker": "CHTR",
-   "name": "Charter Communications",
-   "p5": 0.4951043422406521
-  },
-  {
-   "ticker": "ORCL",
-   "name": "Oracle",
-   "p5": 0.4950868978921371
-  },
-  {
-   "ticker": "BMW.DE",
-   "name": "BMW",
-   "p5": 0.49504648729335665
+   "ticker": "L",
+   "name": "Loews Corporation",
+   "p5": 0.49753476446443834
   },
   {
    "ticker": "STX",
    "name": "Seagate Technology",
-   "p5": 0.4950433677874987
+   "p5": 0.49753089148593066
   },
   {
-   "ticker": "TXN",
-   "name": "Texas Instruments",
-   "p5": 0.49500221359768204
+   "ticker": "HD",
+   "name": "Home Depot",
+   "p5": 0.49751118992658916
   },
   {
-   "ticker": "QCOM",
-   "name": "Qualcomm",
-   "p5": 0.4949435392017285
+   "ticker": "CVX",
+   "name": "Chevron",
+   "p5": 0.49750138944157996
   },
   {
-   "ticker": "GOOGL",
-   "name": "Alphabet",
-   "p5": 0.49469030037232886
+   "ticker": "DSY.PA",
+   "name": "Dassault Systèmes",
+   "p5": 0.49749658724951706
   },
   {
-   "ticker": "HAL",
-   "name": "Halliburton",
-   "p5": 0.4946415419846476
+   "ticker": "SAP.DE",
+   "name": "SAP",
+   "p5": 0.49749658724951706
   },
   {
-   "ticker": "FOX",
-   "name": "Fox Corporation (Class B)",
-   "p5": 0.494621971788348
+   "ticker": "OTIS",
+   "name": "Otis Worldwide",
+   "p5": 0.49749270578636395
   },
   {
-   "ticker": "NOKIA.HE",
-   "name": "Nokia",
-   "p5": 0.49460713125288214
+   "ticker": "HIG",
+   "name": "Hartford (The)",
+   "p5": 0.4974926395844571
   },
   {
-   "ticker": "FOXA",
-   "name": "Fox Corporation (Class A)",
-   "p5": 0.49460159026451633
+   "ticker": "ADI",
+   "name": "Analog Devices",
+   "p5": 0.4974731119874562
   },
   {
-   "ticker": "ENR.DE",
-   "name": "Siemens Energy",
-   "p5": 0.49454153618709146
+   "ticker": "AFL",
+   "name": "Aflac",
+   "p5": 0.49747277328379097
   },
   {
-   "ticker": "OKTA",
-   "name": "Okta, Inc.",
-   "p5": 0.4943457168697902
+   "ticker": "SLB",
+   "name": "SLB",
+   "p5": 0.49746515906012745
   },
   {
-   "ticker": "TTD",
-   "name": "The Trade Desk, Inc.",
-   "p5": 0.4943031175590461
+   "ticker": "BA",
+   "name": "Boeing",
+   "p5": 0.4974644768536291
   },
   {
-   "ticker": "IBM",
-   "name": "IBM",
-   "p5": 0.4941252131339521
+   "ticker": "CCI",
+   "name": "Crown Castle",
+   "p5": 0.49744317135476696
   },
   {
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "p5": 0.4940467105458593
+   "ticker": "COP",
+   "name": "ConocoPhillips",
+   "p5": 0.4974168921705322
   },
   {
-   "ticker": "TRMB",
-   "name": "Trimble Inc.",
-   "p5": 0.4938484210617188
+   "ticker": "HCA",
+   "name": "HCA Healthcare",
+   "p5": 0.4974078114960112
   },
   {
-   "ticker": "CVNA",
-   "name": "Carvana",
-   "p5": 0.49380712111164826
+   "ticker": "CTSH",
+   "name": "Cognizant",
+   "p5": 0.49740208801874136
   },
   {
-   "ticker": "NRG",
-   "name": "NRG Energy",
-   "p5": 0.49344202166703816
+   "ticker": "HO.PA",
+   "name": "Thales",
+   "p5": 0.4973726185912413
   },
   {
-   "ticker": "FTNT",
-   "name": "Fortinet",
-   "p5": 0.4934364450058876
+   "ticker": "LII",
+   "name": "Lennox International",
+   "p5": 0.49732155609447304
+  },
+  {
+   "ticker": "GLE.PA",
+   "name": "Société Générale",
+   "p5": 0.4972779510851335
+  },
+  {
+   "ticker": "ACGL",
+   "name": "Arch Capital Group",
+   "p5": 0.4972718306955864
+  },
+  {
+   "ticker": "PCAR",
+   "name": "Paccar",
+   "p5": 0.4972548828233108
+  },
+  {
+   "ticker": "ORLY",
+   "name": "O'Reilly Automotive",
+   "p5": 0.4972525746780806
+  },
+  {
+   "ticker": "LITE",
+   "name": "Lumentum",
+   "p5": 0.49723299404026666
+  },
+  {
+   "ticker": "TMUS",
+   "name": "T-Mobile",
+   "p5": 0.4972185226963286
+  },
+  {
+   "ticker": "TRGP",
+   "name": "Targa Resources",
+   "p5": 0.49720349838230565
+  },
+  {
+   "ticker": "ROP",
+   "name": "Roper Technologies",
+   "p5": 0.49719632873113584
+  },
+  {
+   "ticker": "APH",
+   "name": "Amphenol",
+   "p5": 0.49716871516686423
+  },
+  {
+   "ticker": "BKNG",
+   "name": "Booking Holdings",
+   "p5": 0.4971540190584715
+  },
+  {
+   "ticker": "DBK.DE",
+   "name": "Deutsche Bank",
+   "p5": 0.4971540190584715
+  },
+  {
+   "ticker": "AIG",
+   "name": "American International Group",
+   "p5": 0.4971485218592697
+  },
+  {
+   "ticker": "NFLX",
+   "name": "Netflix",
+   "p5": 0.49712815889044354
+  },
+  {
+   "ticker": "ADYEN.AS",
+   "name": "Adyen",
+   "p5": 0.497125078670412
+  },
+  {
+   "ticker": "RMS.PA",
+   "name": "Hermès",
+   "p5": 0.497100689319792
+  },
+  {
+   "ticker": "MSFT",
+   "name": "Microsoft",
+   "p5": 0.49709855507077827
+  },
+  {
+   "ticker": "CMI",
+   "name": "Cummins",
+   "p5": 0.4970912886005421
+  },
+  {
+   "ticker": "SAN.MC",
+   "name": "Banco Santander",
+   "p5": 0.4970763010562281
+  },
+  {
+   "ticker": "TSCO",
+   "name": "Tractor Supply",
+   "p5": 0.4970760990892046
+  },
+  {
+   "ticker": "EXE",
+   "name": "Expand Energy",
+   "p5": 0.49707543507722374
+  },
+  {
+   "ticker": "PSX",
+   "name": "Phillips 66",
+   "p5": 0.4970732777606771
+  },
+  {
+   "ticker": "CA.PA",
+   "name": "Carrefour",
+   "p5": 0.4970718368082384
+  },
+  {
+   "ticker": "CBRE",
+   "name": "CBRE Group",
+   "p5": 0.4970546524037599
+  },
+  {
+   "ticker": "AON",
+   "name": "Aon plc",
+   "p5": 0.49699795036966804
+  },
+  {
+   "ticker": "GPN",
+   "name": "Global Payments",
+   "p5": 0.4969925922698923
+  },
+  {
+   "ticker": "NXPI",
+   "name": "NXP Semiconductors",
+   "p5": 0.4969820119719202
+  },
+  {
+   "ticker": "MRVL",
+   "name": "Marvell Technology",
+   "p5": 0.4969540704868089
+  },
+  {
+   "ticker": "EXPE",
+   "name": "Expedia Group",
+   "p5": 0.49695149478347933
+  },
+  {
+   "ticker": "VOW3.DE",
+   "name": "Volkswagen",
+   "p5": 0.4968798918024976
+  },
+  {
+   "ticker": "ISRG",
+   "name": "Intuitive Surgical",
+   "p5": 0.4968745215234868
+  },
+  {
+   "ticker": "TDG",
+   "name": "TransDigm Group",
+   "p5": 0.4967919459674705
+  },
+  {
+   "ticker": "JBL",
+   "name": "Jabil",
+   "p5": 0.496724935783286
+  },
+  {
+   "ticker": "HWM",
+   "name": "Howmet Aerospace",
+   "p5": 0.4966431163756489
+  },
+  {
+   "ticker": "ORA.PA",
+   "name": "Orange",
+   "p5": 0.4966428502771981
+  },
+  {
+   "ticker": "ILMN",
+   "name": "Illumina, Inc.",
+   "p5": 0.4966394794688706
+  },
+  {
+   "ticker": "MPC",
+   "name": "Marathon Petroleum",
+   "p5": 0.49663938588450823
+  },
+  {
+   "ticker": "XYZ",
+   "name": "Block, Inc.",
+   "p5": 0.49661190569691654
+  },
+  {
+   "ticker": "APO",
+   "name": "Apollo Global Management",
+   "p5": 0.49659826125545004
+  },
+  {
+   "ticker": "PTC",
+   "name": "PTC Inc.",
+   "p5": 0.49659809106232256
+  },
+  {
+   "ticker": "ALB",
+   "name": "Albemarle Corporation",
+   "p5": 0.4965595665944398
+  },
+  {
+   "ticker": "TTWO",
+   "name": "Take-Two Interactive",
+   "p5": 0.4965417056528904
   },
   {
    "ticker": "AMD",
    "name": "AMD",
-   "p5": 0.4931740246683105
+   "p5": 0.49653732017181756
   },
   {
-   "ticker": "AXON",
-   "name": "Axon Enterprise",
-   "p5": 0.4921056776298459
+   "ticker": "LDO.MI",
+   "name": "Leonardo",
+   "p5": 0.49645874511197663
   },
   {
-   "ticker": "HPE",
-   "name": "Hewlett Packard Enterprise",
-   "p5": 0.49191727601807067
+   "ticker": "COO",
+   "name": "Cooper Companies (The)",
+   "p5": 0.4964398418768851
   },
   {
-   "ticker": "PLTR",
-   "name": "Palantir Technologies",
-   "p5": 0.4918004154202317
+   "ticker": "CARR",
+   "name": "Carrier Global",
+   "p5": 0.4963514644302234
   },
   {
-   "ticker": "CIEN",
-   "name": "Ciena",
-   "p5": 0.4917603722064882
+   "ticker": "TEL",
+   "name": "TE Connectivity",
+   "p5": 0.49634947212297986
   },
   {
-   "ticker": "VLO",
-   "name": "Valero Energy",
-   "p5": 0.4914285385038137
+   "ticker": "DDOG",
+   "name": "Datadog",
+   "p5": 0.496294957122975
   },
   {
-   "ticker": "AVGO",
-   "name": "Broadcom",
-   "p5": 0.49125495282345644
+   "ticker": "EFX",
+   "name": "Equifax",
+   "p5": 0.4962795312063906
+  },
+  {
+   "ticker": "F",
+   "name": "Ford Motor Company",
+   "p5": 0.49626831799255927
+  },
+  {
+   "ticker": "OXY",
+   "name": "Occidental Petroleum",
+   "p5": 0.49625695700211514
+  },
+  {
+   "ticker": "NOKIA.HE",
+   "name": "Nokia",
+   "p5": 0.4961995945214261
+  },
+  {
+   "ticker": "GDDY",
+   "name": "GoDaddy",
+   "p5": 0.4961811415613906
+  },
+  {
+   "ticker": "EQT",
+   "name": "EQT Corporation",
+   "p5": 0.4961590808672343
+  },
+  {
+   "ticker": "EN.PA",
+   "name": "Bouygues",
+   "p5": 0.496059927208786
+  },
+  {
+   "ticker": "ACN",
+   "name": "Accenture",
+   "p5": 0.49592022050814843
+  },
+  {
+   "ticker": "KKR",
+   "name": "KKR & Co.",
+   "p5": 0.4958912415718373
+  },
+  {
+   "ticker": "PRX.AS",
+   "name": "Prosus",
+   "p5": 0.4958480990401823
+  },
+  {
+   "ticker": "TXN",
+   "name": "Texas Instruments",
+   "p5": 0.4958009877273598
+  },
+  {
+   "ticker": "JKHY",
+   "name": "Jack Henry & Associates",
+   "p5": 0.49571896973999097
+  },
+  {
+   "ticker": "MOS",
+   "name": "Mosaic Company (The)",
+   "p5": 0.49568320328472676
+  },
+  {
+   "ticker": "AKAM",
+   "name": "Akamai Technologies",
+   "p5": 0.49548220500119744
+  },
+  {
+   "ticker": "TKO",
+   "name": "TKO Group Holdings",
+   "p5": 0.49545534005552666
+  },
+  {
+   "ticker": "TPL",
+   "name": "Texas Pacific Land Corporation",
+   "p5": 0.4954063521660008
+  },
+  {
+   "ticker": "HAL",
+   "name": "Halliburton",
+   "p5": 0.49533690604009295
+  },
+  {
+   "ticker": "ECHO",
+   "name": "EchoStar",
+   "p5": 0.49515019610000716
+  },
+  {
+   "ticker": "CHTR",
+   "name": "Charter Communications",
+   "p5": 0.49514298441945276
+  },
+  {
+   "ticker": "BMW.DE",
+   "name": "BMW",
+   "p5": 0.4951403829205502
+  },
+  {
+   "ticker": "AZO",
+   "name": "AutoZone",
+   "p5": 0.49511259858106355
+  },
+  {
+   "ticker": "IBM",
+   "name": "IBM",
+   "p5": 0.495091397273327
+  },
+  {
+   "ticker": "ORCL",
+   "name": "Oracle",
+   "p5": 0.4949174549593075
+  },
+  {
+   "ticker": "WMB",
+   "name": "Williams Companies",
+   "p5": 0.494835868088401
+  },
+  {
+   "ticker": "FOX",
+   "name": "Fox Corporation (Class B)",
+   "p5": 0.49473890602807424
+  },
+  {
+   "ticker": "FOXA",
+   "name": "Fox Corporation (Class A)",
+   "p5": 0.49473890602807424
+  },
+  {
+   "ticker": "GOOG",
+   "name": "Alphabet Inc. (Class C)",
+   "p5": 0.49464719845019506
+  },
+  {
+   "ticker": "QCOM",
+   "name": "Qualcomm",
+   "p5": 0.4945693780926484
+  },
+  {
+   "ticker": "FTNT",
+   "name": "Fortinet",
+   "p5": 0.4945571140564744
+  },
+  {
+   "ticker": "MRNA",
+   "name": "Moderna",
+   "p5": 0.4945303767488949
+  },
+  {
+   "ticker": "OKTA",
+   "name": "Okta, Inc.",
+   "p5": 0.4943901691090472
+  },
+  {
+   "ticker": "NTAP",
+   "name": "NetApp",
+   "p5": 0.4943646435158862
+  },
+  {
+   "ticker": "NRG",
+   "name": "NRG Energy",
+   "p5": 0.4942322730217373
+  },
+  {
+   "ticker": "GEV",
+   "name": "GE Vernova",
+   "p5": 0.4941562163945247
+  },
+  {
+   "ticker": "TTD",
+   "name": "The Trade Desk, Inc.",
+   "p5": 0.4941099128426108
+  },
+  {
+   "ticker": "CVNA",
+   "name": "Carvana",
+   "p5": 0.4941056569429695
+  },
+  {
+   "ticker": "FSLR",
+   "name": "First Solar",
+   "p5": 0.493963450685798
   },
   {
    "ticker": "DELL",
    "name": "Dell Technologies",
-   "p5": 0.4909831559505692
+   "p5": 0.49392394055068484
   },
   {
-   "ticker": "CEG",
-   "name": "Constellation Energy",
-   "p5": 0.49086378953336884
+   "ticker": "GOOGL",
+   "name": "Alphabet",
+   "p5": 0.493669465665453
+  },
+  {
+   "ticker": "ENR.DE",
+   "name": "Siemens Energy",
+   "p5": 0.49356325556112546
+  },
+  {
+   "ticker": "TRMB",
+   "name": "Trimble Inc.",
+   "p5": 0.49305847413451204
+  },
+  {
+   "ticker": "CIEN",
+   "name": "Ciena",
+   "p5": 0.49267985429714195
+  },
+  {
+   "ticker": "AXON",
+   "name": "Axon Enterprise",
+   "p5": 0.49251198156000514
   },
   {
    "ticker": "HPQ",
    "name": "HP Inc.",
-   "p5": 0.4908630295664949
+   "p5": 0.4922877913061881
   },
   {
-   "ticker": "VST",
-   "name": "Vistra Corp.",
-   "p5": 0.49026896584462965
+   "ticker": "VLO",
+   "name": "Valero Energy",
+   "p5": 0.4916886022743477
   },
   {
-   "ticker": "META",
-   "name": "Meta Platforms",
-   "p5": 0.4902151503806232
+   "ticker": "AVGO",
+   "name": "Broadcom",
+   "p5": 0.49162717914577875
   },
   {
-   "ticker": "APP",
-   "name": "AppLovin",
-   "p5": 0.48969644315188277
-  },
-  {
-   "ticker": "SKYD",
-   "name": "Skydance",
-   "p5": 0.4887166454075053
+   "ticker": "HPE",
+   "name": "Hewlett Packard Enterprise",
+   "p5": 0.49126929139696807
   },
   {
    "ticker": "BE",
    "name": "Bloom Energy",
-   "p5": 0.4884544577336679
+   "p5": 0.49067434029406065
   },
   {
-   "ticker": "RDDT",
-   "name": "Reddit",
-   "p5": 0.48599558668307835
+   "ticker": "META",
+   "name": "Meta Platforms",
+   "p5": 0.49065982552315024
+  },
+  {
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "p5": 0.4905103952552767
+  },
+  {
+   "ticker": "PLTR",
+   "name": "Palantir Technologies",
+   "p5": 0.4903577669794319
+  },
+  {
+   "ticker": "CEG",
+   "name": "Constellation Energy",
+   "p5": 0.4900576178030612
+  },
+  {
+   "ticker": "VST",
+   "name": "Vistra Corp.",
+   "p5": 0.4898840570197062
+  },
+  {
+   "ticker": "SKYD",
+   "name": "Skydance",
+   "p5": 0.4894769007330956
+  },
+  {
+   "ticker": "APP",
+   "name": "AppLovin",
+   "p5": 0.4890784921033691
   },
   {
    "ticker": "MCHP",
    "name": "Microchip Technology",
-   "p5": 0.48406996582589007
+   "p5": 0.4871493244841432
+  },
+  {
+   "ticker": "RDDT",
+   "name": "Reddit",
+   "p5": 0.48468430507710863
   },
   {
    "ticker": "HOOD",
    "name": "Robinhood Markets",
-   "p5": 0.4833981770742587
+   "p5": 0.483841685142913
   },
   {
    "ticker": "SMCI",
    "name": "Supermicro",
-   "p5": 0.4832415952816951
+   "p5": 0.4833842482865493
   }
  ],
  "events": [
@@ -4415,15 +4415,6 @@
     "médiatique"
    ],
    "pol": -0.8333333333333334
-  },
-  {
-   "date": "19/12",
-   "source": "france24",
-   "title": "Guerre d’Indochine : 80 ans après, retour sur un conflit oublié",
-   "cats": [
-    "militaire"
-   ],
-   "pol": -0.8
   },
   {
    "date": "22/12",
@@ -4445,6 +4436,15 @@
    "pol": -0.8
   },
   {
+   "date": "19/12",
+   "source": "france24",
+   "title": "Guerre d’Indochine : 80 ans après, retour sur un conflit oublié",
+   "cats": [
+    "militaire"
+   ],
+   "pol": -0.8
+  },
+  {
    "date": "22/12",
    "source": "france24",
    "title": "Chute des recettes pétrolières, pénuries de gaz : l'impasse budgétaire de l'Iran",
@@ -4455,12 +4455,20 @@
    "pol": -0.8
   },
   {
-   "date": "18/12",
+   "date": "20/12",
    "source": "lemonde_inter",
-   "title": "Attentat antisémite de Sydney : un raté dans le port d’armes octroyé à l’un des auteurs, selon l’enquête",
+   "title": "EN DIRECT, guerre en Ukraine : Kiev visée par des frappes russes ; le pont de Kerch de nouveau endommagé par des bombardements ukrainiens",
    "cats": [
-    "sécuritaire",
-    "médiatique"
+    "militaire"
+   ],
+   "pol": -0.75
+  },
+  {
+   "date": "21/12",
+   "source": "france24",
+   "title": "France : que sait-on du projet d'attentat déjoué et des deux adolescents mis en examen ?",
+   "cats": [
+    "sécuritaire"
    ],
    "pol": -0.75
   },
@@ -4474,21 +4482,10 @@
     "météo"
    ],
    "pol": -0.75
-  },
-  {
-   "date": "21/12",
-   "source": "france24",
-   "title": "Projet d'attentat : LFI déplore un manque de communication, le parquet antiterroriste temporise",
-   "cats": [
-    "sécuritaire"
-   ],
-   "pol": -0.75
   }
  ],
  "cours_perimes": [
   "AES",
-  "NDA-FI.HE",
-  "NOKIA.HE",
   "TECH"
  ],
  "mode": "live",
@@ -4818,11 +4815,11 @@
  "fraiche": {
   "debut": "2026-11-26",
   "dates": 14,
-  "ic": 0.07848379942704949,
-  "t": 5.012985207789397,
-  "justes": 0.5185568343463081,
-  "naif": 0.5224363119099962,
-  "n": 7733,
+  "ic": 0.07842514586582842,
+  "t": 5.012985207789398,
+  "justes": 0.5185520361990951,
+  "naif": 0.5225597931480284,
+  "n": 7735,
   "requis": 20,
   "premier_attendu": "2026-12-03",
   "complet_attendu": "2026-12-30"
@@ -4833,10 +4830,10 @@
   {
    "horizon": 1,
    "kind": "live",
-   "n": 13834,
-   "hit": 0.508457423738615,
-   "brier": 0.24989449716882614,
-   "naif": 0.5083128523926558
+   "n": 13836,
+   "hit": 0.5084562012142237,
+   "brier": 0.24989406294938618,
+   "naif": 0.5083116507661174
   },
   {
    "horizon": 1,
@@ -4849,10 +4846,10 @@
   {
    "horizon": 5,
    "kind": "live",
-   "n": 11467,
-   "hit": 0.5188802651085724,
-   "brier": 0.24976582171884856,
-   "naif": 0.52053719368623
+   "n": 11469,
+   "hit": 0.5188769727090418,
+   "brier": 0.2497658899992564,
+   "naif": 0.5206208039061819
   },
   {
    "horizon": 5,
@@ -4882,15 +4879,15 @@
  "shrink": 0.3,
  "shrink_periodes": 5,
  "shrink_requis": 20,
- "n_resolved": 11841,
- "live_hit": 0.5168482391689891,
- "n_articles": 13658,
- "n_gdelt": 8555,
- "generated_utc": "2026-12-22 22:20",
- "stale_days": 0,
+ "n_resolved": 11843,
+ "live_hit": 0.5168453939035718,
+ "n_articles": 13720,
+ "n_gdelt": 8560,
+ "generated_utc": "2026-12-23 10:40",
+ "stale_days": 1,
  "errors": [
-  "cours manquants (4 valeurs sur 592, séances du 16/12, 17/12, 18/12, 21/12, 22/12) : AES, NDA-FI.HE, NOKIA.HE, TECH",
-  "contrôle croisé des cours indisponible (Stooq : réponse sans cours : <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name= ; Nasdaq : ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=44)",
+  "cours manquants (2 valeurs sur 592, séances du 16/12, 17/12, 18/12, 21/12, 22/12) : AES, TECH",
+  "contrôle croisé des cours indisponible (Stooq : ConnectTimeout HTTPSConnectionPool(host='stooq.com', port=443): M ; Nasdaq : ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=44)",
   "valeurs actives écartées faute d'historique (6) : ROG.SW, SNDK, VYLR, WBD, KVUE, PSKY"
  ],
  "log": {
@@ -4903,9 +4900,9 @@
   "cours": [
    "yfinance (700)"
   ],
-  "controle_croise": "contrôle croisé des cours indisponible (Stooq : réponse sans cours : <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name= ; Nasdaq : ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=44)",
+  "controle_croise": "contrôle croisé des cours indisponible (Stooq : ConnectTimeout HTTPSConnectionPool(host='stooq.com', port=443): M ; Nasdaq : ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=44)",
   "resultats": {
-   "rafraichies": 120,
+   "rafraichies": 118,
    "sans_donnees": 0
   },
   "marches": 16,
@@ -4916,16 +4913,18 @@
   "flux_ok": 5,
   "gdelt_series": 3,
   "gdelt_evenements": {
-   "jours_acquis": 0,
-   "sources": {},
+   "jours_acquis": 1,
+   "sources": {
+    "v1": 1
+   },
    "historique": {
-    "jours": 1112,
+    "jours": 1113,
     "du": "2023-11-18",
-    "au": "2026-12-21"
+    "au": "2026-12-22"
    }
   },
-  "gdelt_signaux": 8555,
-  "nouveaux_articles": 110,
+  "gdelt_signaux": 8560,
+  "nouveaux_articles": 57,
   "univers_du_jour": 592,
   "couverture_indice": {
    "2016": 0.767,
@@ -4941,8 +4940,8 @@
    "2026": 0.985
   },
   "rejeu": 0,
-  "resolues": 1745,
-  "signalees_resolues": 3
+  "resolues": 4,
+  "signalees_resolues": 0
  },
  "risque": {
   "A": {
@@ -4989,7 +4988,7 @@
   },
   "AC.PA": {
    "vol": 0.2965,
-   "beta": 1.0856,
+   "beta": 1.0857,
    "dd": -0.2065,
    "profil": "équilibré"
   },
@@ -5001,13 +5000,13 @@
   },
   "ACGL": {
    "vol": 0.2137,
-   "beta": 0.3143,
+   "beta": 0.3142,
    "dd": -0.1408,
    "profil": "prudent"
   },
   "ACN": {
    "vol": 0.5151,
-   "beta": 1.0885,
+   "beta": 1.0884,
    "dd": -0.5651,
    "profil": "dynamique"
   },
@@ -5049,7 +5048,7 @@
   },
   "ADSK": {
    "vol": 0.4156,
-   "beta": 1.0699,
+   "beta": 1.0698,
    "dd": -0.3658,
    "profil": "dynamique"
   },
@@ -5157,7 +5156,7 @@
   },
   "AMAT": {
    "vol": 0.6852,
-   "beta": 2.1334,
+   "beta": 2.1335,
    "dd": -0.5983,
    "profil": "dynamique"
   },
@@ -5169,7 +5168,7 @@
   },
   "AMD": {
    "vol": 0.7816,
-   "beta": 2.2311,
+   "beta": 2.2312,
    "dd": -0.3773,
    "profil": "dynamique"
   },
@@ -5193,7 +5192,7 @@
   },
   "AMT": {
    "vol": 0.2867,
-   "beta": 0.4885,
+   "beta": 0.4884,
    "dd": -0.1569,
    "profil": "équilibré"
   },
@@ -5211,31 +5210,31 @@
   },
   "AON": {
    "vol": 0.2945,
-   "beta": 0.5816,
+   "beta": 0.5815,
    "dd": -0.2917,
    "profil": "équilibré"
   },
   "AOS": {
    "vol": 0.2878,
-   "beta": 1.4163,
+   "beta": 1.4162,
    "dd": -0.3042,
    "profil": "équilibré"
   },
   "APA": {
    "vol": 0.4513,
-   "beta": -0.4658,
+   "beta": -0.4659,
    "dd": -0.2796,
    "profil": "dynamique"
   },
   "APD": {
    "vol": 0.2349,
-   "beta": 0.6084,
+   "beta": 0.6083,
    "dd": -0.129,
    "profil": "prudent"
   },
   "APH": {
    "vol": 0.5111,
-   "beta": 1.6178,
+   "beta": 1.6179,
    "dd": -0.2819,
    "profil": "dynamique"
   },
@@ -5277,7 +5276,7 @@
   },
   "ASML": {
    "vol": 0.5069,
-   "beta": 1.7634,
+   "beta": 1.7635,
    "dd": -0.3715,
    "profil": "dynamique"
   },
@@ -5289,7 +5288,7 @@
   },
   "AVGO": {
    "vol": 0.4954,
-   "beta": 1.1224,
+   "beta": 1.1225,
    "dd": -0.3937,
    "profil": "dynamique"
   },
@@ -5307,7 +5306,7 @@
   },
   "AXON": {
    "vol": 0.6646,
-   "beta": 2.0235,
+   "beta": 2.0236,
    "dd": -0.5491,
    "profil": "dynamique"
   },
@@ -5337,7 +5336,7 @@
   },
   "BA.L": {
    "vol": 0.319,
-   "beta": 0.5896,
+   "beta": 0.5897,
    "dd": -0.2311,
    "profil": "équilibré"
   },
@@ -5361,7 +5360,7 @@
   },
   "BAX": {
    "vol": 0.4182,
-   "beta": 1.6966,
+   "beta": 1.6965,
    "dd": -0.2902,
    "profil": "dynamique"
   },
@@ -5409,7 +5408,7 @@
   },
   "BG": {
    "vol": 0.3197,
-   "beta": 0.1788,
+   "beta": 0.1787,
    "dd": -0.3563,
    "profil": "équilibré"
   },
@@ -5427,7 +5426,7 @@
   },
   "BKR": {
    "vol": 0.3599,
-   "beta": 0.8426,
+   "beta": 0.8427,
    "dd": -0.3665,
    "profil": "équilibré"
   },
@@ -5445,7 +5444,7 @@
   },
   "BMW.DE": {
    "vol": 0.2853,
-   "beta": 0.7961,
+   "beta": 0.796,
    "dd": -0.427,
    "profil": "équilibré"
   },
@@ -5463,7 +5462,7 @@
   },
   "BNP.PA": {
    "vol": 0.2805,
-   "beta": 0.9969,
+   "beta": 0.9968,
    "dd": -0.2436,
    "profil": "prudent"
   },
@@ -5487,7 +5486,7 @@
   },
   "BRK-B": {
    "vol": 0.1508,
-   "beta": 0.4153,
+   "beta": 0.4152,
    "dd": -0.084,
    "profil": "prudent"
   },
@@ -5499,7 +5498,7 @@
   },
   "BSX": {
    "vol": 0.4025,
-   "beta": 0.6867,
+   "beta": 0.6866,
    "dd": -0.5785,
    "profil": "dynamique"
   },
@@ -5541,7 +5540,7 @@
   },
   "CARR": {
    "vol": 0.3596,
-   "beta": 1.5533,
+   "beta": 1.5532,
    "dd": -0.349,
    "profil": "équilibré"
   },
@@ -5559,7 +5558,7 @@
   },
   "CB": {
    "vol": 0.1968,
-   "beta": 0.2551,
+   "beta": 0.255,
    "dd": -0.105,
    "profil": "prudent"
   },
@@ -5589,7 +5588,7 @@
   },
   "CDNS": {
    "vol": 0.4649,
-   "beta": 1.5088,
+   "beta": 1.5091,
    "dd": -0.3421,
    "profil": "dynamique"
   },
@@ -5643,7 +5642,7 @@
   },
   "CIEN": {
    "vol": 0.8432,
-   "beta": 1.9075,
+   "beta": 1.9076,
    "dd": -0.6319,
    "profil": "dynamique"
   },
@@ -5709,19 +5708,19 @@
   },
   "COF": {
    "vol": 0.3082,
-   "beta": 1.4356,
+   "beta": 1.4357,
    "dd": -0.356,
    "profil": "équilibré"
   },
   "COHR": {
    "vol": 0.9586,
-   "beta": 2.0663,
+   "beta": 2.0665,
    "dd": -0.6023,
    "profil": "dynamique"
   },
   "COIN": {
    "vol": 0.7438,
-   "beta": 2.503,
+   "beta": 2.5029,
    "dd": -0.6617,
    "profil": "dynamique"
   },
@@ -5757,7 +5756,7 @@
   },
   "CPRT": {
    "vol": 0.35,
-   "beta": 0.8092,
+   "beta": 0.8091,
    "dd": -0.3676,
    "profil": "équilibré"
   },
@@ -5769,7 +5768,7 @@
   },
   "CRH": {
    "vol": 0.3466,
-   "beta": 2.0147,
+   "beta": 2.0148,
    "dd": -0.3904,
    "profil": "équilibré"
   },
@@ -5787,13 +5786,13 @@
   },
   "CRWD": {
    "vol": 0.617,
-   "beta": 0.8471,
+   "beta": 0.8472,
    "dd": -0.2687,
    "profil": "dynamique"
   },
   "CS.PA": {
    "vol": 0.1877,
-   "beta": 0.5388,
+   "beta": 0.5387,
    "dd": -0.096,
    "profil": "prudent"
   },
@@ -5805,7 +5804,7 @@
   },
   "CSGP": {
    "vol": 0.5165,
-   "beta": 1.2447,
+   "beta": 1.2448,
    "dd": -0.5992,
    "profil": "dynamique"
   },
@@ -5847,13 +5846,13 @@
   },
   "CVX": {
    "vol": 0.2555,
-   "beta": -0.2866,
+   "beta": -0.2867,
    "dd": -0.2081,
    "profil": "prudent"
   },
   "D": {
    "vol": 0.2087,
-   "beta": 0.5223,
+   "beta": 0.5222,
    "dd": -0.1588,
    "profil": "prudent"
   },
@@ -5877,7 +5876,7 @@
   },
   "DBK.DE": {
    "vol": 0.3391,
-   "beta": 1.3774,
+   "beta": 1.3773,
    "dd": -0.2677,
    "profil": "équilibré"
   },
@@ -5889,7 +5888,7 @@
   },
   "DDOG": {
    "vol": 0.7323,
-   "beta": 0.8614,
+   "beta": 0.8615,
    "dd": -0.4634,
    "profil": "dynamique"
   },
@@ -5913,7 +5912,7 @@
   },
   "DG": {
    "vol": 0.3544,
-   "beta": 1.2179,
+   "beta": 1.2178,
    "dd": -0.3457,
    "profil": "équilibré"
   },
@@ -5961,7 +5960,7 @@
   },
   "DLTR": {
    "vol": 0.4393,
-   "beta": 1.3617,
+   "beta": 1.3616,
    "dd": -0.3853,
    "profil": "dynamique"
   },
@@ -6003,7 +6002,7 @@
   },
   "DTE": {
    "vol": 0.1794,
-   "beta": 0.4804,
+   "beta": 0.4803,
    "dd": -0.2177,
    "profil": "prudent"
   },
@@ -6039,7 +6038,7 @@
   },
   "EBAY": {
    "vol": 0.3334,
-   "beta": 0.8559,
+   "beta": 0.8558,
    "dd": -0.2063,
    "profil": "équilibré"
   },
@@ -6111,7 +6110,7 @@
   },
   "EN.PA": {
    "vol": 0.2203,
-   "beta": 0.5295,
+   "beta": 0.5294,
    "dd": -0.2426,
    "profil": "prudent"
   },
@@ -6129,7 +6128,7 @@
   },
   "ENI.MI": {
    "vol": 0.2945,
-   "beta": -0.293,
+   "beta": -0.2931,
    "dd": -0.1837,
    "profil": "équilibré"
   },
@@ -6141,7 +6140,7 @@
   },
   "EOG": {
    "vol": 0.3063,
-   "beta": -0.3863,
+   "beta": -0.3864,
    "dd": -0.189,
    "profil": "équilibré"
   },
@@ -6153,13 +6152,13 @@
   },
   "EQT": {
    "vol": 0.2996,
-   "beta": 0.1822,
+   "beta": 0.1821,
    "dd": -0.3245,
    "profil": "équilibré"
   },
   "ERIE": {
    "vol": 0.3794,
-   "beta": 0.7121,
+   "beta": 0.7122,
    "dd": -0.2755,
    "profil": "dynamique"
   },
@@ -6189,7 +6188,7 @@
   },
   "EVRG": {
    "vol": 0.1666,
-   "beta": 0.3432,
+   "beta": 0.3431,
    "dd": -0.1189,
    "profil": "prudent"
   },
@@ -6207,7 +6206,7 @@
   },
   "EXE": {
    "vol": 0.2948,
-   "beta": 0.034,
+   "beta": 0.0339,
    "dd": -0.2828,
    "profil": "équilibré"
   },
@@ -6219,7 +6218,7 @@
   },
   "EXPE": {
    "vol": 0.5105,
-   "beta": 1.9221,
+   "beta": 1.922,
    "dd": -0.3744,
    "profil": "dynamique"
   },
@@ -6255,7 +6254,7 @@
   },
   "FDS": {
    "vol": 0.4791,
-   "beta": 0.9938,
+   "beta": 0.9937,
    "dd": -0.3599,
    "profil": "dynamique"
   },
@@ -6285,7 +6284,7 @@
   },
   "FFIV": {
    "vol": 0.4599,
-   "beta": 0.9581,
+   "beta": 0.9582,
    "dd": -0.3665,
    "profil": "dynamique"
   },
@@ -6321,7 +6320,7 @@
   },
   "FLEX": {
    "vol": 0.7966,
-   "beta": 2.1648,
+   "beta": 2.1649,
    "dd": -0.5913,
    "profil": "dynamique"
   },
@@ -6333,7 +6332,7 @@
   },
   "FOXA": {
    "vol": 0.3644,
-   "beta": 0.684,
+   "beta": 0.6839,
    "dd": -0.3558,
    "profil": "équilibré"
   },
@@ -6393,13 +6392,13 @@
   },
   "GEV": {
    "vol": 0.5435,
-   "beta": 1.2807,
+   "beta": 1.2808,
    "dd": -0.4167,
    "profil": "dynamique"
   },
   "GILD": {
    "vol": 0.2783,
-   "beta": 0.8145,
+   "beta": 0.8144,
    "dd": -0.2159,
    "profil": "prudent"
   },
@@ -6435,7 +6434,7 @@
   },
   "GNRC": {
    "vol": 0.609,
-   "beta": 1.8667,
+   "beta": 1.8668,
    "dd": -0.4169,
    "profil": "dynamique"
   },
@@ -6459,7 +6458,7 @@
   },
   "GPN": {
    "vol": 0.454,
-   "beta": 1.3597,
+   "beta": 1.3596,
    "dd": -0.24,
    "profil": "dynamique"
   },
@@ -6471,13 +6470,13 @@
   },
   "GS": {
    "vol": 0.3382,
-   "beta": 1.6369,
+   "beta": 1.637,
    "dd": -0.3251,
    "profil": "équilibré"
   },
   "GSK.L": {
    "vol": 0.2542,
-   "beta": 0.4746,
+   "beta": 0.4745,
    "dd": -0.2346,
    "profil": "prudent"
   },
@@ -6495,7 +6494,7 @@
   },
   "HAS": {
    "vol": 0.3358,
-   "beta": 1.0156,
+   "beta": 1.0155,
    "dd": -0.2731,
    "profil": "équilibré"
   },
@@ -6507,7 +6506,7 @@
   },
   "HCA": {
    "vol": 0.3356,
-   "beta": 0.6705,
+   "beta": 0.6704,
    "dd": -0.3362,
    "profil": "équilibré"
   },
@@ -6567,7 +6566,7 @@
   },
   "HPQ": {
    "vol": 0.4866,
-   "beta": 1.2591,
+   "beta": 1.259,
    "dd": -0.2435,
    "profil": "dynamique"
   },
@@ -6579,7 +6578,7 @@
   },
   "HSBA.L": {
    "vol": 0.2835,
-   "beta": 1.0292,
+   "beta": 1.0291,
    "dd": -0.2771,
    "profil": "équilibré"
   },
@@ -6603,7 +6602,7 @@
   },
   "HUBB": {
    "vol": 0.3397,
-   "beta": 1.1619,
+   "beta": 1.162,
    "dd": -0.2745,
    "profil": "équilibré"
   },
@@ -6615,7 +6614,7 @@
   },
   "HWM": {
    "vol": 0.385,
-   "beta": 1.2644,
+   "beta": 1.2645,
    "dd": -0.3647,
    "profil": "dynamique"
   },
@@ -6627,7 +6626,7 @@
   },
   "IBKR": {
    "vol": 0.4178,
-   "beta": 1.8734,
+   "beta": 1.8735,
    "dd": -0.2757,
    "profil": "dynamique"
   },
@@ -6669,7 +6668,7 @@
   },
   "ILMN": {
    "vol": 0.5038,
-   "beta": 1.072,
+   "beta": 1.0721,
    "dd": -0.3435,
    "profil": "dynamique"
   },
@@ -6681,7 +6680,7 @@
   },
   "INGA.AS": {
    "vol": 0.2646,
-   "beta": 0.9615,
+   "beta": 0.9614,
    "dd": -0.2098,
    "profil": "prudent"
   },
@@ -6693,13 +6692,13 @@
   },
   "INTU": {
    "vol": 0.5265,
-   "beta": 0.8974,
+   "beta": 0.8973,
    "dd": -0.613,
    "profil": "dynamique"
   },
   "INVH": {
    "vol": 0.2051,
-   "beta": 0.63,
+   "beta": 0.6299,
    "dd": -0.1451,
    "profil": "prudent"
   },
@@ -6729,13 +6728,13 @@
   },
   "ISP.MI": {
    "vol": 0.2558,
-   "beta": 1.0369,
+   "beta": 1.0368,
    "dd": -0.2157,
    "profil": "prudent"
   },
   "ISRG": {
    "vol": 0.3637,
-   "beta": 1.3312,
+   "beta": 1.3311,
    "dd": -0.44,
    "profil": "équilibré"
   },
@@ -6777,13 +6776,13 @@
   },
   "JBL": {
    "vol": 0.5457,
-   "beta": 1.7049,
+   "beta": 1.705,
    "dd": -0.4142,
    "profil": "dynamique"
   },
   "JCI": {
    "vol": 0.3446,
-   "beta": 1.0955,
+   "beta": 1.0956,
    "dd": -0.18,
    "profil": "équilibré"
   },
@@ -6813,7 +6812,7 @@
   },
   "KER.PA": {
    "vol": 0.4478,
-   "beta": 1.196,
+   "beta": 1.1961,
    "dd": -0.5203,
    "profil": "dynamique"
   },
@@ -6825,7 +6824,7 @@
   },
   "KEYS": {
    "vol": 0.5025,
-   "beta": 1.4762,
+   "beta": 1.4763,
    "dd": -0.3284,
    "profil": "dynamique"
   },
@@ -6849,7 +6848,7 @@
   },
   "KLAC": {
    "vol": 0.6879,
-   "beta": 2.194,
+   "beta": 2.1941,
    "dd": -0.5784,
    "profil": "dynamique"
   },
@@ -6861,7 +6860,7 @@
   },
   "KMI": {
    "vol": 0.2256,
-   "beta": 0.2174,
+   "beta": 0.2173,
    "dd": -0.1221,
    "profil": "prudent"
   },
@@ -6915,7 +6914,7 @@
   },
   "LII": {
    "vol": 0.418,
-   "beta": 1.7241,
+   "beta": 1.724,
    "dd": -0.418,
    "profil": "dynamique"
   },
@@ -6927,7 +6926,7 @@
   },
   "LITE": {
    "vol": 1.0101,
-   "beta": 1.7668,
+   "beta": 1.7669,
    "dd": -0.5937,
    "profil": "dynamique"
   },
@@ -6963,7 +6962,7 @@
   },
   "LRCX": {
    "vol": 0.7307,
-   "beta": 2.286,
+   "beta": 2.2861,
    "dd": -0.6043,
    "profil": "dynamique"
   },
@@ -6993,13 +6992,13 @@
   },
   "LYV": {
    "vol": 0.279,
-   "beta": 0.8995,
+   "beta": 0.8994,
    "dd": -0.1213,
    "profil": "prudent"
   },
   "MA": {
    "vol": 0.2328,
-   "beta": 0.7473,
+   "beta": 0.7472,
    "dd": -0.1848,
    "profil": "prudent"
   },
@@ -7023,7 +7022,7 @@
   },
   "MBG.DE": {
    "vol": 0.2627,
-   "beta": 0.9438,
+   "beta": 0.9437,
    "dd": -0.3759,
    "profil": "prudent"
   },
@@ -7035,13 +7034,13 @@
   },
   "MCD": {
    "vol": 0.2053,
-   "beta": 0.5225,
+   "beta": 0.5224,
    "dd": -0.3146,
    "profil": "prudent"
   },
   "MCHP": {
    "vol": 0.559,
-   "beta": 2.1372,
+   "beta": 2.1371,
    "dd": -0.4614,
    "profil": "dynamique"
   },
@@ -7113,7 +7112,7 @@
   },
   "MNST": {
    "vol": 0.2724,
-   "beta": 0.5769,
+   "beta": 0.5768,
    "dd": -0.177,
    "profil": "prudent"
   },
@@ -7137,7 +7136,7 @@
   },
   "MPWR": {
    "vol": 0.6682,
-   "beta": 2.281,
+   "beta": 2.2811,
    "dd": -0.3285,
    "profil": "dynamique"
   },
@@ -7149,7 +7148,7 @@
   },
   "MRNA": {
    "vol": 1.9417,
-   "beta": 3.0702,
+   "beta": 3.0701,
    "dd": -0.3416,
    "profil": "dynamique"
   },
@@ -7161,7 +7160,7 @@
   },
   "MRVL": {
    "vol": 0.8935,
-   "beta": 2.1579,
+   "beta": 2.1581,
    "dd": -0.6134,
    "profil": "dynamique"
   },
@@ -7191,7 +7190,7 @@
   },
   "MTB": {
    "vol": 0.211,
-   "beta": 1.0359,
+   "beta": 1.0358,
    "dd": -0.2701,
    "profil": "prudent"
   },
@@ -7203,7 +7202,7 @@
   },
   "MU": {
    "vol": 0.8859,
-   "beta": 1.9745,
+   "beta": 1.9746,
    "dd": -0.51,
    "profil": "dynamique"
   },
@@ -7215,19 +7214,19 @@
   },
   "NCLH": {
    "vol": 0.556,
-   "beta": 2.6088,
+   "beta": 2.6089,
    "dd": -0.4357,
    "profil": "dynamique"
   },
   "NDA-FI.HE": {
-   "vol": 0.2223,
-   "beta": 0.7157,
+   "vol": 0.2224,
+   "beta": 0.7155,
    "dd": -0.1552,
    "profil": "prudent"
   },
   "NDAQ": {
    "vol": 0.2911,
-   "beta": 1.0228,
+   "beta": 1.0227,
    "dd": -0.2338,
    "profil": "équilibré"
   },
@@ -7245,7 +7244,7 @@
   },
   "NEM": {
    "vol": 0.4897,
-   "beta": 1.8655,
+   "beta": 1.8656,
    "dd": -0.321,
    "profil": "dynamique"
   },
@@ -7257,7 +7256,7 @@
   },
   "NFLX": {
    "vol": 0.3568,
-   "beta": 0.751,
+   "beta": 0.7509,
    "dd": -0.4737,
    "profil": "équilibré"
   },
@@ -7280,8 +7279,8 @@
    "profil": "équilibré"
   },
   "NOKIA.HE": {
-   "vol": 0.5871,
-   "beta": 1.1915,
+   "vol": 0.5876,
+   "beta": 1.1919,
    "dd": -0.5658,
    "profil": "dynamique"
   },
@@ -7323,7 +7322,7 @@
   },
   "NTRS": {
    "vol": 0.2577,
-   "beta": 1.063,
+   "beta": 1.0629,
    "dd": -0.2144,
    "profil": "prudent"
   },
@@ -7359,13 +7358,13 @@
   },
   "NXPI": {
    "vol": 0.5324,
-   "beta": 1.8432,
+   "beta": 1.8433,
    "dd": -0.3392,
    "profil": "dynamique"
   },
   "O": {
    "vol": 0.1681,
-   "beta": 0.4625,
+   "beta": 0.4624,
    "dd": -0.1892,
    "profil": "prudent"
   },
@@ -7377,7 +7376,7 @@
   },
   "OKE": {
    "vol": 0.2809,
-   "beta": -0.048,
+   "beta": -0.0481,
    "dd": -0.1327,
    "profil": "prudent"
   },
@@ -7389,13 +7388,13 @@
   },
   "OMC": {
    "vol": 0.3558,
-   "beta": 1.2397,
+   "beta": 1.2396,
    "dd": -0.1728,
    "profil": "équilibré"
   },
   "ON": {
    "vol": 0.6747,
-   "beta": 2.1933,
+   "beta": 2.1934,
    "dd": -0.5475,
    "profil": "dynamique"
   },
@@ -7407,13 +7406,13 @@
   },
   "ORA.PA": {
    "vol": 0.25,
-   "beta": 0.1147,
+   "beta": 0.1146,
    "dd": -0.2646,
    "profil": "prudent"
   },
   "ORCL": {
    "vol": 0.6168,
-   "beta": 1.553,
+   "beta": 1.5531,
    "dd": -0.6152,
    "profil": "dynamique"
   },
@@ -7425,7 +7424,7 @@
   },
   "OTIS": {
    "vol": 0.2408,
-   "beta": 0.8987,
+   "beta": 0.8986,
    "dd": -0.3075,
    "profil": "prudent"
   },
@@ -7443,13 +7442,13 @@
   },
   "PANW": {
    "vol": 0.5548,
-   "beta": 0.8486,
+   "beta": 0.8487,
    "dd": -0.2694,
    "profil": "dynamique"
   },
   "PAYX": {
    "vol": 0.3121,
-   "beta": 0.6244,
+   "beta": 0.6243,
    "dd": -0.2432,
    "profil": "équilibré"
   },
@@ -7479,7 +7478,7 @@
   },
   "PFE": {
    "vol": 0.2157,
-   "beta": 0.6311,
+   "beta": 0.631,
    "dd": -0.1597,
    "profil": "prudent"
   },
@@ -7611,7 +7610,7 @@
   },
   "PWR": {
    "vol": 0.5289,
-   "beta": 1.3789,
+   "beta": 1.379,
    "dd": -0.3515,
    "profil": "dynamique"
   },
@@ -7623,13 +7622,13 @@
   },
   "Q": {
    "vol": 0.5743,
-   "beta": 2.1406,
+   "beta": 2.1407,
    "dd": -0.4148,
    "profil": "dynamique"
   },
   "QCOM": {
    "vol": 0.5859,
-   "beta": 2.0299,
+   "beta": 2.03,
    "dd": -0.4131,
    "profil": "dynamique"
   },
@@ -7695,13 +7694,13 @@
   },
   "RL": {
    "vol": 0.3634,
-   "beta": 1.6914,
+   "beta": 1.6915,
    "dd": -0.194,
    "profil": "équilibré"
   },
   "RMD": {
    "vol": 0.3054,
-   "beta": 1.0239,
+   "beta": 1.024,
    "dd": -0.334,
    "profil": "équilibré"
   },
@@ -7809,7 +7808,7 @@
   },
   "SCHW": {
    "vol": 0.2607,
-   "beta": 0.6515,
+   "beta": 0.6514,
    "dd": -0.2253,
    "profil": "prudent"
   },
@@ -7821,7 +7820,7 @@
   },
   "SHEL.L": {
    "vol": 0.2468,
-   "beta": -0.2036,
+   "beta": -0.2037,
    "dd": -0.1982,
    "profil": "prudent"
   },
@@ -7833,19 +7832,19 @@
   },
   "SIE.DE": {
    "vol": 0.3338,
-   "beta": 1.2139,
+   "beta": 1.2138,
    "dd": -0.205,
    "profil": "équilibré"
   },
   "SJM": {
    "vol": 0.2918,
-   "beta": 0.4527,
+   "beta": 0.4526,
    "dd": -0.2282,
    "profil": "équilibré"
   },
   "SKYD": {
    "vol": 0.5791,
-   "beta": 1.0791,
+   "beta": 1.079,
    "dd": -0.5344,
    "profil": "dynamique"
   },
@@ -7863,19 +7862,19 @@
   },
   "SN": {
    "vol": 0.4295,
-   "beta": 1.807,
+   "beta": 1.8071,
    "dd": -0.2574,
    "profil": "dynamique"
   },
   "SNA": {
    "vol": 0.1952,
-   "beta": 1.017,
+   "beta": 1.0169,
    "dd": -0.1979,
    "profil": "prudent"
   },
   "SNPS": {
    "vol": 0.4861,
-   "beta": 1.2936,
+   "beta": 1.2938,
    "dd": -0.3121,
    "profil": "dynamique"
   },
@@ -7917,19 +7916,19 @@
   },
   "STLAP.PA": {
    "vol": 0.5328,
-   "beta": 1.1302,
+   "beta": 1.1301,
    "dd": -0.7345,
    "profil": "dynamique"
   },
   "STLD": {
    "vol": 0.3826,
-   "beta": 1.3627,
+   "beta": 1.3626,
    "dd": -0.2723,
    "profil": "dynamique"
   },
   "STMPA.PA": {
    "vol": 0.605,
-   "beta": 1.6499,
+   "beta": 1.65,
    "dd": -0.5068,
    "profil": "dynamique"
   },
@@ -7941,7 +7940,7 @@
   },
   "STX": {
    "vol": 0.8136,
-   "beta": 1.5915,
+   "beta": 1.5916,
    "dd": -0.5816,
    "profil": "dynamique"
   },
@@ -7995,7 +7994,7 @@
   },
   "T": {
    "vol": 0.29,
-   "beta": 0.1487,
+   "beta": 0.1486,
    "dd": -0.2889,
    "profil": "équilibré"
   },
@@ -8031,19 +8030,19 @@
   },
   "TER": {
    "vol": 0.8348,
-   "beta": 2.4696,
+   "beta": 2.4697,
    "dd": -0.5769,
    "profil": "dynamique"
   },
   "TFC": {
    "vol": 0.2449,
-   "beta": 1.2424,
+   "beta": 1.2423,
    "dd": -0.2483,
    "profil": "prudent"
   },
   "TGT": {
    "vol": 0.3167,
-   "beta": 0.9201,
+   "beta": 0.92,
    "dd": -0.1288,
    "profil": "équilibré"
   },
@@ -8055,13 +8054,13 @@
   },
   "TKO": {
    "vol": 0.3266,
-   "beta": 0.9735,
+   "beta": 0.9734,
    "dd": -0.2325,
    "profil": "équilibré"
   },
   "TMO": {
    "vol": 0.3104,
-   "beta": 1.0341,
+   "beta": 1.0342,
    "dd": -0.3138,
    "profil": "équilibré"
   },
@@ -8103,7 +8102,7 @@
   },
   "TRV": {
    "vol": 0.2147,
-   "beta": 0.4829,
+   "beta": 0.4828,
    "dd": -0.1022,
    "profil": "prudent"
   },
@@ -8151,7 +8150,7 @@
   },
   "TWLO": {
    "vol": 0.6562,
-   "beta": 1.1125,
+   "beta": 1.1126,
    "dd": -0.4507,
    "profil": "dynamique"
   },
@@ -8205,7 +8204,7 @@
   },
   "UHS": {
    "vol": 0.3545,
-   "beta": 0.5824,
+   "beta": 0.5823,
    "dd": -0.3986,
    "profil": "équilibré"
   },
@@ -8223,7 +8222,7 @@
   },
   "UNH": {
    "vol": 0.3635,
-   "beta": 0.6939,
+   "beta": 0.694,
    "dd": -0.2673,
    "profil": "équilibré"
   },
@@ -8253,7 +8252,7 @@
   },
   "V": {
    "vol": 0.2276,
-   "beta": 0.7601,
+   "beta": 0.76,
    "dd": -0.1718,
    "profil": "prudent"
   },
@@ -8265,7 +8264,7 @@
   },
   "VICI": {
    "vol": 0.1978,
-   "beta": 0.6211,
+   "beta": 0.621,
    "dd": -0.2335,
    "profil": "prudent"
   },
@@ -8319,7 +8318,7 @@
   },
   "VRT": {
    "vol": 0.7397,
-   "beta": 2.049,
+   "beta": 2.0491,
    "dd": -0.5582,
    "profil": "dynamique"
   },
@@ -8373,7 +8372,7 @@
   },
   "WDC": {
    "vol": 0.8632,
-   "beta": 2.0498,
+   "beta": 2.0499,
    "dd": -0.6502,
    "profil": "dynamique"
   },
@@ -8385,7 +8384,7 @@
   },
   "WELL": {
    "vol": 0.2291,
-   "beta": 0.3896,
+   "beta": 0.3895,
    "dd": -0.1195,
    "profil": "prudent"
   },
@@ -8397,7 +8396,7 @@
   },
   "WM": {
    "vol": 0.2078,
-   "beta": 0.2658,
+   "beta": 0.2657,
    "dd": -0.1737,
    "profil": "prudent"
   },
@@ -8415,13 +8414,13 @@
   },
   "WRB": {
    "vol": 0.2096,
-   "beta": 0.1394,
+   "beta": 0.1393,
    "dd": -0.1347,
    "profil": "prudent"
   },
   "WSM": {
    "vol": 0.3772,
-   "beta": 1.9181,
+   "beta": 1.9182,
    "dd": -0.3505,
    "profil": "dynamique"
   },
@@ -8445,13 +8444,13 @@
   },
   "WYNN": {
    "vol": 0.3287,
-   "beta": 1.4155,
+   "beta": 1.4156,
    "dd": -0.4134,
    "profil": "équilibré"
   },
   "XEL": {
    "vol": 0.1922,
-   "beta": 0.4853,
+   "beta": 0.4852,
    "dd": -0.1539,
    "profil": "prudent"
   },
@@ -8463,7 +8462,7 @@
   },
   "XYL": {
    "vol": 0.313,
-   "beta": 1.1846,
+   "beta": 1.1845,
    "dd": -0.3922,
    "profil": "équilibré"
   },
@@ -8475,7 +8474,7 @@
   },
   "YUM": {
    "vol": 0.2398,
-   "beta": 0.5658,
+   "beta": 0.5657,
    "dd": -0.1891,
    "profil": "prudent"
   },
@@ -8487,7 +8486,7 @@
   },
   "ZBRA": {
    "vol": 0.4826,
-   "beta": 1.8472,
+   "beta": 1.8473,
    "dd": -0.273,
    "profil": "dynamique"
   },
@@ -8507,26 +8506,26 @@
     {
      "ticker": "LH",
      "name": "Labcorp",
-     "p5": 0.5072301616802117,
-     "rang": 9,
+     "p5": 0.5074666684035154,
+     "rang": 5,
      "vol": 0.24029178669542456,
-     "beta": 0.8190065729054464
+     "beta": 0.819016600348764
     },
     {
      "ticker": "DGX",
      "name": "Quest Diagnostics",
-     "p5": 0.5054685185534465,
-     "rang": 20,
+     "p5": 0.5056807788657869,
+     "rang": 14,
      "vol": 0.23808492817767535,
-     "beta": 0.5044721405158266
+     "beta": 0.5044673146428641
     },
     {
      "ticker": "FAST",
      "name": "Fastenal",
-     "p5": 0.505231635440541,
-     "rang": 25,
+     "p5": 0.5051895352718576,
+     "rang": 23,
      "vol": 0.2492992542336285,
-     "beta": 1.106799471560682
+     "beta": 1.1068088482346183
     }
    ]
   },
@@ -8536,28 +8535,28 @@
    "vol_max": 0.37082293254959053,
    "top": [
     {
-     "ticker": "HRL",
-     "name": "Hormel Foods",
-     "p5": 0.5068785315548181,
-     "rang": 12,
-     "vol": 0.32000185029883416,
-     "beta": 0.48489879121090046
-    },
-    {
      "ticker": "DOC",
      "name": "Healthpeak Properties",
-     "p5": 0.5064024732533028,
-     "rang": 15,
-     "vol": 0.29300328475583276,
-     "beta": 0.8883348321522898
+     "p5": 0.5068629371726916,
+     "rang": 7,
+     "vol": 0.29300328631276557,
+     "beta": 0.8883235948889874
+    },
+    {
+     "ticker": "HRL",
+     "name": "Hormel Foods",
+     "p5": 0.5060880249834554,
+     "rang": 11,
+     "vol": 0.32000185029883416,
+     "beta": 0.4849123694053862
     },
     {
      "ticker": "ROST",
      "name": "Ross Stores",
-     "p5": 0.5058610233238333,
-     "rang": 16,
+     "p5": 0.5056916117649588,
+     "rang": 13,
      "vol": 0.2849614226018185,
-     "beta": 1.0174624527846718
+     "beta": 1.0174786759270185
     }
    ]
   },
@@ -8569,26 +8568,26 @@
     {
      "ticker": "SN",
      "name": "SharkNinja",
-     "p5": 0.5139125706624398,
+     "p5": 0.5121947016228615,
      "rang": 1,
      "vol": 0.42947365090445594,
-     "beta": 1.807013188539034
+     "beta": 1.807147532280943
+    },
+    {
+     "ticker": "LYB",
+     "name": "LyondellBasell",
+     "p5": 0.5080934327912432,
+     "rang": 2,
+     "vol": 0.4245903096128499,
+     "beta": -0.23512473755968574
     },
     {
      "ticker": "AMAT",
      "name": "Applied Materials",
-     "p5": 0.5094597090151973,
-     "rang": 2,
-     "vol": 0.6851638127432704,
-     "beta": 2.133438222128227
-    },
-    {
-     "ticker": "KER.PA",
-     "name": "Kering",
-     "p5": 0.5092713187541189,
+     "p5": 0.5080727314582121,
      "rang": 3,
-     "vol": 0.4477600422293099,
-     "beta": 1.1960165990482137
+     "vol": 0.6851638127432704,
+     "beta": 2.133543742654507
     }
    ]
   }
@@ -8597,680 +8596,680 @@
   {
    "ticker": "KER.PA",
    "name": "Kering",
-   "rang": 3,
-   "p5": 0.5092713187541189,
+   "rang": 10,
+   "p5": 0.5065834255995023,
    "ret5": -0.0773,
    "ret20": -0.1652
   },
   {
    "ticker": "OR.PA",
    "name": "L'Oréal",
-   "rang": 32,
-   "p5": 0.5049060505007917,
+   "rang": 29,
+   "p5": 0.504754083209776,
    "ret5": -0.0239,
    "ret20": 0.021
   },
   {
    "ticker": "ASML",
    "name": "ASML",
-   "rang": 51,
-   "p5": 0.5037430467942227,
+   "rang": 46,
+   "p5": 0.5037886857989028,
    "ret5": 0.0613,
    "ret20": 0.0104
   },
   {
    "ticker": "ABI.BR",
    "name": "AB InBev",
-   "rang": 57,
-   "p5": 0.5035551418462724,
+   "rang": 53,
+   "p5": 0.503504192071419,
    "ret5": -0.014,
    "ret20": -0.0294
   },
   {
    "ticker": "IBE.MC",
    "name": "Iberdrola",
-   "rang": 76,
-   "p5": 0.5027918855389474,
+   "rang": 85,
+   "p5": 0.5023066255661464,
    "ret5": 0.0154,
    "ret20": 0.0381
   },
   {
-   "ticker": "BAYN.DE",
-   "name": "Bayer",
-   "rang": 108,
-   "p5": 0.5021236739748419,
-   "ret5": -0.0184,
-   "ret20": 0.0653
-  },
-  {
-   "ticker": "UCG.MI",
-   "name": "UniCredit",
-   "rang": 116,
-   "p5": 0.5019853398449776,
-   "ret5": 0.0429,
-   "ret20": 0.0623
+   "ticker": "ENEL.MI",
+   "name": "Enel",
+   "rang": 118,
+   "p5": 0.5015317384875295,
+   "ret5": 0.0055,
+   "ret20": 0.0606
   },
   {
    "ticker": "ALV.DE",
    "name": "Allianz",
    "rang": 119,
-   "p5": 0.501910636543333,
+   "p5": 0.5014980421462529,
    "ret5": 0.0553,
    "ret20": 0.0435
   },
   {
-   "ticker": "STLAP.PA",
-   "name": "Stellantis",
-   "rang": 128,
-   "p5": 0.5017470655261628,
-   "ret5": 0.0067,
-   "ret20": -0.0862
-  },
-  {
-   "ticker": "ENEL.MI",
-   "name": "Enel",
-   "rang": 129,
-   "p5": 0.501746354894177,
-   "ret5": 0.0055,
-   "ret20": 0.0606
+   "ticker": "UCG.MI",
+   "name": "UniCredit",
+   "rang": 125,
+   "p5": 0.5013332524047232,
+   "ret5": 0.0429,
+   "ret20": 0.0623
   },
   {
    "ticker": "VIE.PA",
    "name": "Veolia",
-   "rang": 136,
-   "p5": 0.5016572318223447,
+   "rang": 126,
+   "p5": 0.5013310430011524,
    "ret5": -0.0209,
    "ret20": 0.0415
   },
   {
+   "ticker": "BAYN.DE",
+   "name": "Bayer",
+   "rang": 131,
+   "p5": 0.5012574196094358,
+   "ret5": -0.0184,
+   "ret20": 0.0653
+  },
+  {
    "ticker": "ABBN.SW",
    "name": "ABB",
-   "rang": 148,
-   "p5": 0.5014177475228593,
+   "rang": 142,
+   "p5": 0.5010308567599594,
    "ret5": 0.0252,
    "ret20": 0.0578
   },
   {
+   "ticker": "AD.AS",
+   "name": "Ahold Delhaize",
+   "rang": 144,
+   "p5": 0.501020978699692,
+   "ret5": 0.0031,
+   "ret20": 0.0175
+  },
+  {
+   "ticker": "ENGI.PA",
+   "name": "Engie",
+   "rang": 145,
+   "p5": 0.5010154710725554,
+   "ret5": 0.0004,
+   "ret20": 0.0654
+  },
+  {
    "ticker": "BAS.DE",
    "name": "BASF",
-   "rang": 154,
-   "p5": 0.5012475145454369,
+   "rang": 149,
+   "p5": 0.5009672587330254,
    "ret5": 0.0064,
    "ret20": 0.0161
   },
   {
+   "ticker": "CS.PA",
+   "name": "AXA",
+   "rang": 150,
+   "p5": 0.5009459778781212,
+   "ret5": 0.0441,
+   "ret20": 0.06
+  },
+  {
+   "ticker": "RACE.MI",
+   "name": "Ferrari",
+   "rang": 152,
+   "p5": 0.5009329874270619,
+   "ret5": 0.036,
+   "ret20": 0.0628
+  },
+  {
+   "ticker": "BNP.PA",
+   "name": "BNP Paribas",
+   "rang": 157,
+   "p5": 0.5008619013903741,
+   "ret5": 0.0427,
+   "ret20": 0.0411
+  },
+  {
    "ticker": "PUB.PA",
    "name": "Publicis",
-   "rang": 162,
-   "p5": 0.5011243933821334,
+   "rang": 168,
+   "p5": 0.5006946438673504,
    "ret5": -0.0024,
    "ret20": 0.0281
   },
   {
    "ticker": "TTE.PA",
    "name": "TotalEnergies",
-   "rang": 163,
-   "p5": 0.5010908992307656,
+   "rang": 179,
+   "p5": 0.5005353478396551,
    "ret5": 0.0666,
    "ret20": 0.0148
   },
   {
-   "ticker": "ENGI.PA",
-   "name": "Engie",
-   "rang": 168,
-   "p5": 0.5010363340154425,
-   "ret5": 0.0004,
-   "ret20": 0.0654
-  },
-  {
-   "ticker": "AI.PA",
-   "name": "Air Liquide",
-   "rang": 174,
-   "p5": 0.5008634233883864,
-   "ret5": -0.0028,
-   "ret20": -0.0216
-  },
-  {
-   "ticker": "AD.AS",
-   "name": "Ahold Delhaize",
-   "rang": 176,
-   "p5": 0.5008373937043786,
-   "ret5": 0.0031,
-   "ret20": 0.0175
-  },
-  {
-   "ticker": "RACE.MI",
-   "name": "Ferrari",
-   "rang": 178,
-   "p5": 0.5008237581782324,
-   "ret5": 0.036,
-   "ret20": 0.0628
-  },
-  {
-   "ticker": "CS.PA",
-   "name": "AXA",
-   "rang": 179,
-   "p5": 0.5008235491572872,
-   "ret5": 0.0441,
-   "ret20": 0.06
-  },
-  {
-   "ticker": "DB1.DE",
-   "name": "Deutsche Börse",
-   "rang": 182,
-   "p5": 0.5008187671710967,
-   "ret5": 0.0247,
-   "ret20": 0.0107
-  },
-  {
-   "ticker": "RHM.DE",
-   "name": "Rheinmetall",
-   "rang": 187,
-   "p5": 0.5007857822980084,
-   "ret5": -0.0459,
-   "ret20": 0.0837
-  },
-  {
-   "ticker": "AC.PA",
-   "name": "Accor",
-   "rang": 195,
-   "p5": 0.5006593212197912,
-   "ret5": -0.0205,
-   "ret20": 0.0033
-  },
-  {
-   "ticker": "NDA-FI.HE",
-   "name": "Nordea",
-   "rang": 196,
-   "p5": 0.5005998663278506,
-   "ret5": 0.0155,
-   "ret20": -0.0364
-  },
-  {
-   "ticker": "BNP.PA",
-   "name": "BNP Paribas",
-   "rang": 199,
-   "p5": 0.5005803843064891,
-   "ret5": 0.0427,
-   "ret20": 0.0411
-  },
-  {
-   "ticker": "NESN.SW",
-   "name": "Nestlé",
-   "rang": 210,
-   "p5": 0.5004980506746058,
-   "ret5": -0.0203,
-   "ret20": -0.0043
-  },
-  {
-   "ticker": "EL.PA",
-   "name": "EssilorLuxottica",
-   "rang": 220,
-   "p5": 0.5003737419558971,
-   "ret5": -0.0474,
-   "ret20": -0.0996
-  },
-  {
-   "ticker": "AIR.PA",
-   "name": "Airbus",
-   "rang": 226,
-   "p5": 0.5003247715524975,
-   "ret5": 0.0365,
-   "ret20": 0.0711
-  },
-  {
-   "ticker": "DHL.DE",
-   "name": "DHL Group",
-   "rang": 236,
-   "p5": 0.5002317890153296,
-   "ret5": 0.03,
-   "ret20": 0.0256
-  },
-  {
-   "ticker": "LR.PA",
-   "name": "Legrand",
-   "rang": 238,
-   "p5": 0.5002128838281903,
-   "ret5": 0.036,
-   "ret20": 0.0798
-  },
-  {
-   "ticker": "ITX.MC",
-   "name": "Inditex",
-   "rang": 246,
-   "p5": 0.5001199175839139,
-   "ret5": 0.0158,
-   "ret20": 0.0165
-  },
-  {
-   "ticker": "SAF.PA",
-   "name": "Safran",
-   "rang": 247,
-   "p5": 0.5001055377081601,
-   "ret5": 0.0273,
-   "ret20": 0.0819
-  },
-  {
    "ticker": "NOVN.SW",
    "name": "Novartis",
-   "rang": 250,
-   "p5": 0.5000595886054716,
+   "rang": 193,
+   "p5": 0.5003463263901398,
    "ret5": -0.0054,
    "ret20": 0.0078
   },
   {
+   "ticker": "AC.PA",
+   "name": "Accor",
+   "rang": 197,
+   "p5": 0.5002614657520273,
+   "ret5": -0.0205,
+   "ret20": 0.0033
+  },
+  {
+   "ticker": "DB1.DE",
+   "name": "Deutsche Börse",
+   "rang": 203,
+   "p5": 0.5001982926678934,
+   "ret5": 0.0247,
+   "ret20": 0.0107
+  },
+  {
+   "ticker": "AI.PA",
+   "name": "Air Liquide",
+   "rang": 209,
+   "p5": 0.500138194930132,
+   "ret5": -0.0028,
+   "ret20": -0.0216
+  },
+  {
+   "ticker": "DHL.DE",
+   "name": "DHL Group",
+   "rang": 220,
+   "p5": 0.49999262145365775,
+   "ret5": 0.03,
+   "ret20": 0.0256
+  },
+  {
+   "ticker": "STLAP.PA",
+   "name": "Stellantis",
+   "rang": 222,
+   "p5": 0.4999781575420043,
+   "ret5": 0.0067,
+   "ret20": -0.0862
+  },
+  {
+   "ticker": "AIR.PA",
+   "name": "Airbus",
+   "rang": 224,
+   "p5": 0.4999574152873498,
+   "ret5": 0.0365,
+   "ret20": 0.0711
+  },
+  {
+   "ticker": "INGA.AS",
+   "name": "ING",
+   "rang": 226,
+   "p5": 0.4999353181834867,
+   "ret5": 0.0396,
+   "ret20": -0.0068
+  },
+  {
+   "ticker": "SAN.PA",
+   "name": "Sanofi",
+   "rang": 245,
+   "p5": 0.4997366379310981,
+   "ret5": 0.0059,
+   "ret20": 0.0611
+  },
+  {
+   "ticker": "NESN.SW",
+   "name": "Nestlé",
+   "rang": 251,
+   "p5": 0.499717633372946,
+   "ret5": -0.0203,
+   "ret20": -0.0043
+  },
+  {
+   "ticker": "ITX.MC",
+   "name": "Inditex",
+   "rang": 254,
+   "p5": 0.4996469811625377,
+   "ret5": 0.0158,
+   "ret20": 0.0165
+  },
+  {
+   "ticker": "LR.PA",
+   "name": "Legrand",
+   "rang": 267,
+   "p5": 0.49953941791354245,
+   "ret5": 0.036,
+   "ret20": 0.0798
+  },
+  {
    "ticker": "BA.L",
    "name": "BAE Systems",
-   "rang": 262,
-   "p5": 0.49985911655634,
+   "rang": 269,
+   "p5": 0.499497362062438,
    "ret5": 0.0,
    "ret20": 0.1515
   },
   {
    "ticker": "SIE.DE",
    "name": "Siemens",
-   "rang": 264,
-   "p5": 0.4998192644398486,
+   "rang": 278,
+   "p5": 0.4994133843768428,
    "ret5": 0.0306,
    "ret20": 0.0198
   },
   {
-   "ticker": "SAAB-B.ST",
-   "name": "Saab",
-   "rang": 273,
-   "p5": 0.49969945652493986,
-   "ret5": 0.013,
-   "ret20": 0.2067
-  },
-  {
    "ticker": "BP.L",
    "name": "BP",
-   "rang": 281,
-   "p5": 0.49959265978412115,
+   "rang": 284,
+   "p5": 0.49933714756245406,
    "ret5": 0.0699,
    "ret20": 0.0404
   },
   {
-   "ticker": "UBSG.SW",
-   "name": "UBS",
-   "rang": 284,
-   "p5": 0.4995853329580771,
-   "ret5": 0.0359,
-   "ret20": 0.0054
+   "ticker": "NDA-FI.HE",
+   "name": "Nordea",
+   "rang": 290,
+   "p5": 0.49929596737845056,
+   "ret5": 0.0213,
+   "ret20": -0.0309
   },
   {
-   "ticker": "RNO.PA",
-   "name": "Renault",
-   "rang": 285,
-   "p5": 0.49954783952259474,
-   "ret5": 0.0302,
-   "ret20": 0.0587
+   "ticker": "SAF.PA",
+   "name": "Safran",
+   "rang": 298,
+   "p5": 0.4992240865696259,
+   "ret5": 0.0273,
+   "ret20": 0.0819
   },
   {
-   "ticker": "DG.PA",
-   "name": "Vinci",
-   "rang": 294,
-   "p5": 0.49947335652183245,
-   "ret5": -0.0322,
-   "ret20": 0.0219
+   "ticker": "EL.PA",
+   "name": "EssilorLuxottica",
+   "rang": 300,
+   "p5": 0.4992106153133644,
+   "ret5": -0.0474,
+   "ret20": -0.0996
   },
   {
    "ticker": "ENI.MI",
    "name": "Eni",
-   "rang": 301,
-   "p5": 0.49940264087740127,
+   "rang": 305,
+   "p5": 0.4991970484585769,
    "ret5": 0.0825,
    "ret20": 0.0499
   },
   {
-   "ticker": "RI.PA",
-   "name": "Pernod Ricard",
-   "rang": 302,
-   "p5": 0.499399506957787,
-   "ret5": -0.043,
-   "ret20": -0.0288
-  },
-  {
-   "ticker": "SU.PA",
-   "name": "Schneider Electric",
+   "ticker": "RNO.PA",
+   "name": "Renault",
    "rang": 307,
-   "p5": 0.49936875198490305,
-   "ret5": 0.0397,
-   "ret20": 0.0245
-  },
-  {
-   "ticker": "ARGX.BR",
-   "name": "argenx",
-   "rang": 310,
-   "p5": 0.49931139644489025,
-   "ret5": 0.0114,
-   "ret20": 0.1933
-  },
-  {
-   "ticker": "MC.PA",
-   "name": "LVMH",
-   "rang": 322,
-   "p5": 0.49920293162330637,
-   "ret5": -0.0078,
-   "ret20": -0.0558
-  },
-  {
-   "ticker": "INGA.AS",
-   "name": "ING",
-   "rang": 323,
-   "p5": 0.4992006206725258,
-   "ret5": 0.0396,
-   "ret20": -0.0068
-  },
-  {
-   "ticker": "AM.PA",
-   "name": "Dassault Aviation",
-   "rang": 329,
-   "p5": 0.4991451200606664,
-   "ret5": 0.0212,
-   "ret20": 0.2236
+   "p5": 0.49915687254459234,
+   "ret5": 0.0302,
+   "ret20": 0.0587
   },
   {
    "ticker": "MUV2.DE",
    "name": "Munich Re",
-   "rang": 335,
-   "p5": 0.4990983754825713,
+   "rang": 311,
+   "p5": 0.499096732158291,
    "ret5": 0.0311,
    "ret20": 0.0055
   },
   {
    "ticker": "DTE.DE",
    "name": "Deutsche Telekom",
-   "rang": 341,
-   "p5": 0.4990203005351521,
+   "rang": 316,
+   "p5": 0.499036288357434,
    "ret5": 0.0622,
    "ret20": 0.0764
   },
   {
-   "ticker": "ADS.DE",
-   "name": "Adidas",
-   "rang": 350,
-   "p5": 0.4989761796630957,
-   "ret5": 0.0215,
-   "ret20": -0.0384
+   "ticker": "DG.PA",
+   "name": "Vinci",
+   "rang": 322,
+   "p5": 0.4989992019815424,
+   "ret5": -0.0322,
+   "ret20": 0.0219
   },
   {
-   "ticker": "SAN.PA",
-   "name": "Sanofi",
-   "rang": 352,
-   "p5": 0.49896937200048264,
-   "ret5": 0.0059,
-   "ret20": 0.0611
+   "ticker": "UBSG.SW",
+   "name": "UBS",
+   "rang": 328,
+   "p5": 0.4989511747129357,
+   "ret5": 0.0359,
+   "ret20": 0.0054
+  },
+  {
+   "ticker": "RI.PA",
+   "name": "Pernod Ricard",
+   "rang": 336,
+   "p5": 0.49888210561465696,
+   "ret5": -0.043,
+   "ret20": -0.0288
+  },
+  {
+   "ticker": "RHM.DE",
+   "name": "Rheinmetall",
+   "rang": 343,
+   "p5": 0.49885044752292557,
+   "ret5": -0.0459,
+   "ret20": 0.0837
   },
   {
    "ticker": "ML.PA",
    "name": "Michelin",
-   "rang": 356,
-   "p5": 0.4989089480525096,
+   "rang": 346,
+   "p5": 0.49882898342476406,
    "ret5": 0.0139,
    "ret20": 0.0487
   },
   {
+   "ticker": "MC.PA",
+   "name": "LVMH",
+   "rang": 350,
+   "p5": 0.4988229979483006,
+   "ret5": -0.0078,
+   "ret20": -0.0558
+  },
+  {
    "ticker": "AZN.L",
    "name": "AstraZeneca",
-   "rang": 369,
-   "p5": 0.49874290114728587,
+   "rang": 351,
+   "p5": 0.4988186045176161,
    "ret5": -0.0154,
    "ret20": -0.0156
   },
   {
-   "ticker": "HSBA.L",
-   "name": "HSBC",
-   "rang": 373,
-   "p5": 0.4987086995451746,
-   "ret5": 0.0176,
-   "ret20": -0.0308
+   "ticker": "ADS.DE",
+   "name": "Adidas",
+   "rang": 355,
+   "p5": 0.49879223743506373,
+   "ret5": 0.0215,
+   "ret20": -0.0384
   },
   {
-   "ticker": "RR.L",
-   "name": "Rolls-Royce",
-   "rang": 379,
-   "p5": 0.49865081479082785,
-   "ret5": 0.0481,
-   "ret20": 0.1342
-  },
-  {
-   "ticker": "CAP.PA",
-   "name": "Capgemini",
-   "rang": 385,
-   "p5": 0.49861747208575813,
-   "ret5": 0.0295,
-   "ret20": 0.0625
-  },
-  {
-   "ticker": "BBVA.MC",
-   "name": "BBVA",
-   "rang": 389,
-   "p5": 0.4984914227766317,
-   "ret5": 0.0397,
-   "ret20": -0.0205
-  },
-  {
-   "ticker": "IFX.DE",
-   "name": "Infineon",
-   "rang": 398,
-   "p5": 0.49842980766755635,
-   "ret5": 0.09,
-   "ret20": 0.113
-  },
-  {
-   "ticker": "ULVR.L",
-   "name": "Unilever",
-   "rang": 401,
-   "p5": 0.4983586714673754,
-   "ret5": -0.0047,
-   "ret20": 0.0224
+   "ticker": "SAAB-B.ST",
+   "name": "Saab",
+   "rang": 358,
+   "p5": 0.4987736189817191,
+   "ret5": 0.013,
+   "ret20": 0.2067
   },
   {
    "ticker": "ACA.PA",
    "name": "Crédit Agricole",
-   "rang": 402,
-   "p5": 0.4983561325975141,
+   "rang": 367,
+   "p5": 0.49866167907223935,
    "ret5": 0.0218,
    "ret20": 0.0072
   },
   {
+   "ticker": "SU.PA",
+   "name": "Schneider Electric",
+   "rang": 368,
+   "p5": 0.4986558300770936,
+   "ret5": 0.0397,
+   "ret20": 0.0245
+  },
+  {
+   "ticker": "BBVA.MC",
+   "name": "BBVA",
+   "rang": 372,
+   "p5": 0.49860130847527456,
+   "ret5": 0.0397,
+   "ret20": -0.0205
+  },
+  {
    "ticker": "SGO.PA",
    "name": "Saint-Gobain",
-   "rang": 407,
-   "p5": 0.498284134094015,
+   "rang": 375,
+   "p5": 0.49856408181897566,
    "ret5": -0.0129,
    "ret20": -0.0025
   },
   {
+   "ticker": "IFX.DE",
+   "name": "Infineon",
+   "rang": 376,
+   "p5": 0.4985572521121322,
+   "ret5": 0.09,
+   "ret20": 0.113
+  },
+  {
+   "ticker": "AM.PA",
+   "name": "Dassault Aviation",
+   "rang": 379,
+   "p5": 0.4985248954648579,
+   "ret5": 0.0212,
+   "ret20": 0.2236
+  },
+  {
+   "ticker": "ULVR.L",
+   "name": "Unilever",
+   "rang": 383,
+   "p5": 0.49849498901925926,
+   "ret5": -0.0047,
+   "ret20": 0.0224
+  },
+  {
+   "ticker": "HSBA.L",
+   "name": "HSBC",
+   "rang": 395,
+   "p5": 0.4983752998135439,
+   "ret5": 0.0176,
+   "ret20": -0.0308
+  },
+  {
    "ticker": "BN.PA",
    "name": "Danone",
-   "rang": 410,
-   "p5": 0.4982666923004949,
+   "rang": 396,
+   "p5": 0.4983674872163241,
    "ret5": -0.0078,
    "ret20": -0.0389
   },
   {
+   "ticker": "GSK.L",
+   "name": "GSK",
+   "rang": 404,
+   "p5": 0.4982738398613112,
+   "ret5": -0.0089,
+   "ret20": -0.0003
+  },
+  {
+   "ticker": "ARGX.BR",
+   "name": "argenx",
+   "rang": 406,
+   "p5": 0.49824336081615933,
+   "ret5": 0.0114,
+   "ret20": 0.1933
+  },
+  {
+   "ticker": "STMPA.PA",
+   "name": "STMicroelectronics",
+   "rang": 411,
+   "p5": 0.4981713770232967,
+   "ret5": 0.1175,
+   "ret20": 0.1655
+  },
+  {
+   "ticker": "CAP.PA",
+   "name": "Capgemini",
+   "rang": 413,
+   "p5": 0.4981186270811152,
+   "ret5": 0.0295,
+   "ret20": 0.0625
+  },
+  {
+   "ticker": "NOVO-B.CO",
+   "name": "Novo Nordisk",
+   "rang": 431,
+   "p5": 0.4979232699244932,
+   "ret5": -0.0033,
+   "ret20": -0.0044
+  },
+  {
+   "ticker": "SHEL.L",
+   "name": "Shell",
+   "rang": 435,
+   "p5": 0.4978656741449028,
+   "ret5": 0.0862,
+   "ret20": 0.0731
+  },
+  {
+   "ticker": "MBG.DE",
+   "name": "Mercedes-Benz",
+   "rang": 440,
+   "p5": 0.49783294206925066,
+   "ret5": 0.047,
+   "ret20": 0.0443
+  },
+  {
+   "ticker": "ISP.MI",
+   "name": "Intesa Sanpaolo",
+   "rang": 444,
+   "p5": 0.49777222743819205,
+   "ret5": 0.0426,
+   "ret20": 0.0033
+  },
+  {
+   "ticker": "RR.L",
+   "name": "Rolls-Royce",
+   "rang": 447,
+   "p5": 0.4977607703834666,
+   "ret5": 0.0481,
+   "ret20": 0.1342
+  },
+  {
    "ticker": "DSY.PA",
    "name": "Dassault Systèmes",
-   "rang": 428,
-   "p5": 0.4980528930220358,
+   "rang": 471,
+   "p5": 0.49749658724951706,
    "ret5": 0.0148,
    "ret20": 0.0447
   },
   {
    "ticker": "SAP.DE",
    "name": "SAP",
-   "rang": 445,
-   "p5": 0.4978721283853725,
+   "rang": 472,
+   "p5": 0.49749658724951706,
    "ret5": 0.0212,
    "ret20": -0.0137
   },
   {
-   "ticker": "GSK.L",
-   "name": "GSK",
-   "rang": 446,
-   "p5": 0.4978564875429896,
-   "ret5": -0.0089,
-   "ret20": -0.0003
-  },
-  {
-   "ticker": "STMPA.PA",
-   "name": "STMicroelectronics",
-   "rang": 459,
-   "p5": 0.4976393504534777,
-   "ret5": 0.1175,
-   "ret20": 0.1655
-  },
-  {
-   "ticker": "ISP.MI",
-   "name": "Intesa Sanpaolo",
-   "rang": 461,
-   "p5": 0.49762952639216557,
-   "ret5": 0.0426,
-   "ret20": 0.0033
-  },
-  {
-   "ticker": "NOVO-B.CO",
-   "name": "Novo Nordisk",
-   "rang": 467,
-   "p5": 0.4975690043454558,
-   "ret5": -0.0033,
-   "ret20": -0.0044
-  },
-  {
-   "ticker": "GLE.PA",
-   "name": "Société Générale",
-   "rang": 489,
-   "p5": 0.49722137965864643,
-   "ret5": 0.0723,
-   "ret20": 0.0908
-  },
-  {
-   "ticker": "MBG.DE",
-   "name": "Mercedes-Benz",
-   "rang": 490,
-   "p5": 0.4972175999390612,
-   "ret5": 0.047,
-   "ret20": 0.0443
-  },
-  {
-   "ticker": "SHEL.L",
-   "name": "Shell",
-   "rang": 491,
-   "p5": 0.49720875139434884,
-   "ret5": 0.0862,
-   "ret20": 0.0731
-  },
-  {
-   "ticker": "ORA.PA",
-   "name": "Orange",
-   "rang": 495,
-   "p5": 0.49717598612348674,
-   "ret5": 0.0371,
-   "ret20": 0.1367
-  },
-  {
-   "ticker": "SAN.MC",
-   "name": "Banco Santander",
-   "rang": 497,
-   "p5": 0.49709519003291774,
-   "ret5": 0.0397,
-   "ret20": 0.0094
-  },
-  {
-   "ticker": "DBK.DE",
-   "name": "Deutsche Bank",
-   "rang": 502,
-   "p5": 0.49698337034951945,
-   "ret5": 0.0563,
-   "ret20": 0.0065
-  },
-  {
    "ticker": "HO.PA",
    "name": "Thales",
-   "rang": 508,
-   "p5": 0.4968863271485084,
+   "rang": 483,
+   "p5": 0.4973726185912413,
    "ret5": 0.0324,
    "ret20": 0.2257
   },
   {
+   "ticker": "GLE.PA",
+   "name": "Société Générale",
+   "rang": 485,
+   "p5": 0.4972779510851335,
+   "ret5": 0.0723,
+   "ret20": 0.0908
+  },
+  {
+   "ticker": "DBK.DE",
+   "name": "Deutsche Bank",
+   "rang": 495,
+   "p5": 0.4971540190584715,
+   "ret5": 0.0563,
+   "ret20": 0.0065
+  },
+  {
    "ticker": "ADYEN.AS",
    "name": "Adyen",
-   "rang": 511,
-   "p5": 0.49683331208442605,
+   "rang": 498,
+   "p5": 0.497125078670412,
    "ret5": 0.0645,
    "ret20": 0.019
   },
   {
-   "ticker": "PRX.AS",
-   "name": "Prosus",
-   "rang": 514,
-   "p5": 0.4967359905044043,
-   "ret5": 0.0462,
-   "ret20": 0.0997
-  },
-  {
-   "ticker": "VOW3.DE",
-   "name": "Volkswagen",
-   "rang": 522,
-   "p5": 0.49656604335169496,
-   "ret5": 0.0252,
-   "ret20": 0.0956
-  },
-  {
-   "ticker": "CA.PA",
-   "name": "Carrefour",
-   "rang": 523,
-   "p5": 0.4965433121957528,
-   "ret5": -0.0227,
-   "ret20": -0.0483
-  },
-  {
-   "ticker": "EN.PA",
-   "name": "Bouygues",
-   "rang": 525,
-   "p5": 0.4965134373805068,
-   "ret5": 0.0466,
-   "ret20": 0.1292
-  },
-  {
    "ticker": "RMS.PA",
    "name": "Hermès",
-   "rang": 528,
-   "p5": 0.4964673546320224,
+   "rang": 499,
+   "p5": 0.497100689319792,
    "ret5": -0.0125,
    "ret20": -0.0544
   },
   {
+   "ticker": "SAN.MC",
+   "name": "Banco Santander",
+   "rang": 502,
+   "p5": 0.4970763010562281,
+   "ret5": 0.0397,
+   "ret20": 0.0094
+  },
+  {
+   "ticker": "CA.PA",
+   "name": "Carrefour",
+   "rang": 506,
+   "p5": 0.4970718368082384,
+   "ret5": -0.0227,
+   "ret20": -0.0483
+  },
+  {
+   "ticker": "VOW3.DE",
+   "name": "Volkswagen",
+   "rang": 513,
+   "p5": 0.4968798918024976,
+   "ret5": 0.0252,
+   "ret20": 0.0956
+  },
+  {
+   "ticker": "ORA.PA",
+   "name": "Orange",
+   "rang": 518,
+   "p5": 0.4966428502771981,
+   "ret5": 0.0371,
+   "ret20": 0.1367
+  },
+  {
    "ticker": "LDO.MI",
    "name": "Leonardo",
-   "rang": 539,
-   "p5": 0.4959273439720375,
+   "rang": 527,
+   "p5": 0.49645874511197663,
    "ret5": 0.0524,
    "ret20": 0.2295
   },
   {
+   "ticker": "NOKIA.HE",
+   "name": "Nokia",
+   "rang": 535,
+   "p5": 0.4961995945214261,
+   "ret5": 0.0751,
+   "ret20": 0.1426
+  },
+  {
+   "ticker": "EN.PA",
+   "name": "Bouygues",
+   "rang": 538,
+   "p5": 0.496059927208786,
+   "ret5": 0.0466,
+   "ret20": 0.1292
+  },
+  {
+   "ticker": "PRX.AS",
+   "name": "Prosus",
+   "rang": 541,
+   "p5": 0.4958480990401823,
+   "ret5": 0.0462,
+   "ret20": 0.0997
+  },
+  {
    "ticker": "BMW.DE",
    "name": "BMW",
-   "rang": 554,
-   "p5": 0.49504648729335665,
+   "rang": 551,
+   "p5": 0.4951403829205502,
    "ret5": 0.0203,
    "ret20": 0.151
   },
   {
-   "ticker": "NOKIA.HE",
-   "name": "Nokia",
-   "rang": 561,
-   "p5": 0.49460713125288214,
-   "ret5": 0.1003,
-   "ret20": 0.1693
-  },
-  {
    "ticker": "ENR.DE",
    "name": "Siemens Energy",
-   "rang": 563,
-   "p5": 0.49454153618709146,
+   "rang": 571,
+   "p5": 0.49356325556112546,
    "ret5": 0.0724,
    "ret20": 0.1257
   }
