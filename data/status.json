@@ -1,10 +1,10 @@
 {
- "genere_utc": "2026-12-23 23:22",
+ "genere_utc": "2026-12-24 11:50",
  "mode": "live",
  "cours_au": "2026-12-23",
- "jours_de_retard": 0,
+ "jours_de_retard": 1,
  "anomalies": [
-  "cours manquants (78 valeurs sur 592, séances du 17/12, 18/12, 21/12, 22/12, 23/12) : ABBN.SW, ABI.BR, AC.PA, ACA.PA, AD.AS, ADS.DE, ADYEN.AS, AES, AI.PA, AIR.PA, ALV.DE, AM.PA, ARGX.BR, BAS.DE, BAYN.DE ...",
+  "cours manquants (2 valeurs sur 592, séances du 17/12, 18/12, 21/12, 22/12, 23/12) : AES, TECH",
   "contrôle croisé des cours indisponible (Stooq : réponse sans cours : <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name= ; Nasdaq : ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=44)",
   "valeurs actives écartées faute d'historique (6) : ROG.SW, SNDK, VYLR, WBD, KVUE, PSKY"
  ],
@@ -24,22 +24,24 @@
   },
   "marches": 16,
   "fondamentaux": {
-   "rafraichies": 55,
+   "rafraichies": 0,
    "sans_cik": 9
   },
   "flux_ok": 5,
   "gdelt_series": 3,
   "gdelt_evenements": {
-   "jours_acquis": 0,
-   "sources": {},
+   "jours_acquis": 1,
+   "sources": {
+    "v1": 1
+   },
    "historique": {
-    "jours": 1113,
+    "jours": 1114,
     "du": "2023-11-18",
-    "au": "2026-12-22"
+    "au": "2026-12-23"
    }
   },
-  "gdelt_signaux": 8560,
-  "nouveaux_articles": 83,
+  "gdelt_signaux": 8565,
+  "nouveaux_articles": 60,
   "univers_du_jour": 592,
   "couverture_indice": {
    "2016": 0.767,
@@ -55,7 +57,7 @@
    "2026": 0.985
   },
   "rejeu": 0,
-  "resolues": 569,
-  "signalees_resolues": 0
+  "resolues": 1180,
+  "signalees_resolues": 3
  }
 }
