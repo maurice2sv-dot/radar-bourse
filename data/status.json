@@ -1,39 +1,40 @@
 {
- "genere_utc": "2026-12-24 11:50",
+ "genere_utc": "2026-12-24 23:44",
  "mode": "live",
- "cours_au": "2026-12-23",
- "jours_de_retard": 1,
+ "cours_au": "2026-12-24",
+ "jours_de_retard": 0,
  "anomalies": [
-  "cours manquants (2 valeurs sur 592, séances du 17/12, 18/12, 21/12, 22/12, 23/12) : AES, TECH",
+  "cours manquants (45 valeurs sur 586, séances du 24/12) : ABI.BR, AC.PA, ACA.PA, AD.AS, ADYEN.AS, AI.PA, AIR.PA, AM.PA, ARGX.BR, BBVA.MC, BN.PA, BNP.PA, CA.PA, CAP.PA, CS.PA ...",
   "contrôle croisé des cours indisponible (Stooq : réponse sans cours : <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name= ; Nasdaq : ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=44)",
-  "valeurs actives écartées faute d'historique (6) : ROG.SW, SNDK, VYLR, WBD, KVUE, PSKY"
+  "valeurs actives écartées faute d'historique (3) : ROG.SW, SNDK, VYLR"
  ],
  "journal": {
-  "changements_de_symbole": 27,
+  "univers": "S&P 500 rafraîchi (503 membres, 0 changements)",
+  "historique": "composition historique fja05680/sp500 jusqu'au 2026-12-21 (773 valeurs)",
+  "changements_de_symbole": 29,
   "valeurs": {
-   "actives": 598,
-   "sorties_suivies": 112,
-   "secteur_manquant": 111
+   "actives": 589,
+   "sorties_suivies": 116,
+   "secteur_manquant": 125
   },
   "cours": [
-   "yfinance (700)"
+   "yfinance (704)"
   ],
   "controle_croise": "contrôle croisé des cours indisponible (Stooq : réponse sans cours : <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name= ; Nasdaq : ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=44)",
   "resultats": {
-   "rafraichies": 0
+   "rafraichies": 2,
+   "sans_donnees": 0
   },
   "marches": 16,
   "fondamentaux": {
-   "rafraichies": 0,
+   "rafraichies": 80,
    "sans_cik": 9
   },
   "flux_ok": 5,
   "gdelt_series": 3,
   "gdelt_evenements": {
-   "jours_acquis": 1,
-   "sources": {
-    "v1": 1
-   },
+   "jours_acquis": 0,
+   "sources": {},
    "historique": {
     "jours": 1114,
     "du": "2023-11-18",
@@ -41,23 +42,23 @@
    }
   },
   "gdelt_signaux": 8565,
-  "nouveaux_articles": 60,
-  "univers_du_jour": 592,
+  "nouveaux_articles": 79,
+  "univers_du_jour": 586,
   "couverture_indice": {
-   "2016": 0.767,
-   "2017": 0.828,
+   "2016": 0.753,
+   "2017": 0.817,
    "2018": 0.85,
-   "2019": 0.875,
-   "2020": 0.896,
-   "2021": 0.912,
-   "2022": 0.932,
+   "2019": 0.877,
+   "2020": 0.898,
+   "2021": 0.914,
+   "2022": 0.934,
    "2023": 0.95,
    "2024": 0.958,
    "2025": 0.97,
-   "2026": 0.985
+   "2026": 0.986
   },
   "rejeu": 0,
-  "resolues": 1180,
-  "signalees_resolues": 3
+  "resolues": 581,
+  "signalees_resolues": 0
  }
 }

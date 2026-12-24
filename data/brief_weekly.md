@@ -1,4 +1,4 @@
-BILAN DE LA SEMAINE au 2026-12-23
+BILAN DE LA SEMAINE au 2026-12-24
 
 A. Secteurs
   Porteurs : Défense (militaire), Aéronautique (militaire), Télécoms (sécuritaire)
@@ -7,19 +7,19 @@ A. Secteurs
   Appréciation : écart marqué entre Défense (en tête) et Luxe (en queue), le thème « militaire » structure la semaine.
 
 B. Mouvements du classement sur la semaine
-  Comparaison avec le 2026-12-16. Plus fortes progressions : Fair Isaac (568e → 23e), Verisign (545e → 11e), Teradyne (578e → 51e)
-  Plus forts reculs : Coinbase (9e → 587e), Nvidia (15e → 588e), Dell Technologies (62e → 585e)
-  Appréciation : 6 % des valeurs ont bougé de 10 places ou moins ; classement très mouvant, les signaux de court terme sont à prendre avec recul.
+  Comparaison avec le 2026-12-17. Plus fortes progressions : Teradyne (589e → 1re), AMD (574e → 3e), Micron Technology (573e → 4e)
+  Plus forts reculs : Devon Energy (26e → 546e), Hilton Worldwide (25e → 533e), SLB (57e → 545e)
+  Appréciation : 7 % des valeurs ont bougé de 10 places ou moins ; classement très mouvant, les signaux de court terme sont à prendre avec recul.
 
 C. Journal des prédictions
-  Taux de réussite : 1 j (en direct) 51 % sur 14426 contre 51 % en répondant toujours pareil; 1 j (rejeu) 44 % sur 374 contre 54 % en répondant toujours pareil; 5 j (en direct) 52 % sur 12059 contre 52 % en répondant toujours pareil; 5 j (rejeu) 45 % sur 374 contre 55 % en répondant toujours pareil; 20 j (en direct) 55 % sur 3137 contre 55 % en répondant toujours pareil; 20 j (rejeu) 50 % sur 374 contre 51 % en répondant toujours pareil
+  Taux de réussite : 1 j (en direct) 51 % sur 14426 contre 51 % en répondant toujours pareil; 1 j (rejeu) 44 % sur 374 contre 54 % en répondant toujours pareil; 5 j (en direct) 52 % sur 12059 contre 52 % en répondant toujours pareil; 5 j (rejeu) 45 % sur 374 contre 55 % en répondant toujours pareil; 20 j (en direct) 56 % sur 3718 contre 55 % en répondant toujours pareil; 20 j (rejeu) 50 % sur 374 contre 51 % en répondant toujours pareil
   En clair : part des prévisions dont le sens s'est révélé juste. « En direct » = prévisions faites avant les faits ; « rejeu » = prévisions recalculées sur le passé récent pour enrichir l'échantillon.
-  Appréciation : meilleur résultat à 1 j (51 %) ; aucun horizon ne fait nettement mieux que la réponse unique.
+  Appréciation : meilleur résultat à 20 j (56 %) ; aucun horizon ne fait nettement mieux que la réponse unique.
 
 D. Marchés sur 20 séances
-  VIX 15,68 (-44,6 %), Taux US 10 ans 5,03 (+0,12 pt), Pétrole WTI 81,29 (-2,9 %), Dollar 106,37 (+2,6 %), Or 3618,60 (+2,3 %), EUR/USD 1,07 (-2,4 %), CAC 40 8355,68 (+4,7 %), DAX 26305,62 (+6,5 %), Euro Stoxx 50 6241,50 (+5,9 %), FTSE 100 10907,40 (+4,6 %), SMI 15090,84 (+2,9 %), Nikkei 225 60196,63 (+5,6 %), Hang Seng 22593,49 (+2,9 %), Shanghai 3578,63 (+2,9 %)
+  VIX 14,82 (-44,7 %), Taux US 10 ans 5,03 (+0,18 pt), Pétrole WTI 80,93 (-5,1 %), Dollar 106,06 (+2,2 %), Or 3646,70 (+1,4 %), EUR/USD 1,07 (-2,5 %), CAC 40 8355,68 (+4,7 %), DAX 26305,62 (+6,5 %), Euro Stoxx 50 6257,19 (+4,0 %), FTSE 100 10938,00 (+3,1 %), SMI 15090,84 (+2,9 %), Nikkei 225 60196,63 (+5,6 %), Hang Seng 22593,49 (+2,9 %), Shanghai 3578,63 (+2,9 %)
   En clair : VIX = nervosité ; taux 10 ans = coût de l'argent à long terme ; pétrole, or, dollar = thermomètres de l'économie mondiale ; Nikkei, Hang Seng, Shanghai = santé des bourses asiatiques.
-  Appréciation : contexte serein, les mouvements de plus de 10 % sur 20 séances signalent les marchés à surveiller. Sur la semaine, le VIX baisse (-8,1 pt).
+  Appréciation : contexte serein, les mouvements de plus de 10 % sur 20 séances signalent les marchés à surveiller. Sur la semaine, le VIX baisse (-5,6 pt).
 
 E. Fiabilité et construction du modèle
   Variables testées (IC en développement) : prix +0,009, actualités +0,010 (écartée), calendrier +0,012 (écartée), marchés +0,009 (écartée), fondamentaux +0,009 (écartée)
