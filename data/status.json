@@ -1,16 +1,13 @@
 {
- "genere_utc": "2026-12-24 23:44",
+ "genere_utc": "2026-12-25 15:02",
  "mode": "live",
  "cours_au": "2026-12-24",
- "jours_de_retard": 0,
+ "jours_de_retard": 1,
  "anomalies": [
-  "cours manquants (45 valeurs sur 586, séances du 24/12) : ABI.BR, AC.PA, ACA.PA, AD.AS, ADYEN.AS, AI.PA, AIR.PA, AM.PA, ARGX.BR, BBVA.MC, BN.PA, BNP.PA, CA.PA, CAP.PA, CS.PA ...",
   "contrôle croisé des cours indisponible (Stooq : réponse sans cours : <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name= ; Nasdaq : ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=44)",
   "valeurs actives écartées faute d'historique (3) : ROG.SW, SNDK, VYLR"
  ],
  "journal": {
-  "univers": "S&P 500 rafraîchi (503 membres, 0 changements)",
-  "historique": "composition historique fja05680/sp500 jusqu'au 2026-12-21 (773 valeurs)",
   "changements_de_symbole": 29,
   "valeurs": {
    "actives": 589,
@@ -22,27 +19,28 @@
   ],
   "controle_croise": "contrôle croisé des cours indisponible (Stooq : réponse sans cours : <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name= ; Nasdaq : ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=44)",
   "resultats": {
-   "rafraichies": 2,
-   "sans_donnees": 0
+   "rafraichies": 0
   },
   "marches": 16,
   "fondamentaux": {
-   "rafraichies": 80,
+   "rafraichies": 77,
    "sans_cik": 9
   },
   "flux_ok": 5,
   "gdelt_series": 3,
   "gdelt_evenements": {
-   "jours_acquis": 0,
-   "sources": {},
+   "jours_acquis": 1,
+   "sources": {
+    "v1": 1
+   },
    "historique": {
-    "jours": 1114,
+    "jours": 1115,
     "du": "2023-11-18",
-    "au": "2026-12-23"
+    "au": "2026-12-24"
    }
   },
-  "gdelt_signaux": 8565,
-  "nouveaux_articles": 79,
+  "gdelt_signaux": 8570,
+  "nouveaux_articles": 64,
   "univers_du_jour": 586,
   "couverture_indice": {
    "2016": 0.753,
@@ -58,7 +56,7 @@
    "2026": 0.986
   },
   "rejeu": 0,
-  "resolues": 581,
+  "resolues": 0,
   "signalees_resolues": 0
  }
 }

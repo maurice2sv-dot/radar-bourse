@@ -7,8 +7,8 @@ A. Secteurs
   Appréciation : écart marqué entre Défense (en tête) et Luxe (en queue), le thème « militaire » structure la semaine.
 
 B. Mouvements du classement sur la semaine
-  Comparaison avec le 2026-12-17. Plus fortes progressions : Teradyne (589e → 1re), AMD (574e → 3e), Micron Technology (573e → 4e)
-  Plus forts reculs : Devon Energy (26e → 546e), Hilton Worldwide (25e → 533e), SLB (57e → 545e)
+  Comparaison avec le 2026-12-17. Plus fortes progressions : Teradyne (589e → 1re), Lam Research (584e → 3e), Intel (576e → 2e)
+  Plus forts reculs : Devon Energy (26e → 549e), Stellantis (61e → 583e), FactSet (33e → 522e)
   Appréciation : 7 % des valeurs ont bougé de 10 places ou moins ; classement très mouvant, les signaux de court terme sont à prendre avec recul.
 
 C. Journal des prédictions
@@ -17,7 +17,7 @@ C. Journal des prédictions
   Appréciation : meilleur résultat à 20 j (56 %) ; aucun horizon ne fait nettement mieux que la réponse unique.
 
 D. Marchés sur 20 séances
-  VIX 14,82 (-44,7 %), Taux US 10 ans 5,03 (+0,18 pt), Pétrole WTI 80,93 (-5,1 %), Dollar 106,06 (+2,2 %), Or 3646,70 (+1,4 %), EUR/USD 1,07 (-2,5 %), CAC 40 8355,68 (+4,7 %), DAX 26305,62 (+6,5 %), Euro Stoxx 50 6257,19 (+4,0 %), FTSE 100 10938,00 (+3,1 %), SMI 15090,84 (+2,9 %), Nikkei 225 60196,63 (+5,6 %), Hang Seng 22593,49 (+2,9 %), Shanghai 3578,63 (+2,9 %)
+  VIX 14,82 (-44,7 %), Taux US 10 ans 5,03 (+0,18 pt), Pétrole WTI 80,93 (-5,1 %), Dollar 106,06 (+2,2 %), Or 3646,70 (+1,4 %), EUR/USD 1,07 (-2,7 %), CAC 40 8382,20 (+3,4 %), DAX 26305,62 (+6,5 %), Euro Stoxx 50 6257,19 (+4,0 %), FTSE 100 10938,00 (+3,1 %), SMI 15090,84 (+2,9 %), Nikkei 225 60615,39 (+5,4 %), Hang Seng 22697,41 (+2,1 %), Shanghai 3583,72 (+3,1 %)
   En clair : VIX = nervosité ; taux 10 ans = coût de l'argent à long terme ; pétrole, or, dollar = thermomètres de l'économie mondiale ; Nikkei, Hang Seng, Shanghai = santé des bourses asiatiques.
   Appréciation : contexte serein, les mouvements de plus de 10 % sur 20 séances signalent les marchés à surveiller. Sur la semaine, le VIX baisse (-5,6 pt).
 
@@ -31,10 +31,10 @@ E. Fiabilité et construction du modèle
   Appréciation : modèle sobre (seuls les prix sont retenus), résultat régulier hors échantillon ; 1 liens actualité × secteur confirmés.
 
 F. Portefeuille fictif
-  Radar sur 5 séances : +4,81 %, moyenne de l'univers +4,07 %
-  Momentum sur 5 séances : +4,72 %, moyenne de l'univers +4,07 %
-  Depuis le 2026-11-30 : radar +1,14 % ; momentum +2,07 % ; moyenne de l'univers +0,35 % ; S&P 500 +0,53 % ; Stoxx 600 +2,05 %
-  Par profil (radar contre moyenne du profil, périodes gagnées) : prudent -2,12 % contre -1,56 %, 2 sur 3 ; équilibré -0,63 % contre -0,31 %, 2 sur 3 ; dynamique +3,80 % contre +2,87 %, 1 sur 3
+  Radar sur 5 séances : +2,85 %, moyenne de l'univers +3,07 %
+  Momentum sur 5 séances : +2,18 %, moyenne de l'univers +3,07 %
+  Depuis le 2026-11-30 : radar +1,86 % ; momentum +2,51 % ; moyenne de l'univers +1,12 % ; S&P 500 +1,33 % ; Stoxx 600 +2,05 %
+  Par profil (radar contre moyenne du profil, périodes gagnées) : prudent -1,49 % contre -0,76 %, 2 sur 3 ; équilibré +0,12 % contre +0,53 %, 2 sur 3 ; dynamique +4,48 % contre +3,53 %, 1 sur 3
   Périodes de 5 séances gagnées contre la moyenne : radar 1 sur 3, momentum 2 sur 3 ; frais payés : radar 0,27 %, momentum 0,12 %
   En clair : une période est « gagnée » quand la règle fait mieux que la moyenne entre deux revues. Une règle sans valeur en gagne environ une sur deux.
   Appréciation : historique encore trop court, aucune conclusion possible.
