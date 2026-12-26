@@ -463,120 +463,120 @@
   {
    "sector": "Défense",
    "ret20": 0.12823491945084686,
-   "news": 98.8369686937891,
-   "score": 4.597011329447943,
+   "news": 113.27900368339029,
+   "score": 4.590252172091255,
    "label": "haussière",
    "driver": "militaire"
   },
   {
    "sector": "Aéronautique",
    "ret20": 0.0944492616998402,
-   "news": 24.893126604314098,
-   "score": 1.6781491460668163,
+   "news": 28.33185145195001,
+   "score": 1.6706709386100798,
    "label": "haussière",
    "driver": "militaire"
   },
   {
    "sector": "Télécoms",
    "ret20": 0.12579108811979028,
-   "news": 0.29880562328698784,
-   "score": 1.3801206036528573,
+   "news": 0.3144868638902776,
+   "score": 1.3790522087159127,
    "label": "haussière",
    "driver": "sécuritaire"
   },
   {
-   "sector": "Technologie",
-   "ret20": 0.1133421589063895,
-   "news": -3.1940667515981866,
-   "score": 1.0707508207879588,
+   "sector": "Énergie",
+   "ret20": 0.029781664021634995,
+   "news": 43.23810679078488,
+   "score": 1.067475068964882,
    "label": "haussière",
    "driver": "militaire"
   },
   {
-   "sector": "Énergie",
-   "ret20": 0.029781664021634995,
-   "news": 37.179354084941075,
-   "score": 1.0525974007759107,
+   "sector": "Technologie",
+   "ret20": 0.1133421589063895,
+   "news": -3.965472783938328,
+   "score": 1.0621406717792905,
    "label": "haussière",
    "driver": "militaire"
   },
   {
    "sector": "Industrie",
    "ret20": 0.025573724202312107,
-   "news": 2.043344664838827,
-   "score": -0.1471794582214517,
+   "news": 2.333613178385551,
+   "score": -0.14780992990545413,
    "label": "neutre",
    "driver": "militaire"
   },
   {
    "sector": "Immobilier",
    "ret20": 0.026226623191288243,
-   "news": -3.451107269857643,
-   "score": -0.31408222447030626,
+   "news": -3.8392577088933155,
+   "score": -0.3108570001678489,
    "label": "neutre",
    "driver": "militaire"
   },
   {
    "sector": "Services publics",
    "ret20": 0.01409083558775289,
-   "news": 1.9789798369977252,
-   "score": -0.3307005507310843,
+   "news": 2.786997718323091,
+   "score": -0.31652177568009165,
    "label": "neutre",
    "driver": "météo"
   },
   {
    "sector": "Automobile",
    "ret20": 0.02441825167948588,
-   "news": -4.997773936524308,
-   "score": -0.3925435006960343,
+   "news": -5.8234243755599815,
+   "score": -0.3951565912387894,
    "label": "neutre",
    "driver": "météo"
   },
   {
    "sector": "Santé",
    "ret20": 0.012283068226586176,
-   "news": -1.9761072698576427,
-   "score": -0.48683408445317866,
+   "news": -2.451757708893316,
+   "score": -0.4922162454047747,
    "label": "neutre",
    "driver": "militaire"
   },
   {
    "sector": "Matériaux",
    "ret20": -0.03068342855376949,
-   "news": 13.431129932868632,
-   "score": -0.6688134678760881,
+   "news": 15.624817398997747,
+   "score": -0.6634678439990348,
    "label": "baissière",
    "driver": "militaire"
   },
   {
    "sector": "Finance",
    "ret20": -0.019922615763031903,
-   "news": -11.282225871220781,
-   "score": -1.2958890298897383,
+   "news": -12.773795262838847,
+   "score": -1.2910014842292763,
    "label": "baissière",
    "driver": "militaire"
   },
   {
    "sector": "Grande consommation",
    "ret20": -0.027570072100940646,
-   "news": -12.211392537887447,
-   "score": -1.4466986822245902,
+   "news": -14.102961929505515,
+   "score": -1.4491709190048025,
    "label": "baissière",
    "driver": "militaire"
   },
   {
    "sector": "Consommation",
    "ret20": -0.0247536784129375,
-   "news": -15.83753232430377,
-   "score": -1.5191543142607697,
+   "news": -18.35354561422255,
+   "score": -1.5240448466085004,
    "label": "baissière",
    "driver": "militaire"
   },
   {
    "sector": "Luxe",
    "ret20": -0.08468312347068072,
-   "news": -37.869169083838024,
-   "score": -3.1767339879082455,
+   "news": -43.57481433332072,
+   "score": -3.1793444239228466,
    "label": "baissière",
    "driver": "militaire"
   }
@@ -599,8 +599,8 @@
   },
   {
    "tech": "drones",
-   "z": 5.243938234952926,
-   "m7": 38,
+   "z": 5.417005503433221,
+   "m7": 39,
    "related": [
     "HO.PA",
     "LMT",
@@ -613,8 +613,8 @@
   },
   {
    "tech": "cyber",
-   "z": 4.807298316300685,
-   "m7": 30,
+   "z": 5.013178329846753,
+   "m7": 31,
    "related": [
     "CSCO",
     "HO.PA",
@@ -640,8 +640,8 @@
   },
   {
    "tech": "semi-conducteurs",
-   "z": 4.282640290691533,
-   "m7": 44,
+   "z": 4.413208592237008,
+   "m7": 45,
    "related": [
     "AAPL",
     "AMD",
@@ -763,20 +763,20 @@
  "heat": [
   {
    "cat": "militaire",
-   "s7": 4.6859506745223305,
-   "ratio": 0.8961359936565239,
+   "s7": 5.220140200346268,
+   "ratio": 0.9982938042642805,
    "hist": 60
   },
   {
    "cat": "sécuritaire",
-   "s7": 5.632721800959107,
-   "ratio": 1.0339660191327584,
+   "s7": 6.171038597348726,
+   "ratio": 1.1327817062310455,
    "hist": 60
   },
   {
    "cat": "politique",
-   "s7": 4.944882683784931,
-   "ratio": 0.9076869654561757,
+   "s7": 5.437485961930826,
+   "ratio": 0.9981096515555289,
    "hist": 60
   },
   {
@@ -793,26 +793,26 @@
   },
   {
    "cat": "économique",
-   "s7": 49.5,
-   "ratio": 2.971485742871436,
+   "s7": 52.0,
+   "ratio": 3.1215607803901952,
    "hist": 41
   },
   {
    "cat": "scientifique",
-   "s7": 21.5,
-   "ratio": 2.2126929674099487,
+   "s7": 22.0,
+   "ratio": 2.2641509433962264,
    "hist": 41
   },
   {
    "cat": "religieux",
-   "s7": 4.670882130232381,
-   "ratio": 0.7576202086313094,
+   "s7": 5.915321113239595,
+   "ratio": 0.9594690448141985,
    "hist": 60
   },
   {
    "cat": "médiatique",
-   "s7": 5.366169801131753,
-   "ratio": 0.8718882980960255,
+   "s7": 5.736820711571761,
+   "ratio": 0.9321111765116739,
    "hist": 60
   }
  ],
@@ -830,7 +830,7 @@
    "mentions": 0.0,
    "ret5": 0.10273477683266763,
    "volratio": 0.8753426558592777,
-   "attention": 9.940923783454176,
+   "attention": 9.932849238564582,
    "earn": false,
    "spark": [
     1.0,
@@ -908,7 +908,7 @@
    "mentions": 0.0,
    "ret5": 0.06251661644317585,
    "volratio": 0.9528670619727283,
-   "attention": 9.514684299927305,
+   "attention": 9.506609753010332,
    "earn": false,
    "spark": [
     1.0,
@@ -986,7 +986,7 @@
    "mentions": 0.0,
    "ret5": 0.06394490900147565,
    "volratio": 1.1312208536169464,
-   "attention": 8.616504027213999,
+   "attention": 8.608429475632814,
    "earn": false,
    "spark": [
     1.0,
@@ -1064,7 +1064,7 @@
    "mentions": 0.0,
    "ret5": 0.06951262957288074,
    "volratio": 0.7958876821135525,
-   "attention": 7.813776632770363,
+   "attention": 7.805702089958633,
    "earn": false,
    "spark": [
     1.0,
@@ -1142,7 +1142,7 @@
    "mentions": 0.0,
    "ret5": 0.06601607463527603,
    "volratio": 0.7824543788317473,
-   "attention": 6.804814036552663,
+   "attention": 6.7967394940922325,
    "earn": false,
    "spark": [
     1.0,
@@ -1220,7 +1220,7 @@
    "mentions": 0.0,
    "ret5": 0.03702473118354477,
    "volratio": 0.4883580558019813,
-   "attention": 6.556295784126576,
+   "attention": 6.548221249357198,
    "earn": false,
    "spark": [
     1.0,
@@ -1298,7 +1298,7 @@
    "mentions": 0.0,
    "ret5": 0.08416050785059714,
    "volratio": 0.7012324620507026,
-   "attention": 6.448661664580811,
+   "attention": 6.440587124244455,
    "earn": false,
    "spark": [
     1.0,
@@ -1376,7 +1376,7 @@
    "mentions": 0.0,
    "ret5": 0.07608229323766857,
    "volratio": 0.6408619689286963,
-   "attention": 5.9306799457216925,
+   "attention": 5.922605406964113,
    "earn": false,
    "spark": [
     1.0,
@@ -4395,12 +4395,21 @@
    "pol": -0.8
   },
   {
-   "date": "23/12",
-   "source": "lemonde_inter",
-   "title": "Cyberattaques en série : derrière la flambée des fuites de données, des outils d’attaque par IA massivement utilisés",
+   "date": "22/12",
+   "source": "france24",
+   "title": "\"Tout-numérique\" : à quel point sommes-nous vulnérables face aux cyberattaques ?",
    "cats": [
     "sécuritaire",
-    "médiatique"
+    "financier"
+   ],
+   "pol": -0.75
+  },
+  {
+   "date": "25/12",
+   "source": "france24",
+   "title": "Trois morts dans des affrontements à la frontière entre le Soudan et Addis Abeba",
+   "cats": [
+    "militaire"
    ],
    "pol": -0.75
   },
@@ -4414,8 +4423,18 @@
    "pol": -0.75
   },
   {
+   "date": "25/12",
+   "source": "lemonde_inter",
+   "title": "Missile russe abattu en Finlande : nouveau signe de la menace qui plane sur les pays européens",
+   "cats": [
+    "militaire",
+    "sécuritaire"
+   ],
+   "pol": -0.75
+  },
+  {
    "date": "23/12",
-   "source": "lemonde_eco",
+   "source": "lemonde_inter",
    "title": "Cyberattaques en série : derrière la flambée des fuites de données, des outils d’attaque par IA massivement utilisés",
    "cats": [
     "sécuritaire",
@@ -4424,32 +4443,12 @@
    "pol": -0.75
   },
   {
-   "date": "22/12",
-   "source": "france24",
-   "title": "\"Tout-numérique\" : à quel point sommes-nous vulnérables face aux cyberattaques ?",
-   "cats": [
-    "sécuritaire",
-    "financier"
-   ],
-   "pol": -0.75
-  },
-  {
-   "date": "23/12",
-   "source": "lemonde_inter",
-   "title": "Dans la défense, l’autonomie historique de la France menacée par les difficultés budgétaires et le basculement vers la guerre connectée",
-   "cats": [
-    "militaire",
-    "sécuritaire"
-   ],
-   "pol": -0.75
-  },
-  {
    "date": "23/12",
    "source": "lemonde_eco",
-   "title": "Dans la défense, l’autonomie historique de la France menacée par les difficultés budgétaires et le basculement vers la guerre connectée",
+   "title": "Cyberattaques en série : derrière la flambée des fuites de données, des outils d’attaque par IA massivement utilisés",
    "cats": [
-    "militaire",
-    "sécuritaire"
+    "sécuritaire",
+    "médiatique"
    ],
    "pol": -0.75
   }
@@ -4848,12 +4847,12 @@
  "shrink_requis": 20,
  "n_resolved": 12433,
  "live_hit": 0.5173329043674093,
- "n_articles": 14016,
- "n_gdelt": 8570,
- "generated_utc": "2026-12-25 15:02",
- "stale_days": 1,
+ "n_articles": 14056,
+ "n_gdelt": 8575,
+ "generated_utc": "2026-12-26 01:34",
+ "stale_days": 2,
  "errors": [
-  "contrôle croisé des cours indisponible (Stooq : réponse sans cours : <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name= ; Nasdaq : ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=44)",
+  "contrôle croisé des cours indisponible (Stooq : ConnectTimeout HTTPSConnectionPool(host='stooq.com', port=443): M ; Nasdaq : ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=44)",
   "valeurs actives écartées faute d'historique (3) : ROG.SW, SNDK, VYLR"
  ],
  "log": {
@@ -4866,13 +4865,13 @@
   "cours": [
    "yfinance (704)"
   ],
-  "controle_croise": "contrôle croisé des cours indisponible (Stooq : réponse sans cours : <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name= ; Nasdaq : ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=44)",
+  "controle_croise": "contrôle croisé des cours indisponible (Stooq : ConnectTimeout HTTPSConnectionPool(host='stooq.com', port=443): M ; Nasdaq : ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=44)",
   "resultats": {
    "rafraichies": 0
   },
   "marches": 16,
   "fondamentaux": {
-   "rafraichies": 77,
+   "rafraichies": 80,
    "sans_cik": 9
   },
   "flux_ok": 5,
@@ -4880,16 +4879,16 @@
   "gdelt_evenements": {
    "jours_acquis": 1,
    "sources": {
-    "v1": 1
+    "v2": 1
    },
    "historique": {
-    "jours": 1115,
+    "jours": 1116,
     "du": "2023-11-18",
-    "au": "2026-12-24"
+    "au": "2026-12-25"
    }
   },
-  "gdelt_signaux": 8570,
-  "nouveaux_articles": 64,
+  "gdelt_signaux": 8575,
+  "nouveaux_articles": 35,
   "univers_du_jour": 586,
   "couverture_indice": {
    "2016": 0.753,
@@ -8438,7 +8437,7 @@
      "p5": 0.5030652066446291,
      "rang": 14,
      "vol": 0.23806451145188476,
-     "beta": 0.5089769999298576
+     "beta": 0.5089769999995789
     },
     {
      "ticker": "CAH",
@@ -8446,7 +8445,7 @@
      "p5": 0.5023770599171333,
      "rang": 19,
      "vol": 0.2650519323430992,
-     "beta": 0.31923926882232395
+     "beta": 0.31923926643320033
     },
     {
      "ticker": "DB1.DE",
@@ -8454,7 +8453,7 @@
      "p5": 0.5020493757542681,
      "rang": 22,
      "vol": 0.22455742642278798,
-     "beta": 0.13662847135579484
+     "beta": 0.1366284724648746
     }
    ]
   },
@@ -8469,7 +8468,7 @@
      "p5": 0.504011336730994,
      "rang": 5,
      "vol": 0.2842168761777442,
-     "beta": 0.9990499094926909
+     "beta": 0.9990499090703638
     },
     {
      "ticker": "TGT",
@@ -8477,7 +8476,7 @@
      "p5": 0.5034710357061114,
      "rang": 10,
      "vol": 0.31581413358035515,
-     "beta": 0.8926314229940325
+     "beta": 0.8926314245515762
     },
     {
      "ticker": "HAS",
@@ -8485,7 +8484,7 @@
      "p5": 0.5034681818854347,
      "rang": 11,
      "vol": 0.3342826353294182,
-     "beta": 0.9963796066369591
+     "beta": 0.9963796073950234
     }
    ]
   },
@@ -8500,7 +8499,7 @@
      "p5": 0.5093685680497961,
      "rang": 1,
      "vol": 0.8304238289569318,
-     "beta": 2.4186005879122128
+     "beta": 2.4186005915185786
     },
     {
      "ticker": "INTC",
@@ -8508,7 +8507,7 @@
      "p5": 0.5052600804259763,
      "rang": 2,
      "vol": 0.8726699971028561,
-     "beta": 2.0300576939243165
+     "beta": 2.0300576910425723
     },
     {
      "ticker": "LRCX",
@@ -8516,7 +8515,7 @@
      "p5": 0.5046609889961104,
      "rang": 3,
      "vol": 0.7245612095727139,
-     "beta": 2.2361547503058334
+     "beta": 2.236154750574304
     }
    ]
   }
