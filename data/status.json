@@ -1,11 +1,11 @@
 {
- "genere_utc": "2026-12-28 12:06",
+ "genere_utc": "2026-12-28 22:51",
  "mode": "live",
- "cours_au": "2026-12-24",
- "jours_de_retard": 4,
+ "cours_au": "2026-12-28",
+ "jours_de_retard": 0,
  "anomalies": [
-  "contrôle croisé des cours indisponible (Stooq : ConnectTimeout HTTPSConnectionPool(host='stooq.com', port=443): M ; Nasdaq : ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=44)",
-  "flux france24 : HTTPError",
+  "cours manquants (2 valeurs sur 586, séances du 28/12) : NDA-FI.HE, NOKIA.HE",
+  "contrôle croisé des cours indisponible (Stooq : réponse sans cours : <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name= ; Nasdaq : ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=44)",
   "valeurs actives écartées faute d'historique (3) : ROG.SW, SNDK, VYLR"
  ],
  "journal": {
@@ -18,23 +18,21 @@
   "cours": [
    "yfinance (704)"
   ],
-  "controle_croise": "contrôle croisé des cours indisponible (Stooq : ConnectTimeout HTTPSConnectionPool(host='stooq.com', port=443): M ; Nasdaq : ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=44)",
+  "controle_croise": "contrôle croisé des cours indisponible (Stooq : réponse sans cours : <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name= ; Nasdaq : ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=44)",
   "resultats": {
    "rafraichies": 120,
    "sans_donnees": 0
   },
   "marches": 16,
   "fondamentaux": {
-   "rafraichies": 80,
+   "rafraichies": 0,
    "sans_cik": 9
   },
-  "flux_ok": 4,
+  "flux_ok": 5,
   "gdelt_series": 3,
   "gdelt_evenements": {
-   "jours_acquis": 2,
-   "sources": {
-    "v1": 2
-   },
+   "jours_acquis": 0,
+   "sources": {},
    "historique": {
     "jours": 1118,
     "du": "2023-11-18",
@@ -42,7 +40,7 @@
    }
   },
   "gdelt_signaux": 8585,
-  "nouveaux_articles": 279,
+  "nouveaux_articles": 54,
   "univers_du_jour": 586,
   "couverture_indice": {
    "2016": 0.753,
@@ -58,7 +56,7 @@
    "2026": 0.986
   },
   "rejeu": 0,
-  "resolues": 0,
-  "signalees_resolues": 0
+  "resolues": 1164,
+  "signalees_resolues": 3
  }
 }
