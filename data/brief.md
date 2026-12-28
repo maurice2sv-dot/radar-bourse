@@ -1,4 +1,4 @@
-Radar bourse, cours au 2026-12-24, généré le 2026-12-26 01:34 UTC
+Radar bourse, cours au 2026-12-24, généré le 2026-12-28 12:06 UTC
 
 1. Valeurs à surveiller
   Leonardo (Défense) : 580e sur 586, hier 559e (perd 21 places) ; signal net, défavorable (49,0 %, soit -1,0 pt par rapport à pile ou face) ; thème d'actualité dominant : militaire ; profil équilibré (volatilité 36 % par an, bêta 0,6, pire baisse sur un an -28 %)
@@ -17,7 +17,7 @@ Radar bourse, cours au 2026-12-24, généré le 2026-12-26 01:34 UTC
   Fonctionnement : les valeurs sont réparties en trois tiers selon leur agitation sur un an (volatilité : ampleur habituelle des variations, en % par an). Le bêta mesure la sensibilité au marché : 1 = suit le marché, 1,5 = amplifie ses mouvements de moitié, 0,5 = les amortit, négatif = évolue souvent à contre-courant. Une valeur dynamique peut gagner ou perdre beaucoup plus qu'une valeur prudente, dans les deux sens.
 
 3. Technologie à veiller
-  Constat : batteries (émergente, 6 mentions sur 7 jours).
+  Constat : batteries (émergente, 8 mentions sur 7 jours).
   Appréciation : thème à suivre ; valeurs liées : BMW.DE, MBG.DE, RNO.PA, STLAP.PA, TSLA. Une hausse des mentions ne garantit aucun effet sur les cours.
   Fonctionnement : le radar compte les mentions de chaque technologie (IA, semi-conducteurs, quantique...) dans la presse et compare les 7 derniers jours à l'habitude.
 
@@ -26,8 +26,8 @@ Radar bourse, cours au 2026-12-24, généré le 2026-12-26 01:34 UTC
   Europe (dernière séance close) : CAC 40 +0,3 % le 24/12 ; DAX +1,4 % le 23/12 ; Euro Stoxx 50 +0,3 % le 24/12 ; FTSE 100 +0,3 % le 24/12 ; SMI +1,1 % le 23/12
   Valeurs européennes les mieux classées : Deutsche Börse (22e) ; Enel (23e) ; Bayer (24e) ; Eni (28e) ; Munich Re (33e)
   Valeurs européennes les plus fortes sur 20 séances : Dassault Aviation +23,2 % ; argenx +22,4 % ; Thales +21,6 % ; Saab +21,5 % ; Leonardo +21,0 %
-  Actualité : économique à ×3,1 la normale
-  Événement marquant : Après bientôt cinq ans de guerre en Ukraine, quelles leçons pour l'armée française ? (france24)
+  Actualité : économique à ×3,8 la normale
+  Événement marquant : EN DIRECT, guerre en Ukraine : Volodymyr Zelensky dénonce les « attaques cyniques » et « massives » de la Russie cette semaine (lemonde_inter)
   Régime de marché : calme (VIX 14,8 ; S&P 500 +3,3 % sur 5 séances)
   Frein anti-krach du momentum : inactif
   Constat : climat de marché calme (VIX 14,8), actualité chargée.
@@ -56,7 +56,7 @@ Radar bourse, cours au 2026-12-24, généré le 2026-12-26 01:34 UTC
   Fonctionnement : deux règles sont appliquées sans argent réel, avec les mêmes frais. « Radar » suit le classement du modèle ; « momentum » achète simplement ce qui a le plus monté sur 12 mois. Elle sert de point de comparaison au radar. Les indices réels (S&P 500, Stoxx 600) montrent ce qu'aurait rapporté un simple fonds indiciel. Par profil, la même règle est appliquée dans chaque tiers de risque et jugée contre la moyenne de ce tiers. « Radar avec frein » répartit ses lignes entre les cinq tranches de tendance quand le frein est actif, pour mesurer l'effet de ce garde-fou.
 
 7. État de la collecte
-  Constat : anomalies : contrôle croisé des cours indisponible (Stooq : ConnectTimeout HTTPSConnectionPool(host='stooq.com', port=443): M ; Nasdaq : ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=44) ; valeurs actives écartées faute d'historique (3) : ROG.SW, SNDK, VYLR.
-  Appréciation : écarts mineurs, sans effet notable sur la fiabilité du brief.
+  Constat : anomalies : contrôle croisé des cours indisponible (Stooq : ConnectTimeout HTTPSConnectionPool(host='stooq.com', port=443): M ; Nasdaq : ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=44) ; flux france24 : HTTPError ; valeurs actives écartées faute d'historique (3) : ROG.SW, SNDK, VYLR.
+  Appréciation : données incomplètes, l'ensemble du brief est à lire avec réserve.
 
 Veille informative, pas un conseil en investissement.

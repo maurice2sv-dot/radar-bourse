@@ -454,7 +454,7 @@
   "vix": 14.819999694824219,
   "spy5": 0.03268253568323365,
   "spy_dd": -0.04678109867619051,
-  "spy24": 0.29633428520977256
+  "spy24": 0.29633442377282804
  },
  "agenda": [],
  "calib_days": 0,
@@ -463,120 +463,120 @@
   {
    "sector": "Défense",
    "ret20": 0.12823491945084686,
-   "news": 113.27900368339029,
-   "score": 4.590252172091255,
+   "news": 199.93096247479,
+   "score": 4.555784354747065,
    "label": "haussière",
    "driver": "militaire"
   },
   {
    "sector": "Aéronautique",
    "ret20": 0.0944492616998402,
-   "news": 28.33185145195001,
-   "score": 1.6706709386100798,
+   "news": 58.699810520747974,
+   "score": 1.7904432971492061,
    "label": "haussière",
    "driver": "militaire"
   },
   {
    "sector": "Télécoms",
    "ret20": 0.12579108811979028,
-   "news": 0.3144868638902776,
-   "score": 1.3790522087159127,
+   "news": -0.36233476434269485,
+   "score": 1.3524917335393343,
    "label": "haussière",
-   "driver": "sécuritaire"
+   "driver": "militaire"
   },
   {
    "sector": "Énergie",
    "ret20": 0.029781664021634995,
-   "news": 43.23810679078488,
-   "score": 1.067475068964882,
+   "news": 78.22194785852214,
+   "score": 1.0770623864589275,
    "label": "haussière",
    "driver": "militaire"
   },
   {
    "sector": "Technologie",
    "ret20": 0.1133421589063895,
-   "news": -3.965472783938328,
-   "score": 1.0621406717792905,
+   "news": -11.107342250586312,
+   "score": 0.9860085328902819,
    "label": "haussière",
    "driver": "militaire"
   },
   {
    "sector": "Industrie",
    "ret20": 0.025573724202312107,
-   "news": 2.333613178385551,
-   "score": -0.14780992990545413,
+   "news": 6.138506055234254,
+   "score": -0.12836246200895604,
    "label": "neutre",
    "driver": "militaire"
   },
   {
    "sector": "Immobilier",
    "ret20": 0.026226623191288243,
-   "news": -3.8392577088933155,
-   "score": -0.3108570001678489,
+   "news": -6.103357969684724,
+   "score": -0.3114698436181636,
    "label": "neutre",
    "driver": "militaire"
   },
   {
    "sector": "Services publics",
    "ret20": 0.01409083558775289,
-   "news": 2.786997718323091,
-   "score": -0.31652177568009165,
+   "news": 4.585618824973248,
+   "score": -0.3343434644004417,
    "label": "neutre",
    "driver": "météo"
   },
   {
    "sector": "Automobile",
    "ret20": 0.02441825167948588,
-   "news": -5.8234243755599815,
-   "score": -0.3951565912387894,
+   "news": -9.579191303018057,
+   "score": -0.39496344862864363,
    "label": "neutre",
    "driver": "météo"
   },
   {
    "sector": "Santé",
    "ret20": 0.012283068226586176,
-   "news": -2.451757708893316,
-   "score": -0.4922162454047747,
-   "label": "neutre",
+   "news": -4.949191303018058,
+   "score": -0.5135606483621845,
+   "label": "baissière",
    "driver": "militaire"
   },
   {
    "sector": "Matériaux",
    "ret20": -0.03068342855376949,
-   "news": 15.624817398997747,
-   "score": -0.6634678439990348,
+   "news": 29.698703413486566,
+   "score": -0.645044844625837,
    "label": "baissière",
    "driver": "militaire"
   },
   {
    "sector": "Finance",
    "ret20": -0.019922615763031903,
-   "news": -12.773795262838847,
-   "score": -1.2910014842292763,
+   "news": -22.690221994603693,
+   "score": -1.3027657514321147,
    "label": "baissière",
    "driver": "militaire"
   },
   {
    "sector": "Grande consommation",
    "ret20": -0.027570072100940646,
-   "news": -14.102961929505515,
-   "score": -1.4491709190048025,
+   "news": -25.161055327937035,
+   "score": -1.4626455199084365,
    "label": "baissière",
    "driver": "militaire"
   },
   {
    "sector": "Consommation",
    "ret20": -0.0247536784129375,
-   "news": -18.35354561422255,
-   "score": -1.5240448466085004,
+   "news": -31.361952875680444,
+   "score": -1.5161182228355554,
    "label": "baissière",
    "driver": "militaire"
   },
   {
    "sector": "Luxe",
    "ret20": -0.08468312347068072,
-   "news": -43.57481433332072,
-   "score": -3.1793444239228466,
+   "news": -74.99631360413787,
+   "score": -3.152516098964481,
    "label": "baissière",
    "driver": "militaire"
   }
@@ -584,8 +584,8 @@
  "techs": [
   {
    "tech": "batteries",
-   "z": 10.50595238095238,
-   "m7": 6,
+   "z": 14.077380952380953,
+   "m7": 8,
    "related": [
     "BMW.DE",
     "MBG.DE",
@@ -599,8 +599,8 @@
   },
   {
    "tech": "drones",
-   "z": 5.417005503433221,
-   "m7": 39,
+   "z": 6.282341845834693,
+   "m7": 44,
    "related": [
     "HO.PA",
     "LMT",
@@ -608,6 +608,24 @@
     "RHM.DE",
     "RTX",
     "SAAB-B.ST"
+   ],
+   "status": "émergente"
+  },
+  {
+   "tech": "semi-conducteurs",
+   "z": 5.98002821078269,
+   "m7": 57,
+   "related": [
+    "AAPL",
+    "AMD",
+    "ASML",
+    "AVGO",
+    "IFX.DE",
+    "INTC",
+    "NVDA",
+    "QCOM",
+    "STMPA.PA",
+    "TXN"
    ],
    "status": "émergente"
   },
@@ -639,27 +657,9 @@
    "status": "émergente"
   },
   {
-   "tech": "semi-conducteurs",
-   "z": 4.413208592237008,
-   "m7": 45,
-   "related": [
-    "AAPL",
-    "AMD",
-    "ASML",
-    "AVGO",
-    "IFX.DE",
-    "INTC",
-    "NVDA",
-    "QCOM",
-    "STMPA.PA",
-    "TXN"
-   ],
-   "status": "émergente"
-  },
-  {
    "tech": "ia",
-   "z": 2.5579812046812425,
-   "m7": 67,
+   "z": 3.015736682297826,
+   "m7": 74,
    "related": [
     "AAPL",
     "ADBE",
@@ -763,20 +763,20 @@
  "heat": [
   {
    "cat": "militaire",
-   "s7": 5.220140200346268,
-   "ratio": 0.9982938042642805,
+   "s7": 6.91007157674739,
+   "ratio": 1.3214744005595946,
    "hist": 60
   },
   {
    "cat": "sécuritaire",
-   "s7": 6.171038597348726,
-   "ratio": 1.1327817062310455,
+   "s7": 7.293824922933086,
+   "ratio": 1.3388850694760546,
    "hist": 60
   },
   {
    "cat": "politique",
-   "s7": 5.437485961930826,
-   "ratio": 0.9981096515555289,
+   "s7": 6.315507074946275,
+   "ratio": 1.1592799705790386,
    "hist": 60
   },
   {
@@ -793,26 +793,26 @@
   },
   {
    "cat": "économique",
-   "s7": 52.0,
-   "ratio": 3.1215607803901952,
+   "s7": 63.5,
+   "ratio": 3.8119059529764887,
    "hist": 41
   },
   {
    "cat": "scientifique",
-   "s7": 22.0,
-   "ratio": 2.2641509433962264,
+   "s7": 24.0,
+   "ratio": 2.469982847341338,
    "hist": 41
   },
   {
    "cat": "religieux",
-   "s7": 5.915321113239595,
-   "ratio": 0.9594690448141985,
+   "s7": 6.668459743503261,
+   "ratio": 1.0816286348615434,
    "hist": 60
   },
   {
    "cat": "médiatique",
-   "s7": 5.736820711571761,
-   "ratio": 0.9321111765116739,
+   "s7": 7.579895424449137,
+   "ratio": 1.2315715615213991,
    "hist": 60
   }
  ],
@@ -830,7 +830,7 @@
    "mentions": 0.0,
    "ret5": 0.10273477683266763,
    "volratio": 0.8753426558592777,
-   "attention": 9.932849238564582,
+   "attention": 9.931956724013729,
    "earn": false,
    "spark": [
     1.0,
@@ -908,7 +908,7 @@
    "mentions": 0.0,
    "ret5": 0.06251661644317585,
    "volratio": 0.9528670619727283,
-   "attention": 9.506609753010332,
+   "attention": 9.505717239605664,
    "earn": false,
    "spark": [
     1.0,
@@ -986,7 +986,7 @@
    "mentions": 0.0,
    "ret5": 0.06394490900147565,
    "volratio": 1.1312208536169464,
-   "attention": 8.608429475632814,
+   "attention": 8.607536964865073,
    "earn": false,
    "spark": [
     1.0,
@@ -1064,7 +1064,7 @@
    "mentions": 0.0,
    "ret5": 0.06951262957288074,
    "volratio": 0.7958876821135525,
-   "attention": 7.805702089958633,
+   "attention": 7.804809574233051,
    "earn": false,
    "spark": [
     1.0,
@@ -1142,7 +1142,7 @@
    "mentions": 0.0,
    "ret5": 0.06601607463527603,
    "volratio": 0.7824543788317473,
-   "attention": 6.7967394940922325,
+   "attention": 6.795846978168043,
    "earn": false,
    "spark": [
     1.0,
@@ -1220,7 +1220,7 @@
    "mentions": 0.0,
    "ret5": 0.03702473118354477,
    "volratio": 0.4883580558019813,
-   "attention": 6.548221249357198,
+   "attention": 6.547328729084846,
    "earn": false,
    "spark": [
     1.0,
@@ -1298,7 +1298,7 @@
    "mentions": 0.0,
    "ret5": 0.08416050785059714,
    "volratio": 0.7012324620507026,
-   "attention": 6.440587124244455,
+   "attention": 6.439694607119413,
    "earn": false,
    "spark": [
     1.0,
@@ -1376,7 +1376,7 @@
    "mentions": 0.0,
    "ret5": 0.07608229323766857,
    "volratio": 0.6408619689286963,
-   "attention": 5.922605406964113,
+   "attention": 5.921712888946504,
    "earn": false,
    "spark": [
     1.0,
@@ -4376,11 +4376,30 @@
  ],
  "events": [
   {
+   "date": "27/12",
+   "source": "lemonde_inter",
+   "title": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky dénonce les « attaques cyniques » et « massives » de la Russie cette semaine",
+   "cats": [
+    "militaire"
+   ],
+   "pol": -0.8
+  },
+  {
    "date": "22/12",
    "source": "france24",
    "title": "Après bientôt cinq ans de guerre en Ukraine, quelles leçons pour l'armée française ?",
    "cats": [
     "militaire"
+   ],
+   "pol": -0.8
+  },
+  {
+   "date": "26/12",
+   "source": "france24",
+   "title": "Menace d'intervention militaire à Cuba : un navire de guerre américain repéré au large de l'île",
+   "cats": [
+    "militaire",
+    "sécuritaire"
    ],
    "pol": -0.8
   },
@@ -4395,12 +4414,22 @@
    "pol": -0.8
   },
   {
-   "date": "22/12",
-   "source": "france24",
-   "title": "\"Tout-numérique\" : à quel point sommes-nous vulnérables face aux cyberattaques ?",
+   "date": "27/12",
+   "source": "lemonde_inter",
+   "title": "EN DIRECT, guerre en Ukraine : le bilan de l’attaque russe à Mykolaïv, dans le sud du pays, s’alourdit à deux morts et quatre blessés",
    "cats": [
+    "militaire"
+   ],
+   "pol": -0.75
+  },
+  {
+   "date": "28/12",
+   "source": "lemonde_inter",
+   "title": "EN DIRECT, Cuba : le président, Miguel Diaz-Canel, affirme que l’attaque américaine a fait un blessé et que l’armée est « en état d’alerte maximale »",
+   "cats": [
+    "militaire",
     "sécuritaire",
-    "financier"
+    "politique"
    ],
    "pol": -0.75
   },
@@ -4414,41 +4443,11 @@
    "pol": -0.75
   },
   {
-   "date": "23/12",
-   "source": "lemonde_inter",
-   "title": "EN DIRECT, guerre en Ukraine : six personnes tuées lors de frappes russes sur Zaporijia ; un mort à Kiev visée par une attaque de missiles",
+   "date": "26/12",
+   "source": "france24",
+   "title": "Tchad : 56 militaires morts et 145 blessés lors d'une attaque de Boko Haram",
    "cats": [
     "militaire"
-   ],
-   "pol": -0.75
-  },
-  {
-   "date": "25/12",
-   "source": "lemonde_inter",
-   "title": "Missile russe abattu en Finlande : nouveau signe de la menace qui plane sur les pays européens",
-   "cats": [
-    "militaire",
-    "sécuritaire"
-   ],
-   "pol": -0.75
-  },
-  {
-   "date": "23/12",
-   "source": "lemonde_inter",
-   "title": "Cyberattaques en série : derrière la flambée des fuites de données, des outils d’attaque par IA massivement utilisés",
-   "cats": [
-    "sécuritaire",
-    "médiatique"
-   ],
-   "pol": -0.75
-  },
-  {
-   "date": "23/12",
-   "source": "lemonde_eco",
-   "title": "Cyberattaques en série : derrière la flambée des fuites de données, des outils d’attaque par IA massivement utilisés",
-   "cats": [
-    "sécuritaire",
-    "médiatique"
    ],
    "pol": -0.75
   }
@@ -4847,12 +4846,13 @@
  "shrink_requis": 20,
  "n_resolved": 12433,
  "live_hit": 0.5173329043674093,
- "n_articles": 14056,
- "n_gdelt": 8575,
- "generated_utc": "2026-12-26 01:34",
- "stale_days": 2,
+ "n_articles": 14345,
+ "n_gdelt": 8585,
+ "generated_utc": "2026-12-28 12:06",
+ "stale_days": 4,
  "errors": [
   "contrôle croisé des cours indisponible (Stooq : ConnectTimeout HTTPSConnectionPool(host='stooq.com', port=443): M ; Nasdaq : ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=44)",
+  "flux france24 : HTTPError",
   "valeurs actives écartées faute d'historique (3) : ROG.SW, SNDK, VYLR"
  ],
  "log": {
@@ -4867,28 +4867,29 @@
   ],
   "controle_croise": "contrôle croisé des cours indisponible (Stooq : ConnectTimeout HTTPSConnectionPool(host='stooq.com', port=443): M ; Nasdaq : ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=44)",
   "resultats": {
-   "rafraichies": 0
+   "rafraichies": 120,
+   "sans_donnees": 0
   },
   "marches": 16,
   "fondamentaux": {
    "rafraichies": 80,
    "sans_cik": 9
   },
-  "flux_ok": 5,
+  "flux_ok": 4,
   "gdelt_series": 3,
   "gdelt_evenements": {
-   "jours_acquis": 1,
+   "jours_acquis": 2,
    "sources": {
-    "v2": 1
+    "v1": 2
    },
    "historique": {
-    "jours": 1116,
+    "jours": 1118,
     "du": "2023-11-18",
-    "au": "2026-12-25"
+    "au": "2026-12-27"
    }
   },
-  "gdelt_signaux": 8575,
-  "nouveaux_articles": 35,
+  "gdelt_signaux": 8585,
+  "nouveaux_articles": 279,
   "univers_du_jour": 586,
   "couverture_indice": {
    "2016": 0.753,
@@ -8437,7 +8438,7 @@
      "p5": 0.5030652066446291,
      "rang": 14,
      "vol": 0.23806451145188476,
-     "beta": 0.5089769999995789
+     "beta": 0.5089769973193286
     },
     {
      "ticker": "CAH",
@@ -8445,7 +8446,7 @@
      "p5": 0.5023770599171333,
      "rang": 19,
      "vol": 0.2650519323430992,
-     "beta": 0.31923926643320033
+     "beta": 0.3192392687670838
     },
     {
      "ticker": "DB1.DE",
@@ -8453,7 +8454,7 @@
      "p5": 0.5020493757542681,
      "rang": 22,
      "vol": 0.22455742642278798,
-     "beta": 0.1366284724648746
+     "beta": 0.13662847174118528
     }
    ]
   },
@@ -8468,7 +8469,7 @@
      "p5": 0.504011336730994,
      "rang": 5,
      "vol": 0.2842168761777442,
-     "beta": 0.9990499090703638
+     "beta": 0.999049908630332
     },
     {
      "ticker": "TGT",
@@ -8476,7 +8477,7 @@
      "p5": 0.5034710357061114,
      "rang": 10,
      "vol": 0.31581413358035515,
-     "beta": 0.8926314245515762
+     "beta": 0.8926314199740241
     },
     {
      "ticker": "HAS",
@@ -8484,7 +8485,7 @@
      "p5": 0.5034681818854347,
      "rang": 11,
      "vol": 0.3342826353294182,
-     "beta": 0.9963796073950234
+     "beta": 0.9963796045743839
     }
    ]
   },
@@ -8499,7 +8500,7 @@
      "p5": 0.5093685680497961,
      "rang": 1,
      "vol": 0.8304238289569318,
-     "beta": 2.4186005915185786
+     "beta": 2.4186005929976186
     },
     {
      "ticker": "INTC",
@@ -8507,7 +8508,7 @@
      "p5": 0.5052600804259763,
      "rang": 2,
      "vol": 0.8726699971028561,
-     "beta": 2.0300576910425723
+     "beta": 2.030057695433613
     },
     {
      "ticker": "LRCX",
@@ -8515,7 +8516,7 @@
      "p5": 0.5046609889961104,
      "rang": 3,
      "vol": 0.7245612095727139,
-     "beta": 2.236154750574304
+     "beta": 2.2361547541185334
     }
    ]
   }

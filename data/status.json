@@ -1,10 +1,11 @@
 {
- "genere_utc": "2026-12-26 01:34",
+ "genere_utc": "2026-12-28 12:06",
  "mode": "live",
  "cours_au": "2026-12-24",
- "jours_de_retard": 2,
+ "jours_de_retard": 4,
  "anomalies": [
   "contrôle croisé des cours indisponible (Stooq : ConnectTimeout HTTPSConnectionPool(host='stooq.com', port=443): M ; Nasdaq : ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=44)",
+  "flux france24 : HTTPError",
   "valeurs actives écartées faute d'historique (3) : ROG.SW, SNDK, VYLR"
  ],
  "journal": {
@@ -19,28 +20,29 @@
   ],
   "controle_croise": "contrôle croisé des cours indisponible (Stooq : ConnectTimeout HTTPSConnectionPool(host='stooq.com', port=443): M ; Nasdaq : ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=44)",
   "resultats": {
-   "rafraichies": 0
+   "rafraichies": 120,
+   "sans_donnees": 0
   },
   "marches": 16,
   "fondamentaux": {
    "rafraichies": 80,
    "sans_cik": 9
   },
-  "flux_ok": 5,
+  "flux_ok": 4,
   "gdelt_series": 3,
   "gdelt_evenements": {
-   "jours_acquis": 1,
+   "jours_acquis": 2,
    "sources": {
-    "v2": 1
+    "v1": 2
    },
    "historique": {
-    "jours": 1116,
+    "jours": 1118,
     "du": "2023-11-18",
-    "au": "2026-12-25"
+    "au": "2026-12-27"
    }
   },
-  "gdelt_signaux": 8575,
-  "nouveaux_articles": 35,
+  "gdelt_signaux": 8585,
+  "nouveaux_articles": 279,
   "univers_du_jour": 586,
   "couverture_indice": {
    "2016": 0.753,
