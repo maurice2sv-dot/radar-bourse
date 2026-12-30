@@ -1,4 +1,4 @@
-BILAN DE LA SEMAINE au 2026-12-28
+BILAN DE LA SEMAINE au 2026-12-29
 
 A. Secteurs
   Porteurs : Défense (militaire), Aéronautique (militaire), Télécoms (militaire)
@@ -7,19 +7,19 @@ A. Secteurs
   Appréciation : écart marqué entre Défense (en tête) et Luxe (en queue), le thème « militaire » structure la semaine.
 
 B. Mouvements du classement sur la semaine
-  Comparaison avec le 2026-12-18. Plus fortes progressions : Nvidia (589e → 11e), Cadence Design Systems (560e → 5e), Robinhood Markets (577e → 43e)
-  Plus forts reculs : Rheinmetall (13e → 575e), Lululemon Athletica (23e → 567e), General Mills (12e → 546e)
-  Appréciation : 5 % des valeurs ont bougé de 10 places ou moins ; classement très mouvant, les signaux de court terme sont à prendre avec recul.
+  Comparaison avec le 2026-12-21. Plus fortes progressions : Nvidia (588e → 38e), Humana (567e → 17e), Marvell Technology (577e → 36e)
+  Plus forts reculs : Lululemon Athletica (39e → 578e), International Paper (15e → 537e), McCormick & Company (60e → 575e)
+  Appréciation : 7 % des valeurs ont bougé de 10 places ou moins ; classement très mouvant, les signaux de court terme sont à prendre avec recul.
 
 C. Journal des prédictions
-  Taux de réussite : 1 j (en direct) 51 % sur 15010 contre 51 % en répondant toujours pareil; 1 j (rejeu) 44 % sur 374 contre 54 % en répondant toujours pareil; 5 j (en direct) 52 % sur 12643 contre 52 % en répondant toujours pareil; 5 j (rejeu) 45 % sur 374 contre 55 % en répondant toujours pareil; 20 j (en direct) 56 % sur 3802 contre 55 % en répondant toujours pareil; 20 j (rejeu) 50 % sur 374 contre 51 % en répondant toujours pareil
+  Taux de réussite : 1 j (en direct) 51 % sur 15565 contre 51 % en répondant toujours pareil; 1 j (rejeu) 44 % sur 374 contre 54 % en répondant toujours pareil; 5 j (en direct) 52 % sur 12643 contre 52 % en répondant toujours pareil; 5 j (rejeu) 45 % sur 374 contre 55 % en répondant toujours pareil; 20 j (en direct) 56 % sur 3802 contre 55 % en répondant toujours pareil; 20 j (rejeu) 50 % sur 374 contre 51 % en répondant toujours pareil
   En clair : part des prévisions dont le sens s'est révélé juste. « En direct » = prévisions faites avant les faits ; « rejeu » = prévisions recalculées sur le passé récent pour enrichir l'échantillon.
   Appréciation : meilleur résultat à 20 j (56 %) ; aucun horizon ne fait nettement mieux que la réponse unique.
 
 D. Marchés sur 20 séances
-  VIX 15,43 (-35,2 %), Taux US 10 ans 5,04 (+0,10 pt), Pétrole WTI 79,89 (-3,8 %), Dollar 106,40 (+2,3 %), Or 3603,10 (-1,0 %), EUR/USD 1,07 (-2,5 %), CAC 40 8401,16 (+3,0 %), DAX 26454,58 (+4,9 %), Euro Stoxx 50 6290,64 (+3,3 %), FTSE 100 10938,00 (+3,1 %), SMI 15166,98 (+2,4 %), Nikkei 225 59947,27 (-0,2 %), Hang Seng 22383,55 (-1,4 %), Shanghai 3553,67 (-3,3 %)
+  VIX 15,55 (-29,2 %), Taux US 10 ans 5,06 (+0,14 pt), Pétrole WTI 78,26 (-5,0 %), Dollar 106,79 (+2,3 %), Or 3559,10 (-2,9 %), EUR/USD 1,07 (-2,4 %), CAC 40 8401,16 (+3,0 %), DAX 26454,58 (+4,9 %), Euro Stoxx 50 6290,64 (+3,3 %), FTSE 100 10938,00 (+3,1 %), SMI 15166,98 (+2,4 %), Nikkei 225 59947,27 (-0,2 %), Hang Seng 22383,55 (-1,4 %), Shanghai 3553,67 (-3,3 %)
   En clair : VIX = nervosité ; taux 10 ans = coût de l'argent à long terme ; pétrole, or, dollar = thermomètres de l'économie mondiale ; Nikkei, Hang Seng, Shanghai = santé des bourses asiatiques.
-  Appréciation : contexte serein, les mouvements de plus de 10 % sur 20 séances signalent les marchés à surveiller. Sur la semaine, le VIX baisse (-2,0 pt).
+  Appréciation : contexte serein, les mouvements de plus de 10 % sur 20 séances signalent les marchés à surveiller. Sur la semaine, le VIX baisse (-1,4 pt).
 
 E. Fiabilité et construction du modèle
   Variables testées (IC en développement) : prix +0,010, actualités +0,010 (écartée), calendrier +0,012 (écartée), marchés +0,010 (écartée), fondamentaux +0,009 (écartée)

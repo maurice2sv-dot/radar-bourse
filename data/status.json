@@ -1,9 +1,10 @@
 {
- "genere_utc": "2026-12-29 13:55",
+ "genere_utc": "2026-12-30 02:12",
  "mode": "live",
- "cours_au": "2026-12-28",
+ "cours_au": "2026-12-29",
  "jours_de_retard": 1,
  "anomalies": [
+  "cours manquants (578 valeurs sur 586, séances du 29/12) : A, AAPL, ABBN.SW, ABBV, ABI.BR, ABNB, ABT, AC.PA, ACA.PA, ACGL, ACN, AD.AS, ADBE, ADI, ADM ...",
   "contrôle croisé des cours indisponible (Stooq : réponse sans cours : <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name= ; Nasdaq : ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=44)",
   "valeurs actives écartées faute d'historique (3) : ROG.SW, SNDK, VYLR"
  ],
@@ -32,16 +33,16 @@
   "gdelt_evenements": {
    "jours_acquis": 1,
    "sources": {
-    "v1": 1
+    "v2": 1
    },
    "historique": {
-    "jours": 1119,
+    "jours": 1120,
     "du": "2023-11-18",
-    "au": "2026-12-28"
+    "au": "2026-12-29"
    }
   },
-  "gdelt_signaux": 8590,
-  "nouveaux_articles": 77,
+  "gdelt_signaux": 8595,
+  "nouveaux_articles": 74,
   "univers_du_jour": 586,
   "couverture_indice": {
    "2016": 0.753,
@@ -57,7 +58,7 @@
    "2026": 0.986
   },
   "rejeu": 0,
-  "resolues": 88,
+  "resolues": 555,
   "signalees_resolues": 0
  }
 }
