@@ -1,9 +1,10 @@
 {
- "genere_utc": "2026-12-30 09:42",
+ "genere_utc": "2026-12-30 23:56",
  "mode": "live",
- "cours_au": "2026-12-29",
- "jours_de_retard": 1,
+ "cours_au": "2026-12-30",
+ "jours_de_retard": 0,
  "anomalies": [
+  "cours manquants (76 valeurs sur 586, séances du 30/12) : ABBN.SW, ABI.BR, AC.PA, ACA.PA, AD.AS, ADS.DE, ADYEN.AS, AI.PA, AIR.PA, ALV.DE, AM.PA, ARGX.BR, BAS.DE, BAYN.DE, BBVA.MC ...",
   "contrôle croisé des cours indisponible (Stooq : réponse sans cours : <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name= ; Nasdaq : ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=44)",
   "valeurs actives écartées faute d'historique (3) : ROG.SW, SNDK, VYLR"
  ],
@@ -19,12 +20,12 @@
   ],
   "controle_croise": "contrôle croisé des cours indisponible (Stooq : réponse sans cours : <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name= ; Nasdaq : ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=44)",
   "resultats": {
-   "rafraichies": 107,
+   "rafraichies": 2,
    "sans_donnees": 0
   },
   "marches": 16,
   "fondamentaux": {
-   "rafraichies": 0,
+   "rafraichies": 80,
    "sans_cik": 9
   },
   "flux_ok": 5,
@@ -39,7 +40,7 @@
    }
   },
   "gdelt_signaux": 8595,
-  "nouveaux_articles": 47,
+  "nouveaux_articles": 90,
   "univers_du_jour": 586,
   "couverture_indice": {
    "2016": 0.753,
@@ -55,7 +56,7 @@
    "2026": 0.986
   },
   "rejeu": 0,
-  "resolues": 1743,
-  "signalees_resolues": 3
+  "resolues": 0,
+  "signalees_resolues": 0
  }
 }
