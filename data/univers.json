@@ -1,5 +1,5 @@
 {
-"maj": "2026-12-24T23:37:46.146333+00:00",
+"maj": "2027-01-01T02:55:25.512823+00:00",
 "membres": [
 {
 "ticker": "MMM",
@@ -3585,13 +3585,13 @@ null,
 "2016-01-15"
 ]
 ],
-"PCP": [
+"BRCM": [
 [
 null,
 "2016-02-01"
 ]
 ],
-"BRCM": [
+"PCP": [
 [
 null,
 "2016-02-01"
@@ -3615,13 +3615,13 @@ null,
 "2016-03-07"
 ]
 ],
-"POM": [
+"ESV": [
 [
 null,
 "2016-03-30"
 ]
 ],
-"ESV": [
+"POM": [
 [
 null,
 "2016-03-30"
@@ -3805,12 +3805,6 @@ null,
 "2017-03-20"
 ]
 ],
-"URBN": [
-[
-null,
-"2017-03-20"
-]
-],
 "FSLR": [
 [
 null,
@@ -3819,6 +3813,12 @@ null,
 [
 "2022-12-19",
 null
+]
+],
+"URBN": [
+[
+null,
+"2017-03-20"
 ]
 ],
 "SWN": [
@@ -3839,13 +3839,13 @@ null,
 "2017-06-02"
 ]
 ],
-"R": [
+"MJN": [
 [
 null,
 "2017-06-19"
 ]
 ],
-"YHOO": [
+"R": [
 [
 null,
 "2017-06-19"
@@ -3857,7 +3857,7 @@ null,
 "2017-06-19"
 ]
 ],
-"MJN": [
+"YHOO": [
 [
 null,
 "2017-06-19"
@@ -3869,13 +3869,7 @@ null,
 "2017-07-05"
 ]
 ],
-"MUR": [
-[
-null,
-"2017-07-26"
-]
-],
-"MNK": [
+"BBBY": [
 [
 null,
 "2017-07-26"
@@ -3887,13 +3881,19 @@ null,
 "2017-07-26"
 ]
 ],
-"RAI": [
+"MNK": [
 [
 null,
 "2017-07-26"
 ]
 ],
-"BBBY": [
+"MUR": [
+[
+null,
+"2017-07-26"
+]
+],
+"RAI": [
 [
 null,
 "2017-07-26"
@@ -3917,16 +3917,6 @@ null,
 "2017-08-29"
 ]
 ],
-"DOW": [
-[
-null,
-"2017-09-01"
-],
-[
-"2019-04-02",
-null
-]
-],
 "DD": [
 [
 null,
@@ -3934,6 +3924,16 @@ null,
 ],
 [
 "2019-06-03",
+null
+]
+],
+"DOW": [
+[
+null,
+"2017-09-01"
+],
+[
+"2019-04-02",
 null
 ]
 ],
@@ -3995,7 +3995,7 @@ null,
 "2018-03-07"
 ]
 ],
-"CBG": [
+"PDCO": [
 [
 null,
 "2018-03-19"
@@ -4007,7 +4007,7 @@ null,
 "2018-03-19"
 ]
 ],
-"PDCO": [
+"CBG": [
 [
 null,
 "2018-03-19"
@@ -4049,15 +4049,15 @@ null,
 "2018-06-07"
 ]
 ],
-"AYI": [
-[
-"2016-05-03",
-"2018-06-18"
-]
-],
 "RRC": [
 [
 null,
+"2018-06-18"
+]
+],
+"AYI": [
+[
+"2016-05-03",
 "2018-06-18"
 ]
 ],
@@ -4125,13 +4125,13 @@ null,
 "2018-12-03"
 ]
 ],
-"COL": [
+"SRCL": [
 [
 null,
 "2018-12-03"
 ]
 ],
-"SRCL": [
+"COL": [
 [
 null,
 "2018-12-03"
@@ -4219,13 +4219,13 @@ null,
 "2019-06-11"
 ]
 ],
-"HRS": [
+"LLL": [
 [
 null,
 "2019-07-01"
 ]
 ],
-"LLL": [
+"HRS": [
 [
 null,
 "2019-07-01"
@@ -4327,7 +4327,7 @@ null,
 "2019-12-10"
 ]
 ],
-"AMG": [
+"MAC": [
 [
 null,
 "2019-12-23"
@@ -4339,7 +4339,7 @@ null,
 "2019-12-23"
 ]
 ],
-"MAC": [
+"AMG": [
 [
 null,
 "2019-12-23"
@@ -4399,13 +4399,13 @@ null,
 "2020-05-22"
 ]
 ],
-"JWN": [
+"ADS": [
 [
 null,
 "2020-06-22"
 ]
 ],
-"ADS": [
+"JWN": [
 [
 null,
 "2020-06-22"
@@ -4489,12 +4489,6 @@ null,
 "2021-03-22"
 ]
 ],
-"SLG": [
-[
-null,
-"2021-03-22"
-]
-],
 "FLS": [
 [
 null,
@@ -4504,6 +4498,12 @@ null,
 "VNT": [
 [
 "2020-10-09",
+"2021-03-22"
+]
+],
+"SLG": [
+[
+null,
 "2021-03-22"
 ]
 ],
@@ -4549,13 +4549,13 @@ null,
 "2021-09-20"
 ]
 ],
-"UNM": [
+"NOV": [
 [
 null,
 "2021-09-20"
 ]
 ],
-"NOV": [
+"UNM": [
 [
 null,
 "2021-09-20"
@@ -4573,13 +4573,13 @@ null,
 "2021-12-14"
 ]
 ],
-"LEG": [
+"HBI": [
 [
 null,
 "2021-12-20"
 ]
 ],
-"HBI": [
+"LEG": [
 [
 null,
 "2021-12-20"
@@ -4657,12 +4657,6 @@ null,
 "2022-06-09"
 ]
 ],
-"UA": [
-[
-null,
-"2022-06-21"
-]
-],
 "UAA": [
 [
 "2016-12-07",
@@ -4672,6 +4666,12 @@ null,
 "IPGP": [
 [
 "2018-03-07",
+"2022-06-21"
+]
+],
+"UA": [
+[
+null,
 "2022-06-21"
 ]
 ],
@@ -4729,13 +4729,13 @@ null,
 "2022-12-15"
 ]
 ],
-"MBC": [
+"FBIN": [
 [
 "2022-12-15",
 "2022-12-19"
 ]
 ],
-"FBIN": [
+"MBC": [
 [
 "2022-12-15",
 "2022-12-19"
@@ -4835,15 +4835,15 @@ null,
 "2023-10-03"
 ]
 ],
-"OGN": [
-[
-"2021-06-03",
-"2023-10-18"
-]
-],
 "ATVI": [
 [
 null,
+"2023-10-18"
+]
+],
+"OGN": [
+[
+"2021-06-03",
 "2023-10-18"
 ]
 ],
@@ -4853,15 +4853,15 @@ null,
 "2023-12-18"
 ]
 ],
-"SEDG": [
-[
-"2021-12-20",
-"2023-12-18"
-]
-],
 "ALK": [
 [
 "2016-05-13",
+"2023-12-18"
+]
+],
+"SEDG": [
+[
+"2021-12-20",
 "2023-12-18"
 ]
 ],
@@ -4895,13 +4895,13 @@ null,
 "2024-03-25"
 ]
 ],
-"XRAY": [
+"VFC": [
 [
 null,
 "2024-04-03"
 ]
 ],
-"VFC": [
+"XRAY": [
 [
 null,
 "2024-04-03"
@@ -4911,18 +4911,6 @@ null,
 [
 null,
 "2024-05-08"
-]
-],
-"RHI": [
-[
-null,
-"2024-06-24"
-]
-],
-"CMA": [
-[
-null,
-"2024-06-24"
 ]
 ],
 "ILMN": [
@@ -4935,10 +4923,28 @@ null,
 null
 ]
 ],
+"CMA": [
+[
+null,
+"2024-06-24"
+]
+],
+"RHI": [
+[
+null,
+"2024-06-24"
+]
+],
 "WRK": [
 [
 null,
 "2024-07-08"
+]
+],
+"BIO": [
+[
+"2020-06-22",
+"2024-09-23"
 ]
 ],
 "ETSY": [
@@ -4950,12 +4956,6 @@ null,
 "AAL": [
 [
 null,
-"2024-09-23"
-]
-],
-"BIO": [
-[
-"2020-06-22",
 "2024-09-23"
 ]
 ],
@@ -4971,9 +4971,9 @@ null,
 "2024-11-26"
 ]
 ],
-"CTLT": [
+"AMTM": [
 [
-"2020-09-21",
+"2024-09-30",
 "2024-12-23"
 ]
 ],
@@ -4983,21 +4983,15 @@ null,
 "2024-12-23"
 ]
 ],
-"AMTM": [
+"CTLT": [
 [
-"2024-09-30",
+"2020-09-21",
 "2024-12-23"
 ]
 ],
-"TFX": [
+"CE": [
 [
-"2019-01-18",
-"2025-03-24"
-]
-],
-"BWA": [
-[
-null,
+"2018-12-24",
 "2025-03-24"
 ]
 ],
@@ -5007,9 +5001,15 @@ null,
 "2025-03-24"
 ]
 ],
-"CE": [
+"BWA": [
 [
-"2018-12-24",
+null,
+"2025-03-24"
+]
+],
+"TFX": [
+[
+"2019-01-18",
 "2025-03-24"
 ]
 ],
@@ -5127,9 +5127,9 @@ null,
 "2026-02-09"
 ]
 ],
-"LW": [
+"MTCH": [
 [
-"2018-12-03",
+"2021-09-20",
 "2026-03-23"
 ]
 ],
@@ -5139,9 +5139,9 @@ null,
 "2026-03-23"
 ]
 ],
-"MTCH": [
+"LW": [
 [
-"2021-09-20",
+"2018-12-03",
 "2026-03-23"
 ]
 ],
@@ -5175,15 +5175,15 @@ null,
 "2026-06-02"
 ]
 ],
-"POOL": [
-[
-"2020-10-07",
-"2026-06-22"
-]
-],
 "CPB": [
 [
 null,
+"2026-06-22"
+]
+],
+"POOL": [
+[
+"2020-10-07",
 "2026-06-22"
 ]
 ],
@@ -5205,16 +5205,22 @@ null,
 "2026-08-05"
 ]
 ],
+"AVB": [
+[
+null,
+"2026-08-18"
+]
+],
 "EQR": [
 [
 null,
 "2026-08-18"
 ]
 ],
-"AVB": [
+"TAP": [
 [
 null,
-"2026-08-18"
+"2026-09-21"
 ]
 ],
 "BLDR": [
@@ -5229,10 +5235,10 @@ null,
 "2026-09-21"
 ]
 ],
-"TAP": [
+"PSKY": [
 [
-null,
-"2026-09-21"
+"2025-08-08",
+"2026-10-06"
 ]
 ],
 "WBD": [
@@ -5244,12 +5250,6 @@ null,
 "CTVA": [
 [
 "2019-06-03",
-"2026-10-06"
-]
-],
-"PSKY": [
-[
-"2025-08-08",
 "2026-10-06"
 ]
 ],
@@ -5271,379 +5271,43 @@ null,
 "2026-12-04"
 ]
 ],
-"MOS": [
-[
-null,
-"2026-12-21"
-]
-],
 "ARE": [
 [
 "2017-03-20",
 "2026-12-21"
 ]
 ],
-"BXP": [
+"MOS": [
+[
+null,
+"2026-12-21"
+]
+],
+"HCA": [
 [
 null,
 null
 ]
 ],
-"SO": [
+"HST": [
 [
 null,
 null
 ]
 ],
-"AEE": [
+"MNST": [
 [
 null,
 null
 ]
 ],
-"ISRG": [
+"ETR": [
 [
 null,
 null
 ]
 ],
-"GOOG": [
-[
-null,
-null
-]
-],
-"PNR": [
-[
-null,
-null
-]
-],
-"ROP": [
-[
-null,
-null
-]
-],
-"CAH": [
-[
-null,
-null
-]
-],
-"NVDA": [
-[
-null,
-null
-]
-],
-"HSY": [
-[
-null,
-null
-]
-],
-"INTU": [
-[
-null,
-null
-]
-],
-"IVZ": [
-[
-null,
-null
-]
-],
-"INTC": [
-[
-null,
-null
-]
-],
-"CME": [
-[
-null,
-null
-]
-],
-"CNP": [
-[
-null,
-null
-]
-],
-"ROST": [
-[
-null,
-null
-]
-],
-"NOC": [
-[
-null,
-null
-]
-],
-"URI": [
-[
-null,
-null
-]
-],
-"AVGO": [
-[
-null,
-null
-]
-],
-"TSCO": [
-[
-null,
-null
-]
-],
-"GM": [
-[
-null,
-null
-]
-],
-"LEN": [
-[
-null,
-null
-]
-],
-"PAYX": [
-[
-null,
-null
-]
-],
-"PG": [
-[
-null,
-null
-]
-],
-"RL": [
-[
-null,
-null
-]
-],
-"CTAS": [
-[
-null,
-null
-]
-],
-"TEL": [
-[
-null,
-null
-]
-],
-"FOX": [
-[
-null,
-null
-]
-],
-"CF": [
-[
-null,
-null
-]
-],
-"EQIX": [
-[
-null,
-null
-]
-],
-"TGT": [
-[
-null,
-null
-]
-],
-"HAL": [
-[
-null,
-null
-]
-],
-"SYK": [
-[
-null,
-null
-]
-],
-"MA": [
-[
-null,
-null
-]
-],
-"JNJ": [
-[
-null,
-null
-]
-],
-"MSFT": [
-[
-null,
-null
-]
-],
-"SWK": [
-[
-null,
-null
-]
-],
-"PM": [
-[
-null,
-null
-]
-],
-"PGR": [
-[
-null,
-null
-]
-],
-"TRV": [
-[
-null,
-null
-]
-],
-"UPS": [
-[
-null,
-null
-]
-],
-"CI": [
-[
-null,
-null
-]
-],
-"ADBE": [
-[
-null,
-null
-]
-],
-"EBAY": [
-[
-null,
-null
-]
-],
-"ROK": [
-[
-null,
-null
-]
-],
-"EMR": [
-[
-null,
-null
-]
-],
-"ABT": [
-[
-null,
-null
-]
-],
-"IBM": [
-[
-null,
-null
-]
-],
-"ALL": [
-[
-null,
-null
-]
-],
-"AON": [
-[
-null,
-null
-]
-],
-"MCK": [
-[
-null,
-null
-]
-],
-"WEC": [
-[
-null,
-null
-]
-],
-"CMCSA": [
-[
-null,
-null
-]
-],
-"COST": [
-[
-null,
-null
-]
-],
-"AVY": [
-[
-null,
-null
-]
-],
-"COF": [
-[
-null,
-null
-]
-],
-"FCX": [
-[
-null,
-null
-]
-],
-"VTR": [
-[
-null,
-null
-]
-],
-"CVS": [
-[
-null,
-null
-]
-],
-"MMM": [
-[
-null,
-null
-]
-],
-"LRCX": [
+"ALLE": [
 [
 null,
 null
@@ -5655,37 +5319,31 @@ null,
 null
 ]
 ],
-"FITB": [
+"OKE": [
 [
 null,
 null
 ]
 ],
-"CTSH": [
+"CMI": [
 [
 null,
 null
 ]
 ],
-"NWSA": [
+"EBAY": [
 [
 null,
 null
 ]
 ],
-"AKAM": [
+"RSG": [
 [
 null,
 null
 ]
 ],
-"GPC": [
-[
-null,
-null
-]
-],
-"ECL": [
+"VZ": [
 [
 null,
 null
@@ -5697,25 +5355,25 @@ null,
 null
 ]
 ],
-"PPG": [
+"NTAP": [
 [
 null,
 null
 ]
 ],
-"APH": [
+"SPG": [
 [
 null,
 null
 ]
 ],
-"BA": [
+"SYY": [
 [
 null,
 null
 ]
 ],
-"JPM": [
+"XEL": [
 [
 null,
 null
@@ -5727,85 +5385,37 @@ null,
 null
 ]
 ],
-"PYPL": [
+"OMC": [
 [
 null,
 null
 ]
 ],
-"DOV": [
+"SYF": [
 [
 null,
 null
 ]
 ],
-"MDLZ": [
+"SJM": [
 [
 null,
 null
 ]
 ],
-"MET": [
+"MMM": [
 [
 null,
 null
 ]
 ],
-"VMC": [
+"HAS": [
 [
 null,
 null
 ]
 ],
-"JBHT": [
-[
-null,
-null
-]
-],
-"DLTR": [
-[
-null,
-null
-]
-],
-"AMAT": [
-[
-null,
-null
-]
-],
-"LH": [
-[
-null,
-null
-]
-],
-"BDX": [
-[
-null,
-null
-]
-],
-"CAT": [
-[
-null,
-null
-]
-],
-"HSIC": [
-[
-null,
-null
-]
-],
-"NUE": [
-[
-null,
-null
-]
-],
-"NKE": [
+"AME": [
 [
 null,
 null
@@ -5817,19 +5427,13 @@ null,
 null
 ]
 ],
-"ESS": [
+"ABT": [
 [
 null,
 null
 ]
 ],
-"EFX": [
-[
-null,
-null
-]
-],
-"VRSK": [
+"AKAM": [
 [
 null,
 null
@@ -5841,115 +5445,187 @@ null,
 null
 ]
 ],
-"D": [
+"F": [
 [
 null,
 null
 ]
 ],
-"ETN": [
+"MDLZ": [
 [
 null,
 null
 ]
 ],
-"TXN": [
+"NI": [
 [
 null,
 null
 ]
 ],
-"TSN": [
+"PNC": [
 [
 null,
 null
 ]
 ],
-"UNH": [
+"MCO": [
 [
 null,
 null
 ]
 ],
-"KR": [
+"EXPE": [
 [
 null,
 null
 ]
 ],
-"GILD": [
+"TXT": [
 [
 null,
 null
 ]
 ],
-"CVX": [
+"DAL": [
 [
 null,
 null
 ]
 ],
-"HBAN": [
+"URI": [
 [
 null,
 null
 ]
 ],
-"IP": [
+"TROW": [
 [
 null,
 null
 ]
 ],
-"FDX": [
+"VMC": [
 [
 null,
 null
 ]
 ],
-"ORCL": [
+"BMY": [
 [
 null,
 null
 ]
 ],
-"PEP": [
+"VRSN": [
 [
 null,
 null
 ]
 ],
-"AIG": [
+"AMGN": [
 [
 null,
 null
 ]
 ],
-"MTB": [
+"ABBV": [
 [
 null,
 null
 ]
 ],
-"EL": [
+"MLM": [
 [
 null,
 null
 ]
 ],
-"GLW": [
+"WEC": [
 [
 null,
 null
 ]
 ],
-"AXP": [
+"AMP": [
 [
 null,
 null
 ]
 ],
-"AAPL": [
+"PWR": [
+[
+null,
+null
+]
+],
+"TRV": [
+[
+null,
+null
+]
+],
+"CMG": [
+[
+null,
+null
+]
+],
+"VRTX": [
+[
+null,
+null
+]
+],
+"MDT": [
+[
+null,
+null
+]
+],
+"AVGO": [
+[
+null,
+null
+]
+],
+"PNW": [
+[
+null,
+null
+]
+],
+"NKE": [
+[
+null,
+null
+]
+],
+"MPC": [
+[
+null,
+null
+]
+],
+"UNP": [
+[
+null,
+null
+]
+],
+"COST": [
+[
+null,
+null
+]
+],
+"ECL": [
+[
+null,
+null
+]
+],
+"EXC": [
 [
 null,
 null
@@ -5961,43 +5637,7 @@ null,
 null
 ]
 ],
-"SRE": [
-[
-null,
-null
-]
-],
-"NSC": [
-[
-null,
-null
-]
-],
-"PEG": [
-[
-null,
-null
-]
-],
-"NEE": [
-[
-null,
-null
-]
-],
-"AFL": [
-[
-null,
-null
-]
-],
-"FE": [
-[
-null,
-null
-]
-],
-"VLO": [
+"JCI": [
 [
 null,
 null
@@ -6009,13 +5649,193 @@ null,
 null
 ]
 ],
-"DHR": [
+"ICE": [
 [
 null,
 null
 ]
 ],
-"MDT": [
+"MSFT": [
+[
+null,
+null
+]
+],
+"ESS": [
+[
+null,
+null
+]
+],
+"RL": [
+[
+null,
+null
+]
+],
+"EIX": [
+[
+null,
+null
+]
+],
+"UPS": [
+[
+null,
+null
+]
+],
+"NSC": [
+[
+null,
+null
+]
+],
+"CVX": [
+[
+null,
+null
+]
+],
+"FCX": [
+[
+null,
+null
+]
+],
+"HSY": [
+[
+null,
+null
+]
+],
+"GWW": [
+[
+null,
+null
+]
+],
+"HPQ": [
+[
+null,
+null
+]
+],
+"REGN": [
+[
+null,
+null
+]
+],
+"STZ": [
+[
+null,
+null
+]
+],
+"DG": [
+[
+null,
+null
+]
+],
+"V": [
+[
+null,
+null
+]
+],
+"CHD": [
+[
+null,
+null
+]
+],
+"QCOM": [
+[
+null,
+null
+]
+],
+"WM": [
+[
+null,
+null
+]
+],
+"SNA": [
+[
+null,
+null
+]
+],
+"CNP": [
+[
+null,
+null
+]
+],
+"BA": [
+[
+null,
+null
+]
+],
+"TEL": [
+[
+null,
+null
+]
+],
+"SWK": [
+[
+null,
+null
+]
+],
+"COF": [
+[
+null,
+null
+]
+],
+"PHM": [
+[
+null,
+null
+]
+],
+"EW": [
+[
+null,
+null
+]
+],
+"NWS": [
+[
+null,
+null
+]
+],
+"PLD": [
+[
+null,
+null
+]
+],
+"IP": [
+[
+null,
+null
+]
+],
+"SHW": [
+[
+null,
+null
+]
+],
+"LH": [
 [
 null,
 null
@@ -6033,145 +5853,7 @@ null,
 null
 ]
 ],
-"EXPE": [
-[
-null,
-null
-]
-],
-"DIS": [
-[
-null,
-null
-]
-],
-"TXT": [
-[
-null,
-null
-]
-],
-"BIIB": [
-[
-null,
-null
-]
-],
-"ACN": [
-[
-null,
-null
-]
-],
-"A": [
-[
-null,
-null
-]
-],
-"WAT": [
-[
-null,
-null
-]
-],
-"YUM": [
-[
-null,
-null
-]
-],
-"ADM": [
-[
-null,
-null
-]
-],
-"RSG": [
-[
-null,
-null
-]
-],
-"KIM": [
-[
-null,
-null
-]
-],
-"GE": [
-[
-null,
-null
-]
-],
-"PLD": [
-[
-null,
-null
-]
-],
-"NTAP": [
-[
-null,
-null
-]
-],
-"BLK": [
-[
-null,
-null
-]
-],
-"NWS": [
-[
-null,
-null
-]
-],
-"ORLY": [
-[
-null,
-null
-]
-],
-"VRSN": [
-[
-null,
-null
-]
-],
-"NRG": [
-[
-null,
-null
-]
-],
-"AMP": [
-[
-null,
-null
-]
-],
-"FFIV": [
-[
-null,
-null
-]
-],
-"MAR": [
-[
-null,
-null
-]
-],
-"IR": [
-[
-null,
-null
-]
-],
-"MCHP": [
+"DHR": [
 [
 null,
 null
@@ -6183,625 +5865,7 @@ null,
 null
 ]
 ],
-"UAL": [
-[
-null,
-null
-]
-],
-"CHD": [
-[
-null,
-null
-]
-],
-"XYL": [
-[
-null,
-null
-]
-],
-"QCOM": [
-[
-null,
-null
-]
-],
-"RF": [
-[
-null,
-null
-]
-],
-"WYNN": [
-[
-null,
-null
-]
-],
-"MO": [
-[
-null,
-null
-]
-],
-"PSX": [
-[
-null,
-null
-]
-],
-"AMT": [
-[
-null,
-null
-]
-],
-"AIZ": [
-[
-null,
-null
-]
-],
-"ABBV": [
-[
-null,
-null
-]
-],
-"LLY": [
-[
-null,
-null
-]
-],
-"HPQ": [
-[
-null,
-null
-]
-],
-"KO": [
-[
-null,
-null
-]
-],
-"PNW": [
-[
-null,
-null
-]
-],
-"ES": [
-[
-null,
-null
-]
-],
-"WM": [
-[
-null,
-null
-]
-],
-"PNC": [
-[
-null,
-null
-]
-],
-"EIX": [
-[
-null,
-null
-]
-],
-"SCHW": [
-[
-null,
-null
-]
-],
-"DGX": [
-[
-null,
-null
-]
-],
-"DVN": [
-[
-null,
-null
-]
-],
-"OKE": [
-[
-null,
-null
-]
-],
-"APA": [
-[
-null,
-null
-]
-],
-"FOXA": [
-[
-null,
-null
-]
-],
-"UNP": [
-[
-null,
-null
-]
-],
-"MSI": [
-[
-null,
-null
-]
-],
-"PPL": [
-[
-null,
-null
-]
-],
-"HCA": [
-[
-null,
-null
-]
-],
-"UHS": [
-[
-null,
-null
-]
-],
-"EXPD": [
-[
-null,
-null
-]
-],
-"NFLX": [
-[
-null,
-null
-]
-],
-"DRI": [
-[
-null,
-null
-]
-],
-"F": [
-[
-null,
-null
-]
-],
-"XEL": [
-[
-null,
-null
-]
-],
-"XOM": [
-[
-null,
-null
-]
-],
-"CINF": [
-[
-null,
-null
-]
-],
-"HIG": [
-[
-null,
-null
-]
-],
-"CL": [
-[
-null,
-null
-]
-],
-"MU": [
-[
-null,
-null
-]
-],
-"BRK-B": [
-[
-null,
-null
-]
-],
-"FIS": [
-[
-null,
-null
-]
-],
-"GOOGL": [
-[
-null,
-null
-]
-],
-"NI": [
-[
-null,
-null
-]
-],
-"CMI": [
-[
-null,
-null
-]
-],
-"ICE": [
-[
-null,
-null
-]
-],
-"BAX": [
-[
-null,
-null
-]
-],
-"ADI": [
-[
-null,
-null
-]
-],
-"STX": [
-[
-null,
-null
-]
-],
-"DTE": [
-[
-null,
-null
-]
-],
-"SWKS": [
-[
-null,
-null
-]
-],
-"ADP": [
-[
-null,
-null
-]
-],
-"MLM": [
-[
-null,
-null
-]
-],
-"C": [
-[
-null,
-null
-]
-],
-"AME": [
-[
-null,
-null
-]
-],
-"AMZN": [
-[
-null,
-null
-]
-],
-"CB": [
-[
-null,
-null
-]
-],
-"MNST": [
-[
-null,
-null
-]
-],
-"WMT": [
-[
-null,
-null
-]
-],
-"SHW": [
-[
-null,
-null
-]
-],
-"WDC": [
-[
-null,
-null
-]
-],
-"CLX": [
-[
-null,
-null
-]
-],
-"CMG": [
-[
-null,
-null
-]
-],
-"ETR": [
-[
-null,
-null
-]
-],
-"BMY": [
-[
-null,
-null
-]
-],
-"LYB": [
-[
-null,
-null
-]
-],
-"ZTS": [
-[
-null,
-null
-]
-],
-"WY": [
-[
-null,
-null
-]
-],
-"STZ": [
-[
-null,
-null
-]
-],
-"BF-B": [
-[
-null,
-null
-]
-],
-"MRK": [
-[
-null,
-null
-]
-],
-"TJX": [
-[
-null,
-null
-]
-],
-"VZ": [
-[
-null,
-null
-]
-],
-"DAL": [
-[
-null,
-null
-]
-],
-"TMO": [
-[
-null,
-null
-]
-],
-"L": [
-[
-null,
-null
-]
-],
-"VRTX": [
-[
-null,
-null
-]
-],
-"USB": [
-[
-null,
-null
-]
-],
-"GIS": [
-[
-null,
-null
-]
-],
-"KEY": [
-[
-null,
-null
-]
-],
-"PFE": [
-[
-null,
-null
-]
-],
-"BSX": [
-[
-null,
-null
-]
-],
-"PCAR": [
-[
-null,
-null
-]
-],
-"FAST": [
-[
-null,
-null
-]
-],
-"LMT": [
-[
-null,
-null
-]
-],
 "AZO": [
-[
-null,
-null
-]
-],
-"O": [
-[
-null,
-null
-]
-],
-"MCO": [
-[
-null,
-null
-]
-],
-"SPG": [
-[
-null,
-null
-]
-],
-"SYF": [
-[
-null,
-null
-]
-],
-"CSX": [
-[
-null,
-null
-]
-],
-"KLAC": [
-[
-null,
-null
-]
-],
-"DVA": [
-[
-null,
-null
-]
-],
-"MKC": [
-[
-null,
-null
-]
-],
-"KMB": [
-[
-null,
-null
-]
-],
-"PSA": [
-[
-null,
-null
-]
-],
-"WMB": [
-[
-null,
-null
-]
-],
-"LUV": [
-[
-null,
-null
-]
-],
-"HPE": [
-[
-null,
-null
-]
-],
-"NTRS": [
-[
-null,
-null
-]
-],
-"DUK": [
-[
-null,
-null
-]
-],
-"MAS": [
-[
-null,
-null
-]
-],
-"DHI": [
-[
-null,
-null
-]
-],
-"RCL": [
 [
 null,
 null
@@ -6813,151 +5877,43 @@ null,
 null
 ]
 ],
-"SLB": [
+"APD": [
 [
 null,
 null
 ]
 ],
-"KHC": [
+"PEP": [
 [
 null,
 null
 ]
 ],
-"BAC": [
+"FAST": [
 [
 null,
 null
 ]
 ],
-"SJM": [
+"DVA": [
 [
 null,
 null
 ]
 ],
-"REGN": [
+"INTC": [
 [
 null,
 null
 ]
 ],
-"MCD": [
+"HPE": [
 [
 null,
 null
 ]
 ],
-"EW": [
-[
-null,
-null
-]
-],
-"HUM": [
-[
-null,
-null
-]
-],
-"JCI": [
-[
-null,
-null
-]
-],
-"PWR": [
-[
-null,
-null
-]
-],
-"T": [
-[
-null,
-null
-]
-],
-"TROW": [
-[
-null,
-null
-]
-],
-"SYY": [
-[
-null,
-null
-]
-],
-"SNA": [
-[
-null,
-null
-]
-],
-"PRU": [
-[
-null,
-null
-]
-],
-"ADSK": [
-[
-null,
-null
-]
-],
-"CCI": [
-[
-null,
-null
-]
-],
-"HST": [
-[
-null,
-null
-]
-],
-"V": [
-[
-null,
-null
-]
-],
-"OXY": [
-[
-null,
-null
-]
-],
-"MPC": [
-[
-null,
-null
-]
-],
-"CMS": [
-[
-null,
-null
-]
-],
-"GD": [
-[
-null,
-null
-]
-],
-"PH": [
-[
-null,
-null
-]
-],
-"KMI": [
+"LMT": [
 [
 null,
 null
@@ -6969,103 +5925,241 @@ null,
 null
 ]
 ],
+"HIG": [
+[
+null,
+null
+]
+],
+"GPC": [
+[
+null,
+null
+]
+],
+"UHS": [
+[
+null,
+null
+]
+],
 "IRM": [
 [
 null,
 null
 ]
 ],
-"AMGN": [
+"AMZN": [
 [
 null,
 null
 ]
 ],
-"GRMN": [
+"MCK": [
 [
 null,
 null
 ]
 ],
-"AEP": [
+"MCD": [
 [
 null,
 null
 ]
 ],
-"LOW": [
+"MTB": [
 [
 null,
 null
 ]
 ],
-"PFG": [
+"PCAR": [
 [
 null,
 null
 ]
 ],
-"NDAQ": [
+"DLTR": [
 [
 null,
 null
 ]
 ],
-"APD": [
+"D": [
 [
 null,
 null
 ]
 ],
-"ALLE": [
+"INTU": [
 [
 null,
 null
 ]
 ],
-"BBY": [
+"MAS": [
 [
 null,
 null
 ]
 ],
-"EXC": [
+"DIS": [
 [
 null,
 null
 ]
 ],
-"ZBH": [
+"PAYX": [
 [
 null,
 null
 ]
 ],
-"HAS": [
+"BDX": [
 [
 null,
 null
 ]
 ],
-"BEN": [
+"IVZ": [
 [
 null,
 null
 ]
 ],
-"DG": [
+"PFE": [
 [
 null,
 null
 ]
 ],
-"PHM": [
+"PSX": [
 [
 null,
 null
 ]
 ],
-"IFF": [
+"APH": [
+[
+null,
+null
+]
+],
+"KIM": [
+[
+null,
+null
+]
+],
+"EL": [
+[
+null,
+null
+]
+],
+"VRSK": [
+[
+null,
+null
+]
+],
+"PH": [
+[
+null,
+null
+]
+],
+"MAR": [
+[
+null,
+null
+]
+],
+"O": [
+[
+null,
+null
+]
+],
+"FOXA": [
+[
+null,
+null
+]
+],
+"CI": [
+[
+null,
+null
+]
+],
+"TMO": [
+[
+null,
+null
+]
+],
+"USB": [
+[
+null,
+null
+]
+],
+"PGR": [
+[
+null,
+null
+]
+],
+"MET": [
+[
+null,
+null
+]
+],
+"CAT": [
+[
+null,
+null
+]
+],
+"BXP": [
+[
+null,
+null
+]
+],
+"AEE": [
+[
+null,
+null
+]
+],
+"ADBE": [
+[
+null,
+null
+]
+],
+"ISRG": [
+[
+null,
+null
+]
+],
+"AFL": [
+[
+null,
+null
+]
+],
+"VLO": [
+[
+null,
+null
+]
+],
+"NEE": [
 [
 null,
 null
@@ -7077,37 +6171,79 @@ null,
 null
 ]
 ],
-"NEM": [
+"LYB": [
 [
 null,
 null
 ]
 ],
-"GWW": [
+"GILD": [
 [
 null,
 null
 ]
 ],
-"CSCO": [
+"ROP": [
 [
 null,
 null
 ]
 ],
-"OMC": [
+"EQIX": [
 [
 null,
 null
 ]
 ],
-"CRM": [
+"NVDA": [
 [
 null,
 null
 ]
 ],
-"CHRW": [
+"BIIB": [
+[
+null,
+null
+]
+],
+"IR": [
+[
+null,
+null
+]
+],
+"CTAS": [
+[
+null,
+null
+]
+],
+"KMI": [
+[
+null,
+null
+]
+],
+"NFLX": [
+[
+null,
+null
+]
+],
+"MO": [
+[
+null,
+null
+]
+],
+"FITB": [
+[
+null,
+null
+]
+],
+"AIZ": [
 [
 null,
 null
@@ -7119,19 +6255,883 @@ null,
 null
 ]
 ],
+"KMB": [
+[
+null,
+null
+]
+],
+"CMCSA": [
+[
+null,
+null
+]
+],
+"PFG": [
+[
+null,
+null
+]
+],
+"KEY": [
+[
+null,
+null
+]
+],
+"IFF": [
+[
+null,
+null
+]
+],
+"BLK": [
+[
+null,
+null
+]
+],
+"DRI": [
+[
+null,
+null
+]
+],
+"PYPL": [
+[
+null,
+null
+]
+],
+"SWKS": [
+[
+null,
+null
+]
+],
+"AVY": [
+[
+null,
+null
+]
+],
+"NUE": [
+[
+null,
+null
+]
+],
+"ADP": [
+[
+null,
+null
+]
+],
+"DGX": [
+[
+null,
+null
+]
+],
+"ADM": [
+[
+null,
+null
+]
+],
+"CCI": [
+[
+null,
+null
+]
+],
+"BAC": [
+[
+null,
+null
+]
+],
+"WAT": [
+[
+null,
+null
+]
+],
+"VTR": [
+[
+null,
+null
+]
+],
+"GOOG": [
+[
+null,
+null
+]
+],
+"EMR": [
+[
+null,
+null
+]
+],
+"KO": [
+[
+null,
+null
+]
+],
+"CB": [
+[
+null,
+null
+]
+],
+"AMT": [
+[
+null,
+null
+]
+],
+"ZBH": [
+[
+null,
+null
+]
+],
+"MKC": [
+[
+null,
+null
+]
+],
+"FDX": [
+[
+null,
+null
+]
+],
+"TXN": [
+[
+null,
+null
+]
+],
+"ACN": [
+[
+null,
+null
+]
+],
+"MCHP": [
+[
+null,
+null
+]
+],
+"TGT": [
+[
+null,
+null
+]
+],
+"CTSH": [
+[
+null,
+null
+]
+],
+"GIS": [
+[
+null,
+null
+]
+],
+"BF-B": [
+[
+null,
+null
+]
+],
+"HBAN": [
+[
+null,
+null
+]
+],
+"OXY": [
+[
+null,
+null
+]
+],
+"CF": [
+[
+null,
+null
+]
+],
+"HAL": [
+[
+null,
+null
+]
+],
+"ES": [
+[
+null,
+null
+]
+],
+"PSA": [
+[
+null,
+null
+]
+],
+"GOOGL": [
+[
+null,
+null
+]
+],
+"DOV": [
+[
+null,
+null
+]
+],
+"PG": [
+[
+null,
+null
+]
+],
+"AAPL": [
+[
+null,
+null
+]
+],
+"GD": [
+[
+null,
+null
+]
+],
+"A": [
+[
+null,
+null
+]
+],
+"CME": [
+[
+null,
+null
+]
+],
+"WYNN": [
+[
+null,
+null
+]
+],
+"ADI": [
+[
+null,
+null
+]
+],
+"FIS": [
+[
+null,
+null
+]
+],
+"WMT": [
+[
+null,
+null
+]
+],
+"LEN": [
+[
+null,
+null
+]
+],
+"AXP": [
+[
+null,
+null
+]
+],
+"ZTS": [
+[
+null,
+null
+]
+],
+"HSIC": [
+[
+null,
+null
+]
+],
+"LUV": [
+[
+null,
+null
+]
+],
+"ROST": [
+[
+null,
+null
+]
+],
+"DUK": [
+[
+null,
+null
+]
+],
+"SO": [
+[
+null,
+null
+]
+],
+"WDC": [
+[
+null,
+null
+]
+],
+"NDAQ": [
+[
+null,
+null
+]
+],
+"FFIV": [
+[
+null,
+null
+]
+],
+"XYL": [
+[
+null,
+null
+]
+],
+"PEG": [
+[
+null,
+null
+]
+],
+"AIG": [
+[
+null,
+null
+]
+],
+"FOX": [
+[
+null,
+null
+]
+],
+"EXPD": [
+[
+null,
+null
+]
+],
+"ORCL": [
+[
+null,
+null
+]
+],
+"LLY": [
+[
+null,
+null
+]
+],
+"PM": [
+[
+null,
+null
+]
+],
+"WY": [
+[
+null,
+null
+]
+],
+"LOW": [
+[
+null,
+null
+]
+],
+"DVN": [
+[
+null,
+null
+]
+],
+"L": [
+[
+null,
+null
+]
+],
+"JNJ": [
+[
+null,
+null
+]
+],
+"SCHW": [
+[
+null,
+null
+]
+],
+"KLAC": [
+[
+null,
+null
+]
+],
+"MRK": [
+[
+null,
+null
+]
+],
+"NEM": [
+[
+null,
+null
+]
+],
+"AEP": [
+[
+null,
+null
+]
+],
+"PPL": [
+[
+null,
+null
+]
+],
+"WMB": [
+[
+null,
+null
+]
+],
+"SLB": [
+[
+null,
+null
+]
+],
+"CAH": [
+[
+null,
+null
+]
+],
+"KHC": [
+[
+null,
+null
+]
+],
+"CINF": [
+[
+null,
+null
+]
+],
+"AON": [
+[
+null,
+null
+]
+],
+"CHRW": [
+[
+null,
+null
+]
+],
+"MSI": [
+[
+null,
+null
+]
+],
+"NTRS": [
+[
+null,
+null
+]
+],
+"PNR": [
+[
+null,
+null
+]
+],
+"MA": [
+[
+null,
+null
+]
+],
+"NRG": [
+[
+null,
+null
+]
+],
+"STX": [
+[
+null,
+null
+]
+],
+"GE": [
+[
+null,
+null
+]
+],
+"CL": [
+[
+null,
+null
+]
+],
+"JPM": [
+[
+null,
+null
+]
+],
+"BRK-B": [
+[
+null,
+null
+]
+],
+"HUM": [
+[
+null,
+null
+]
+],
+"RF": [
+[
+null,
+null
+]
+],
+"GLW": [
+[
+null,
+null
+]
+],
+"TSN": [
+[
+null,
+null
+]
+],
+"T": [
+[
+null,
+null
+]
+],
+"DTE": [
+[
+null,
+null
+]
+],
+"CRM": [
+[
+null,
+null
+]
+],
+"EFX": [
+[
+null,
+null
+]
+],
+"JBHT": [
+[
+null,
+null
+]
+],
+"NWSA": [
+[
+null,
+null
+]
+],
+"KR": [
+[
+null,
+null
+]
+],
+"NOC": [
+[
+null,
+null
+]
+],
+"BEN": [
+[
+null,
+null
+]
+],
+"CLX": [
+[
+null,
+null
+]
+],
+"XOM": [
+[
+null,
+null
+]
+],
+"MU": [
+[
+null,
+null
+]
+],
+"ADSK": [
+[
+null,
+null
+]
+],
+"UAL": [
+[
+null,
+null
+]
+],
+"GM": [
+[
+null,
+null
+]
+],
+"YUM": [
+[
+null,
+null
+]
+],
+"RCL": [
+[
+null,
+null
+]
+],
+"CSX": [
+[
+null,
+null
+]
+],
+"PPG": [
+[
+null,
+null
+]
+],
+"CVS": [
+[
+null,
+null
+]
+],
+"BAX": [
+[
+null,
+null
+]
+],
+"TJX": [
+[
+null,
+null
+]
+],
+"C": [
+[
+null,
+null
+]
+],
+"BBY": [
+[
+null,
+null
+]
+],
+"LRCX": [
+[
+null,
+null
+]
+],
+"TSCO": [
+[
+null,
+null
+]
+],
+"IBM": [
+[
+null,
+null
+]
+],
+"ETN": [
+[
+null,
+null
+]
+],
+"APA": [
+[
+null,
+null
+]
+],
+"CMS": [
+[
+null,
+null
+]
+],
+"GRMN": [
+[
+null,
+null
+]
+],
+"UNH": [
+[
+null,
+null
+]
+],
+"FE": [
+[
+null,
+null
+]
+],
+"PRU": [
+[
+null,
+null
+]
+],
+"SRE": [
+[
+null,
+null
+]
+],
+"CSCO": [
+[
+null,
+null
+]
+],
+"ROK": [
+[
+null,
+null
+]
+],
+"BSX": [
+[
+null,
+null
+]
+],
+"ALL": [
+[
+null,
+null
+]
+],
+"DHI": [
+[
+null,
+null
+]
+],
+"SYK": [
+[
+null,
+null
+]
+],
+"ORLY": [
+[
+null,
+null
+]
+],
+"AMAT": [
+[
+null,
+null
+]
+],
 "EXR": [
 [
 "2016-01-19",
 null
 ]
 ],
-"FRT": [
+"CFG": [
 [
 "2016-02-01",
 null
 ]
 ],
-"CFG": [
+"FRT": [
 [
 "2016-02-01",
 null
@@ -7263,13 +7263,13 @@ null
 null
 ]
 ],
-"AMD": [
+"RJF": [
 [
 "2017-03-20",
 null
 ]
 ],
-"RJF": [
+"AMD": [
 [
 "2017-03-20",
 null
@@ -7281,19 +7281,25 @@ null
 null
 ]
 ],
-"HLT": [
-[
-"2017-06-19",
-null
-]
-],
 "ALGN": [
 [
 "2017-06-19",
 null
 ]
 ],
-"MGM": [
+"HLT": [
+[
+"2017-06-19",
+null
+]
+],
+"AOS": [
+[
+"2017-07-26",
+null
+]
+],
+"RMD": [
 [
 "2017-07-26",
 null
@@ -7305,13 +7311,7 @@ null
 null
 ]
 ],
-"AOS": [
-[
-"2017-07-26",
-null
-]
-],
-"RMD": [
+"MGM": [
 [
 "2017-07-26",
 null
@@ -7425,13 +7425,13 @@ null
 null
 ]
 ],
-"LIN": [
+"KEYS": [
 [
 "2018-11-06",
 null
 ]
 ],
-"KEYS": [
+"LIN": [
 [
 "2018-11-06",
 null
@@ -7551,13 +7551,13 @@ null
 null
 ]
 ],
-"ZBRA": [
+"LYV": [
 [
 "2019-12-23",
 null
 ]
 ],
-"LYV": [
+"ZBRA": [
 [
 "2019-12-23",
 null
@@ -7581,12 +7581,6 @@ null
 null
 ]
 ],
-"RTX": [
-[
-"2020-04-03",
-null
-]
-],
 "OTIS": [
 [
 "2020-04-03",
@@ -7594,6 +7588,12 @@ null
 ]
 ],
 "CARR": [
+[
+"2020-04-03",
+null
+]
+],
+"RTX": [
 [
 "2020-04-03",
 null
@@ -7743,13 +7743,13 @@ null
 null
 ]
 ],
-"KDP": [
+"ON": [
 [
 "2022-06-21",
 null
 ]
 ],
-"ON": [
+"KDP": [
 [
 "2022-06-21",
 null
@@ -7803,13 +7803,13 @@ null
 null
 ]
 ],
-"PODD": [
+"BG": [
 [
 "2023-03-15",
 null
 ]
 ],
-"BG": [
+"PODD": [
 [
 "2023-03-15",
 null
@@ -7851,13 +7851,13 @@ null
 null
 ]
 ],
-"ABNB": [
+"BX": [
 [
 "2023-09-18",
 null
 ]
 ],
-"BX": [
+"ABNB": [
 [
 "2023-09-18",
 null
@@ -7869,25 +7869,25 @@ null
 null
 ]
 ],
-"HUBB": [
-[
-"2023-10-18",
-null
-]
-],
 "LULU": [
 [
 "2023-10-18",
 null
 ]
 ],
-"JBL": [
+"HUBB": [
+[
+"2023-10-18",
+null
+]
+],
+"UBER": [
 [
 "2023-12-18",
 null
 ]
 ],
-"UBER": [
+"JBL": [
 [
 "2023-12-18",
 null
@@ -7899,13 +7899,13 @@ null
 null
 ]
 ],
-"SMCI": [
+"DECK": [
 [
 "2024-03-18",
 null
 ]
 ],
-"DECK": [
+"SMCI": [
 [
 "2024-03-18",
 null
@@ -7935,7 +7935,7 @@ null
 null
 ]
 ],
-"KKR": [
+"CRWD": [
 [
 "2024-06-24",
 null
@@ -7947,7 +7947,7 @@ null
 null
 ]
 ],
-"CRWD": [
+"KKR": [
 [
 "2024-06-24",
 null
@@ -7965,13 +7965,13 @@ null
 null
 ]
 ],
-"ERIE": [
+"DELL": [
 [
 "2024-09-23",
 null
 ]
 ],
-"DELL": [
+"ERIE": [
 [
 "2024-09-23",
 null
@@ -7983,13 +7983,13 @@ null
 null
 ]
 ],
-"APO": [
+"WDAY": [
 [
 "2024-12-23",
 null
 ]
 ],
-"WDAY": [
+"APO": [
 [
 "2024-12-23",
 null
@@ -8001,13 +8001,7 @@ null
 null
 ]
 ],
-"WSM": [
-[
-"2025-03-24",
-null
-]
-],
-"TKO": [
+"EXE": [
 [
 "2025-03-24",
 null
@@ -8019,7 +8013,13 @@ null
 null
 ]
 ],
-"EXE": [
+"TKO": [
+[
+"2025-03-24",
+null
+]
+],
+"WSM": [
 [
 "2025-03-24",
 null
@@ -8073,6 +8073,12 @@ null
 null
 ]
 ],
+"CRH": [
+[
+"2025-12-22",
+null
+]
+],
 "CVNA": [
 [
 "2025-12-22",
@@ -8080,12 +8086,6 @@ null
 ]
 ],
 "FIX": [
-[
-"2025-12-22",
-null
-]
-],
-"CRH": [
 [
 "2025-12-22",
 null
@@ -8103,7 +8103,7 @@ null
 null
 ]
 ],
-"VRT": [
+"COHR": [
 [
 "2026-03-23",
 null
@@ -8115,7 +8115,7 @@ null
 null
 ]
 ],
-"COHR": [
+"VRT": [
 [
 "2026-03-23",
 null
@@ -8187,13 +8187,13 @@ null
 null
 ]
 ],
-"BE": [
+"P": [
 [
 "2026-09-21",
 null
 ]
 ],
-"P": [
+"BE": [
 [
 "2026-09-21",
 null
@@ -8205,13 +8205,13 @@ null
 null
 ]
 ],
-"TWLO": [
+"SKYD": [
 [
 "2026-10-06",
 null
 ]
 ],
-"SKYD": [
+"TWLO": [
 [
 "2026-10-06",
 null

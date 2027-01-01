@@ -1,15 +1,15 @@
-BILAN DE LA SEMAINE au 2026-12-30
+BILAN DE LA SEMAINE au 2026-12-31
 
 A. Secteurs
-  Porteurs : Défense (militaire), Aéronautique (militaire), Télécoms (militaire)
+  Porteurs : Défense (militaire), Aéronautique (militaire), Télécoms (sécuritaire)
   Sous pression : Consommation (militaire), Luxe (militaire)
   En clair : le score de chaque secteur combine sa performance sur 20 séances et la tonalité de l'actualité qui le concerne ; entre parenthèses, le thème d'actualité qui pèse le plus.
   Appréciation : écart marqué entre Défense (en tête) et Luxe (en queue), le thème « militaire » structure la semaine.
 
 B. Mouvements du classement sur la semaine
-  Comparaison avec le 2026-12-22. Plus fortes progressions : Valero Energy (576e → 25e), Vistra Corp. (584e → 40e), HP Inc. (575e → 32e)
-  Plus forts reculs : Zebra Technologies (19e → 509e), ASML (46e → 520e), Verizon (59e → 502e)
-  Appréciation : 8 % des valeurs ont bougé de 10 places ou moins ; classement très mouvant, les signaux de court terme sont à prendre avec recul.
+  Comparaison avec le 2026-12-23. Plus fortes progressions : Bloom Energy (583e → 2e), Coinbase (587e → 18e), AMD (565e → 16e)
+  Plus forts reculs : Hasbro (2e → 521e), Gartner (54e → 564e), Marathon Petroleum (20e → 510e)
+  Appréciation : 4 % des valeurs ont bougé de 10 places ou moins ; classement très mouvant, les signaux de court terme sont à prendre avec recul.
 
 C. Journal des prédictions
   Taux de réussite : 1 j (en direct) 51 % sur 16729 contre 51 % en répondant toujours pareil; 1 j (rejeu) 44 % sur 374 contre 54 % en répondant toujours pareil; 5 j (en direct) 52 % sur 13811 contre 51 % en répondant toujours pareil; 5 j (rejeu) 45 % sur 374 contre 55 % en répondant toujours pareil; 20 j (en direct) 55 % sur 4964 contre 55 % en répondant toujours pareil; 20 j (rejeu) 50 % sur 374 contre 51 % en répondant toujours pareil
@@ -17,9 +17,9 @@ C. Journal des prédictions
   Appréciation : meilleur résultat à 20 j (55 %) ; aucun horizon ne fait nettement mieux que la réponse unique.
 
 D. Marchés sur 20 séances
-  VIX 16,82 (-12,7 %), Taux US 10 ans 5,06 (+0,00 pt), Pétrole WTI 76,36 (-11,6 %), Dollar 107,00 (+2,2 %), Or 3533,60 (-2,6 %), EUR/USD 1,06 (-2,3 %), CAC 40 8405,01 (+2,3 %), DAX 26585,06 (+4,8 %), Euro Stoxx 50 6311,32 (+2,8 %), FTSE 100 10948,60 (+2,4 %), SMI 15105,53 (+1,6 %), Nikkei 225 61060,46 (+0,7 %), Hang Seng 22723,81 (-0,3 %), Shanghai 3583,57 (-2,3 %)
+  VIX 17,69 (-3,8 %), Taux US 10 ans 5,20 (+0,12 pt), Pétrole WTI 80,64 (-7,3 %), Dollar 107,45 (+2,5 %), Or 3588,90 (-2,5 %), EUR/USD 1,06 (-2,4 %), CAC 40 8377,92 (+0,2 %), DAX 26585,06 (+4,8 %), Euro Stoxx 50 6300,81 (+1,5 %), FTSE 100 10960,30 (+1,6 %), SMI 15105,53 (+1,6 %), Nikkei 225 61060,46 (+0,7 %), Hang Seng 22773,48 (+0,5 %), Shanghai 3610,97 (-1,4 %)
   En clair : VIX = nervosité ; taux 10 ans = coût de l'argent à long terme ; pétrole, or, dollar = thermomètres de l'économie mondiale ; Nikkei, Hang Seng, Shanghai = santé des bourses asiatiques.
-  Appréciation : contexte serein, les mouvements de plus de 10 % sur 20 séances signalent les marchés à surveiller. Sur la semaine, le VIX baisse (-0,5 pt).
+  Appréciation : contexte serein, les mouvements de plus de 10 % sur 20 séances signalent les marchés à surveiller. Sur la semaine, le VIX monte (+2,0 pt).
 
 E. Fiabilité et construction du modèle
   Variables testées (IC en développement) : prix +0,010, actualités +0,010 (écartée), calendrier +0,012 (écartée), marchés +0,010 (écartée), fondamentaux +0,009 (écartée)
