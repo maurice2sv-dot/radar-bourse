@@ -49,3 +49,23 @@ def test_series_gdelt_par_valeur_ecartees_si_collecte_arretee(tmp_path):
     assert not any(i.startswith("gd-ticker-") for i in ids) and any(i.startswith("gd-cat-") for i in ids)
     pipeline.gdelt_to_scores(con, {"gdelt": {"enabled": True}})
     assert any(r[0].startswith("gd-ticker-") for r in con.execute("SELECT id FROM scores"))
+
+
+def test_rattrapage_interroge_yahoo_deux_fois(tmp_path, monkeypatch):
+    from radar import collect
+    monkeypatch.setattr(collect, "PAUSE_RETRY", 0)
+    con = db.connect({"db_path": "r.db", "mode": "live"}, tmp_path)
+    appels = []
+    etat = {"n": 0}
+
+    def trous(con_, tickers):
+        return ({"AIR.PA": [pd.Timestamp("2026-12-31")]} if etat["n"] < 2 else {}), pd.DataFrame()
+
+    def yahoo(manq, period=None, lot=None):
+        etat["n"] += 1
+        appels.append(etat["n"])
+        return [("AIR.PA", "2026-12-31", 190.0, 1.0)] if etat["n"] == 2 else []  # absent au 1er essai, publié au 2e
+
+    monkeypatch.setattr(collect, "_trous", trous)
+    monkeypatch.setattr(collect, "_prices_yfinance", yahoo)
+    assert collect.rattraper(con, ["AIR.PA"]) == 1 and appels == [1, 2]

@@ -2,6 +2,7 @@
 import email.utils
 import re
 import datetime as dt
+import time
 import pathlib
 
 import numpy as np
@@ -199,9 +200,15 @@ def _closes_nasdaq(tickers, jours=12):
         if echecs >= 5:
             break
         try:
-            r = requests.get(f"https://api.nasdaq.com/api/quote/{t.replace('-', '.')}/historical",
-                             params={"assetclass": "stocks", "fromdate": debut.isoformat(), "todate": fin.isoformat(),
-                                     "limit": 30}, headers=h, timeout=20)
+            for essai in (1, 2):  # un délai dépassé (ReadTimeout, fréquent) est retenté une fois, avec un délai plus long
+                try:
+                    r = requests.get(f"https://api.nasdaq.com/api/quote/{t.replace('-', '.')}/historical",
+                                     params={"assetclass": "stocks", "fromdate": debut.isoformat(), "todate": fin.isoformat(),
+                                             "limit": 30}, headers=h, timeout=20 * essai)
+                    break
+                except requests.exceptions.Timeout:
+                    if essai == 2:
+                        raise
             r.raise_for_status()
             lignes = (((r.json() or {}).get("data") or {}).get("tradesTable") or {}).get("rows") or []
             if not lignes:
@@ -280,16 +287,23 @@ def _trous(con, tickers):
     return calendrier.manquants(brut, calendrier.seances(brut), tickers), brut
 
 
+PAUSE_RETRY = 20  # secondes avant la seconde tentative chez Yahoo (donnée souvent publiée avec retard)
+
+
 def rattraper(con, tickers):
     """Séances récentes sans cours : nouvel essai par petits lots, puis secondes sources (Stooq, nasdaq.com).
     Un cours d'une seconde source n'est repris que si la clôture précédente concorde à 1 % près (les ajustements
     de dividendes diffèrent d'une source à l'autre). Renvoie le nombre de cours retrouvés. Ne lève jamais."""
     trouves = 0
-    for source in ("yfinance", "stooq", "nasdaq"):
+    # Yahoo est interrogé deux fois : les cours des places européennes arrivent parfois quelques heures après la clôture
+    # (53 valeurs sans cours le 31/12/2026 au passage de 03 h UTC)
+    for i, source in enumerate(("yfinance", "yfinance", "stooq", "nasdaq")):
         try:
             trous, brut = _trous(con, tickers)
             if not trous:
                 break
+            if i == 1:
+                time.sleep(PAUSE_RETRY)
             manq = sorted(trous)
             if source == "yfinance":
                 rows = _prices_yfinance(manq, period="5d", lot=20)
