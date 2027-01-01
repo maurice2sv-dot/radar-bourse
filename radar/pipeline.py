@@ -22,10 +22,16 @@ def score_new(con, cfg):
     return len(out)
 
 
-def gdelt_to_scores(con):
+def gdelt_to_scores(con, cfg=None):
     """Transforme les séries GDELT en signaux quotidiens. Volume et ton sont comparés à leur propre norme
-    des 90 jours précédents. Le signal du jour J est daté J+1 : il n'est connu qu'une fois la journée finie."""
+    des 90 jours précédents. Le signal du jour J est daté J+1 : il n'est connu qu'une fois la journée finie.
+    Les séries par valeur viennent de l'ancienne collecte (config gdelt.enabled: false), arrêtée depuis le
+    15/11/2026 : elles sont écartées tant que cette collecte reste arrêtée (plus de signal figé dans les variables)."""
     g = pd.read_sql("SELECT kind,key,date,vol,tone FROM gdelt", con, parse_dates=["date"])
+    if cfg is not None and not cfg.get("gdelt", {}).get("enabled", False):
+        con.execute("DELETE FROM scores WHERE id LIKE 'gd-ticker-%'")
+        con.commit()
+        g = g[g["kind"] != "ticker"]
     if g.empty:
         return 0
     today = pd.Timestamp(dt.datetime.now(dt.timezone.utc).date())
@@ -157,7 +163,7 @@ def run(cfg, root=".", do_replay=True):
             errs += e
             log["gdelt_evenements"], e = gdelt_events.collect(cfg, con)  # après l'import : prime sur les anciennes séries
             errs += e
-            log["gdelt_signaux"] = gdelt_to_scores(con)
+            log["gdelt_signaux"] = gdelt_to_scores(con, cfg)
         except Exception as ex:
             errs.append(f"GDELT : {type(ex).__name__} {str(ex)[:80]}")
     log["nouveaux_articles"] = score_new(con, cfg)
@@ -225,6 +231,13 @@ def run(cfg, root=".", do_replay=True):
     periodes = journal.independent_hits(con, main)
     k, n_res, hit = journal.shrink_factor(stats, main, periodes)
     preds["p_up"] = 0.5 + k * (preds["p_raw"] - 0.5)
+    calib = {}
+    for h in hz:  # recalibrage monotone (classement inchangé) dès CALIB_DATES_MIN dates résolues en direct
+        f, nd = journal.calibration(con, h)
+        calib[str(h)] = {"actif": f is not None, "dates": nd, "requis": journal.CALIB_DATES_MIN}
+        if f is not None:
+            m = preds["h"] == h
+            preds.loc[m, "p_up"] = f(preds.loc[m, "p_raw"].values)
     rep = analysis.analyze(df, scores, close, dict(cfg, watchlist=wl), preds, wcs, cal, macro)
     run_date = last.strftime("%Y-%m-%d")
     # une prévision faite sur un ancien cours (trou à la date du signal) n'entre pas au journal
@@ -247,7 +260,7 @@ def run(cfg, root=".", do_replay=True):
     rep.update({"mode": cfg["mode"], "eval": ev, "main_horizon": main, "horizons": hz,
                 "weights_source": w("source"), "weights_pairs": pairs, "n_tests": n_tests, "n_sig": n_sig,
                 "suivi": journal.watch_stats(con),
-                "fraiche": journal.fresh_stats(con, cfg["evaluation"].get("periode_fraiche_debut", run_date), main), "cout_bps": cfg["evaluation"].get("cout_bps", 10), "gain_min_ic": cfg["evaluation"].get("gain_min_ic", 0.003), "journal": stats.to_dict("records"), "shrink": k, "shrink_periodes": len(periodes), "shrink_requis": journal.PERIODES_MIN, "n_resolved": n_res, "live_hit": hit,
+                "fraiche": journal.fresh_stats(con, cfg["evaluation"].get("periode_fraiche_debut", run_date), main), "cout_bps": cfg["evaluation"].get("cout_bps", 10), "gain_min_ic": cfg["evaluation"].get("gain_min_ic", 0.003), "journal": stats.to_dict("records"), "calibration": calib, "shrink": k, "shrink_periodes": len(periodes), "shrink_requis": journal.PERIODES_MIN, "n_resolved": n_res, "live_hit": hit,
                 "n_articles": int(len(scores)), "n_gdelt": int((scores["source"] == "GDELT").sum()) if len(scores) else 0,
                 "generated_utc": today.strftime("%Y-%m-%d %H:%M"), "stale_days": int((today.date() - last.date()).days),
                 "errors": errs, "log": log})

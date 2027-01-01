@@ -152,6 +152,27 @@ def shrink_factor(stats, main, periodes):
     return float(np.clip(SHRINK_NEUTRE + (np.mean(periodes) - 0.5) * 6, 0.1, 1.0)), n, hit
 
 
+CALIB_DATES_MIN = 60   # dates résolues en direct exigées avant de recalibrer les probabilités
+CALIB_BORNES = (0.35, 0.65)
+CALIB_DEPART = 1e-3    # pente ajoutée : la transformation reste strictement croissante, le classement ne change pas
+
+
+def calibration(con, h):
+    """Recalibrage des probabilités brutes (régression isotonique : courbe croissante ajustée à la fréquence
+    réelle de hausse relative), appris sur les seules prévisions en direct déjà résolues. Renvoie (fonction ou
+    None, nombre de dates résolues). Inactif tant que les dates résolues sont moins de CALIB_DATES_MIN.
+    La transformation est strictement croissante : elle change l'échelle des probabilités, jamais le classement."""
+    from sklearn.isotonic import IsotonicRegression
+    d = pd.read_sql("SELECT run_date, p_raw, realized FROM predictions WHERE kind='live' AND resolved=1 "
+                    "AND horizon=? AND p_raw IS NOT NULL AND realized IS NOT NULL", con, params=(h,))
+    nd = int(d["run_date"].nunique())
+    if nd < CALIB_DATES_MIN:
+        return None, nd
+    iso = IsotonicRegression(y_min=CALIB_BORNES[0], y_max=CALIB_BORNES[1], out_of_bounds="clip")
+    iso.fit(d["p_raw"].values, (d["realized"].values > 0).astype(float))
+    return (lambda p: np.clip(iso.predict(p) + CALIB_DEPART * (np.asarray(p) - 0.5), *CALIB_BORNES)), nd
+
+
 def learn_weights(con, close, scores, wl, h=5):
     """Recalcule tous les poids depuis l'historique complet.
     Pour chaque article échu : le secteur (ou la valeur) visé a-t-il surperformé le marché dans le sens prévu ?
