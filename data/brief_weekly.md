@@ -1,7 +1,7 @@
 BILAN DE LA SEMAINE au 2026-12-31
 
 A. Secteurs
-  Porteurs : Défense (militaire), Aéronautique (militaire), Télécoms (sécuritaire)
+  Porteurs : Défense (militaire), Aéronautique (militaire), Télécoms (militaire)
   Sous pression : Consommation (militaire), Luxe (militaire)
   En clair : le score de chaque secteur combine sa performance sur 20 séances et la tonalité de l'actualité qui le concerne ; entre parenthèses, le thème d'actualité qui pèse le plus.
   Appréciation : écart marqué entre Défense (en tête) et Luxe (en queue), le thème « militaire » structure la semaine.

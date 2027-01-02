@@ -1,8 +1,8 @@
 {
- "genere_utc": "2027-01-01 11:37",
+ "genere_utc": "2027-01-02 01:30",
  "mode": "live",
  "cours_au": "2026-12-31",
- "jours_de_retard": 1,
+ "jours_de_retard": 2,
  "anomalies": [
   "contrôle croisé des cours indisponible (Stooq : réponse sans cours : <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name= ; Nasdaq : ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=44)",
   "valeurs actives écartées faute d'historique (3) : ROG.SW, SNDK, VYLR"
@@ -23,22 +23,24 @@
   },
   "marches": 16,
   "fondamentaux": {
-   "rafraichies": 0,
+   "rafraichies": 77,
    "sans_cik": 9
   },
   "flux_ok": 5,
   "gdelt_series": 3,
   "gdelt_evenements": {
-   "jours_acquis": 0,
-   "sources": {},
+   "jours_acquis": 1,
+   "sources": {
+    "v2": 1
+   },
    "historique": {
-    "jours": 1122,
+    "jours": 1123,
     "du": "2023-11-18",
-    "au": "2026-12-31"
+    "au": "2027-01-01"
    }
   },
-  "gdelt_signaux": 7574,
-  "nouveaux_articles": 50,
+  "gdelt_signaux": 7579,
+  "nouveaux_articles": 61,
   "univers_du_jour": 586,
   "couverture_indice": {
    "2016": 0.753,

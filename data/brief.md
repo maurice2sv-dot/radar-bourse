@@ -1,9 +1,9 @@
-Radar bourse, cours au 2026-12-31, généré le 2027-01-01 11:37 UTC
+Radar bourse, cours au 2026-12-31, généré le 2027-01-02 01:30 UTC
 
 1. Valeurs à surveiller
   Axon Enterprise (Défense) : 581e sur 586, hier 573e (perd 8 places) ; signal net, défavorable (49,2 %, soit -0,8 pt par rapport à pile ou face) ; thème d'actualité dominant : militaire ; profil dynamique (volatilité 66 % par an, bêta 2,0, pire baisse sur un an -55 %)
-  Leonardo (Défense) : 584e sur 586, hier 583e (perd 1 place) ; signal net, défavorable (49,2 %, soit -0,8 pt par rapport à pile ou face) ; thème d'actualité dominant : militaire ; profil équilibré (volatilité 36 % par an, bêta 0,7, pire baisse sur un an -28 %)
   Freeport-McMoRan (Matériaux) : 582e sur 586, hier 14e (perd 568 places) ; signal net, défavorable (49,2 %, soit -0,8 pt par rapport à pile ou face) ; thème d'actualité dominant : militaire ; profil dynamique (volatilité 52 % par an, bêta 1,9, pire baisse sur un an -42 %)
+  Leonardo (Défense) : 584e sur 586, hier 583e (perd 1 place) ; signal net, défavorable (49,2 %, soit -0,8 pt par rapport à pile ou face) ; thème d'actualité dominant : militaire ; profil équilibré (volatilité 36 % par an, bêta 0,7, pire baisse sur un an -28 %)
   Constat : 3 signaux nets (0 favorable, 3 défavorables). Écart maximal à 50 % dans l'ensemble du classement : 0,9 pt.
   Appréciation : pistes de veille à recouper avec l'actualité, l'avantage statistique restant mince valeur par valeur. Des signaux tous défavorables invitent plutôt à la prudence. La fiabilité du modèle n'est pas encore démontrée en conditions réelles.
   Fonctionnement : chaque jour, les 586 valeurs suivies sont classées selon leur chance de faire mieux que leur secteur sur 5 séances. 50 % équivaut à pile ou face. Les écarts à 50 % sont petits par construction : le rang et la force du signal sont plus parlants que le pourcentage brut. Signal « net » : la valeur se détache nettement des autres (haut ou bas du classement) ; « faible » : elle reste dans le peloton. Ces trois valeurs sont retenues pour l'attention qu'elles suscitent (actualité, volumes, résultats proches), pas parce qu'elles sont en tête.
@@ -17,7 +17,7 @@ Radar bourse, cours au 2026-12-31, généré le 2027-01-01 11:37 UTC
   Fonctionnement : les valeurs sont réparties en trois tiers selon leur agitation sur un an (volatilité : ampleur habituelle des variations, en % par an). Le bêta mesure la sensibilité au marché : 1 = suit le marché, 1,5 = amplifie ses mouvements de moitié, 0,5 = les amortit, négatif = évolue souvent à contre-courant. Une valeur dynamique peut gagner ou perdre beaucoup plus qu'une valeur prudente, dans les deux sens.
 
 3. Technologie à veiller
-  Constat : batteries (émergente, 6 mentions sur 7 jours).
+  Constat : batteries (émergente, 8 mentions sur 7 jours).
   Appréciation : thème à suivre ; valeurs liées : BMW.DE, MBG.DE, RNO.PA, STLAP.PA, TSLA. Une hausse des mentions ne garantit aucun effet sur les cours.
   Fonctionnement : le radar compte les mentions de chaque technologie (IA, semi-conducteurs, quantique...) dans la presse et compare les 7 derniers jours à l'habitude.
 
@@ -26,7 +26,7 @@ Radar bourse, cours au 2026-12-31, généré le 2027-01-01 11:37 UTC
   Europe (dernière séance close) : CAC 40 -0,3 % le 31/12 ; DAX +0,3 % le 30/12 ; Euro Stoxx 50 -0,2 % le 31/12 ; FTSE 100 +0,1 % le 31/12 ; SMI -0,0 % le 30/12
   Valeurs européennes les mieux classées : Kering (27e) ; Bayer (33e) ; Deutsche Börse (68e) ; Stellantis (79e) ; Engie (96e)
   Valeurs européennes les plus fortes sur 20 séances : Dassault Aviation +18,4 % ; Thales +17,1 % ; Leonardo +16,6 % ; Saab +16,2 % ; Orange +13,5 %
-  Actualité : économique à ×2,4 la normale
+  Actualité : économique à ×2,5 la normale
   Événement marquant : Democrats push war powers measure after Trump's strikes on Cuba (bbc_world)
   À venir : résultats Constellation Brands le 06/01 ; résultats Constellation Brands le 07/01
   Régime de marché : calme (VIX 17,7 ; S&P 500 -1,5 % sur 5 séances ; 7 % sous son plus haut d'un an)
